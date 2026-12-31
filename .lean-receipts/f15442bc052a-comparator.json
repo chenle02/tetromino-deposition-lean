@@ -1,0 +1,130 @@
+{
+  "build_provenance": {
+    "compiled": true,
+    "modules_built": 10452,
+    "prebuilt": false,
+    "source": "Library modules built with Lake on this workstation using the pinned toolchain"
+  },
+  "commit": "f15442bc052a02780062c7d1f9d36ffd45688462",
+  "configs": [
+    {
+      "challenge_module": "Challenge",
+      "definition_names": [],
+      "log": ".lean-receipts/f15442bc052a-comparator-comparator.log",
+      "log_sha256": "c31da6ed57343d2362dda4432ab1babc96d209fdfeb7f0bdf9400d83b4748691",
+      "path": "comparator.json",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "result": "pass",
+      "sha256": "bcdb2f9d5d0f9002cbee07216ee3fdf52d35b8221950ffb4aced3952b6b4de3c",
+      "solution_module": "Solution",
+      "theorem_names": [
+        "TetrominoDepositionAudit.TetrominoDeposition.Endgame.lineOrder",
+        "TetrominoDepositionAudit.TetrominoDeposition.Ring.rcPowers",
+        "TetrominoDepositionAudit.TetrominoDeposition.Goe.flatLaw",
+        "TetrominoDepositionAudit.TetrominoDeposition.Goe.flatLawAndVariance",
+        "TetrominoDepositionAudit.TetrominoDeposition.Mix.mixOrder",
+        "TetrominoDepositionAudit.TetrominoDeposition.Later.Crossover.exitUp",
+        "TetrominoDepositionAudit.TetrominoDeposition.Mix.noSpatialLimit",
+        "TetrominoDepositionAudit.TetrominoDeposition.Mix.singleVariance",
+        "TetrominoDepositionAudit.TetrominoDeposition.Cell.fixedComparison",
+        "TetrominoDepositionAudit.TetrominoDeposition.Mix.powerVelocity",
+        "TetrominoDepositionAudit.TetrominoDeposition.Ring.ringVariance",
+        "TetrominoDepositionAudit.TetrominoDeposition.Later.Basic.ringIndependence",
+        "TetrominoDepositionAudit.TetrominoDeposition.FiniteRing.anchorWidth",
+        "TetrominoDepositionAudit.TetrominoDeposition.FiniteRing.rateClassification",
+        "TetrominoDepositionAudit.TetrominoDeposition.FiniteRing.widthLimit",
+        "TetrominoDepositionAudit.TetrominoDeposition.LineVariance.heightVarianceOnLine",
+        "TetrominoDepositionAudit.TetrominoDeposition.Ring.ringSign",
+        "TetrominoDepositionAudit.TetrominoDeposition.TwoPieces.shOrder",
+        "TetrominoDepositionAudit.TetrominoDeposition.Mix.powerUpperAll",
+        "TetrominoDepositionAudit.TetrominoDeposition.Mix.uniformLower",
+        "TetrominoDepositionAudit.TetrominoDeposition.FixedLine.fixedGain",
+        "TetrominoDepositionAudit.TetrominoDeposition.FixedLine.positionPower",
+        "TetrominoDepositionAudit.TetrominoDeposition.Cell.fixedSpace",
+        "TetrominoDepositionAudit.TetrominoDeposition.Cell.fixedScale",
+        "TetrominoDepositionAudit.TetrominoDeposition.Ring.rcScales"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-31T08:45:18+00:00",
+  "host": "workstation",
+  "host_label": "workstation",
+  "host_policy": "host workstation: the machine running the command (workstation default: no Slurm here, COMPARATOR_RECEIPT_ALLOWED_HOSTS unset)",
+  "job_id": "local-workstation-1210213-20261231T084518Z",
+  "judges": 1,
+  "lean_threads": 3,
+  "lean_toolchain": "leanprover/lean4:v4.37.1",
+  "mechanism": "toolchain",
+  "olean_manifest": {
+    "captured": "build",
+    "files": 31352,
+    "lake_manifest_sha256": "3879edee43da12170761adee58e873a090e64a1b95dd562ff15505e35c34027d",
+    "lean_toolchain": "leanprover/lean4:v4.37.1",
+    "schema": "olean-manifest/1",
+    "sha256": "261f0d3d3f39fa73f4db7a615574956bde6e2a8f61dd8bf553b23125a269bcf0"
+  },
+  "producer": {
+    "bytecode_files": 85,
+    "bytecode_sha256": "fb7ea7e4dbfeebd29373bc429f9f66f6f9edad00f568d1129dcb7ece4767c5f7",
+    "bytecode_tag": "cpython-312",
+    "commit": null,
+    "dirty": null,
+    "install": "installed",
+    "lean_pkg": "0.33.0",
+    "other_bytecode_files": 0,
+    "python": "3.12.3",
+    "source_files": 101,
+    "sources_sha256": "2caccbc1a0fcb141434c83c9eb8ec014c7e0bdb428c268b8be7b020ec719f009"
+  },
+  "result": "pass",
+  "schema": "comparator-receipt/2",
+  "stack_limit": {
+    "hard_kb": "unlimited",
+    "soft_kb": "unlimited",
+    "source": "COMPARATOR_RECEIPT_STACK"
+  },
+  "stages": [
+    {
+      "exit": 0,
+      "stage": "checkout",
+      "status": "ok",
+      "wall_s": 8.466
+    },
+    {
+      "exit": 0,
+      "stage": "cache-get",
+      "status": "ok",
+      "wall_s": 5.607
+    },
+    {
+      "exit": 0,
+      "stage": "build",
+      "status": "ok",
+      "wall_s": 7834.607
+    },
+    {
+      "exit": 0,
+      "stage": "comparator",
+      "status": "ok",
+      "wall_s": 1346.182
+    }
+  ],
+  "toolchain_resolution": {
+    "lake": "<elan>/bin/lake",
+    "source": "elan",
+    "version": "Lake version 5.0.0-src+6be762c (Lean version 4.37.1)"
+  },
+  "tools": {
+    "con-ron_sha256": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+    "lake_sha256": "2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429",
+    "lean_toolchain": "leanprover/lean4:v4.37.1",
+    "leanchecker_sha256": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0",
+    "leanexport_sha256": "4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542",
+    "nanoda_bin_sha256": "5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe"
+  },
+  "unit_size": 25
+}
