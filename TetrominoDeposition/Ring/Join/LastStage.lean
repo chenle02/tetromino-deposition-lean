@@ -269,9 +269,9 @@ lemma stage_last {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabili
 
 /-- J2 steps 4 and 5 joined for one pair. The staged walk of `stages_bound` from x at
 time top, then the last stage over (s, s + h_J] (s + t = top) from the walk's site at
-step K_J to y. When D B_{h_J}² ≤ fraction α · h_J / 2, except with (P × coins)-probability
-≤ Cst e^{−u} + (2ρ + 1) e^{−fraction α · h_J / 8} (ρ = D B_{h_J}²): the walk ends within ρ
-of y at cost ≤ K₂ B_t u^{1/(2a)}, and a route of weight ≥ 0 joins its end site at
+step K_J to y. When D B(h_J)² ≤ fraction α · h_J / 2, except with (P × coins)-probability
+≤ Cst e^{−u} + (2ρ + 1) e^{−fraction α · h_J / 8} (ρ = D B(h_J)²): the walk ends within ρ
+of y at cost ≤ K₂ B(t) u^{1/(2a)}, and a route of weight ≥ 0 joins its end site at
 s + h_J to y at s. The constants are those of `stages_bound`. -/
 lemma one_pair {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]
     {α : unitInterval} {N : Ω → Counts} {M : Ω → Cell.Bits} (h : MarkedClocks α P N M)
@@ -323,7 +323,7 @@ lemma one_pair {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilit
   · exact Or.inl hg
 
 /-- E:tt-R makes the last stage's displacement small against its E count: for h past
-some H (fixed before u and t), D B_h² ≤ fraction α · h / 2 (B_h ≤ R B_{t₀} (h/t₀)^b,
+some H (fixed before u and t), D B(h)² ≤ fraction α · h / 2 (B(h) ≤ R B(t₀) (h/t₀)^b,
 2b < 1). -/
 lemma last_scale {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {κ D : ℝ} (hκ : 0 < κ)
     (hD : 0 ≤ D) : ∃ H : ℝ, t₀ ≤ H ∧ ∀ h : ℝ, H ≤ h → D * B h ^ 2 ≤ κ * h / 2 := by
@@ -348,7 +348,7 @@ lemma last_scale {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R)
   have hht : t₀ ≤ h := by
     have := (le_div_iff₀ ht0p).mp hx1; linarith
   have hBh : 0 < B h := hpos h hht
-  -- B_h ≤ R B₀ x^b
+  -- B(h) ≤ R B₀ x^b
   have hup : B h ≤ R * B₀ * x ^ b := by
     have := (hrat t₀ h le_rfl hht).2.1
     rw [div_le_iff₀ hB₀] at this; linarith
@@ -436,10 +436,10 @@ lemma last_cut {C₁ k₁ u t : ℝ} (hC₁ : 1 ≤ C₁) (hk0 : 0 ≤ k₁) (hu
 
 /-- J2 steps 4 and 5 for one pair, with the last stage chosen. Constants C₁, K₂, Cst, ts
 before u, t, the sites and the data; α > 0. For u ≥ 1, t ≥ u ts, top = s + t and
-|y − x| ≤ D B_t² there is a J (`last_stage` at ts) with steps ≥ max t₀ t₁ before J,
+|y − x| ≤ D B(t)² there is a J (`last_stage` at ts) with steps ≥ max t₀ t₁ before J,
 h_J < 2 m_J ts, the walk's last
 cut at s + h_J, and, except with (P × coins)-probability ≤ (Cst + 16) e^{−u}: the walk ends
-within D B_{h_J}² of y at cost ≤ K₂ B_t u^{1/(2a)} and a route of weight ≥ 0 joins its
+within D B(h_J)² of y at cost ≤ K₂ B(t) u^{1/(2a)} and a route of weight ≥ 0 joins its
 end at s + h_J to y at s. ts = max(t₀, t₁, H, 16/α) with H from `last_scale`. -/
 lemma one_pair_last {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]
     {α : unitInterval} (hα : 0 < (α : ℝ)) {N : Ω → Counts} {M : Ω → Cell.Bits}

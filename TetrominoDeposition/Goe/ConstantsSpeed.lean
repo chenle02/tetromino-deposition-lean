@@ -61,7 +61,7 @@ theorem quadratic_gain (hα : 0 < (α : ℝ)) (hv : Mix.PhysicalSpeed.{u} α v) 
   rw [abs_mul, abs_of_nonneg (Real.sqrt_nonneg _)]
   exact (mul_le_of_le_one_left (abs_nonneg p) (Real.sqrt_le_one.2 α.2.2)).trans hp
 
-/-- B_t³ ≍ t, from t κ(1/B_t) = B_t and the quadratic gain. -/
+/-- B(t)³ ≍ t, from t κ(1/B(t)) = B(t) and the quadratic gain. -/
 theorem cube_order (sp : PhysicalScaleProps v B)
     (hk : ∃ c C p₀ : ℝ, 0 < c ∧ 0 < p₀ ∧ ∀ p : ℝ, |p| ≤ p₀ →
       c * p ^ 2 ≤ v p - v 0 ∧ v p - v 0 ≤ C * p ^ 2) :

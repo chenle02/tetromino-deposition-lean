@@ -36,7 +36,7 @@ theorem LogBound.log_add {f g : ℕ → ℝ} (hf : LogBound fun K => Real.log (2
   rw [← Real.log_mul (by linarith) (by linarith)]
   exact Real.log_le_log (by linarith) (by nlinarith [mul_nonneg a b])
 
-/-- A power of log(2K) times B_s is a small part of B_r. -/
+/-- A power of log(2K) times b(s) is a small part of b(r). -/
 theorem LogBound.small {f : ℕ → ℝ} (h : LogBound f) (hS : S.Physical v) (hd : 0 < d)
     (hd' : d ≤ 1) {κ : ℝ} (hκ : 0 < κ) :
     ∀ᶠ K : ℕ in atTop, 0 < K ∧ ∀ r : ℝ, S.t₀ ≤ d*r/K → f K*S.B (d*r/K) ≤ κ*S.B r := by
@@ -57,7 +57,7 @@ theorem exit_mono (hS : S.Physical v) {D D' C u u' : ℝ} (k : ℕ) (hD : 0 ≤ 
   refine mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left ?_ hC) hS.R_pos.le
   exact pow_le_pow_left₀ (by linarith) (by linarith) k
 
-/-- The enlarged box of an outside part of cost at most G B_r, for all its lengths T. -/
+/-- The enlarged box of an outside part of cost at most G b(r), for all its lengths T. -/
 theorem wider_le (hS : S.Physical v) {F : Shape} (hF : 0 ≤ F.C) (hd : 0 < d) (hd' : d ≤ 1)
     {K : ℕ} (hK : 0 < K) {r T D C u G : ℝ} (k : ℕ) (hr : S.t₀ ≤ d*r/K) (hT : d*r/K ≤ T)
     (hG : 0 ≤ G) :
@@ -91,7 +91,7 @@ theorem wider_le (hS : S.Physical v) {F : Shape} (hF : 0 ≤ F.C) (hd : 0 < d) (
   have := mul_le_mul_of_nonneg_left h₄ (show 0 ≤ 2*F.C by linarith)
   linarith
 
-/-- The outside parts: for a cost of at most G B_r the length is at most τ r and the range
+/-- The outside parts: for a cost of at most G b(r) the length is at most τ r and the range
 at most ρ W_r. The constants β and κ come before K, and K before r. -/
 theorem fit (hS : S.Physical v) (hd : 0 < d) (hd' : d ≤ 1) {G ρ τ F κ₀ : ℝ} (hG : 0 ≤ G)
     (hρ : 0 < ρ) (hτ : 0 < τ) (hF : 0 < F) (hκ₀ : 0 < κ₀) :

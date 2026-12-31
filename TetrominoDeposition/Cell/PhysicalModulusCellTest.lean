@@ -1,6 +1,6 @@
 /-
 Le Chen. B09 dyadic cell full-duration penalty tests: measurable flow proxies with slope 1/(2
-B_L), equivalence with weightsAt bounds on good records, and probability lower bounds on
+B(L)), equivalence with weightsAt bounds on good records, and probability lower bounds on
 translated windows (s0, s0 + L]. Uses IntervalPenalty from FixedTailBounds.
 -/
 module

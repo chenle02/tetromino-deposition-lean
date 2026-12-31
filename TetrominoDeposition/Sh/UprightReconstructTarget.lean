@@ -124,8 +124,8 @@ def Follows (S : Scales) (r D₀ h θ : ℝ) (p q : History) : Prop :=
     |(q.site c : ℝ) - p.site (before (-(h*r)))| ≤ θ * S.W r ∧
     |(q.site c : ℝ) - p.site (after (h*r))| ≤ θ * S.W r
 
-/-- L:sh-w2 at one radius, with E:sh-match-3 multiplied by B_r. The score
-c + pay p is v N - V B_r and the saving is the sum of the four σ_i. The slack
+/-- L:sh-w2 at one radius, with E:sh-match-3 multiplied by b(r). The score
+c + pay p is v N - V b(r) and the saving is the sum of the four σ_i. The slack
 of q is taken in its own class i, in the original l. -/
 def Rebuilds (q : Parameters) (S : Scales) (v r θ : ℝ) (σ : Fin 4 → ℝ) : Prop :=
   ∀ (O : Originals) (L R : ℝ) (Z Y f : Copies) (pts : Bool → Set (ℝ × Tag)),

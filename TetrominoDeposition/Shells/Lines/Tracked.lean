@@ -1,6 +1,6 @@
 /-
 Le Chen. E:tt-track with the target of a line. The least costs exist, and each is near
-the target of its panel. The number W is the offset ω B_r of the line. Book, Chapter 16.
+the target of its panel. The number W is the offset ω b(r) of the line. Book, Chapter 16.
 -/
 module
 

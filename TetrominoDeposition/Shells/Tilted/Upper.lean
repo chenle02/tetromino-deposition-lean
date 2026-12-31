@@ -1,7 +1,7 @@
 /-
 Le Chen. The upper bound of E:tt-both-costs, for all pairs of sites at once. The long
-join is used with at least Y intervals, so short joins are not needed. The error is Y B_t
-instead of a power of log m times B_t. Book, Chapter 16.
+join is used with at least Y intervals, so short joins are not needed. The error is Y b(t)
+instead of a power of log m times b(t). Book, Chapter 16.
 -/
 module
 

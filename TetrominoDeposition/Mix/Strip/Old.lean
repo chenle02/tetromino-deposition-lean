@@ -69,7 +69,7 @@ theorem scaled_old_paid :
   have hq := (scale_sqrt U hs₀ j).1
   have hx : 2*Real.sqrt ((j:ℝ)+1) ≤ j+2 := by
     nlinarith [Real.sq_sqrt (show 0 ≤ (j:ℝ)+1 by linarith),sq_nonneg (Real.sqrt ((j:ℝ)+1)-1)]
-  -- twice the error is at most R (j+2) B_s
+  -- twice the error is at most R (j+2) B(s)
   have he : 2*((exitError κ D C u k+3)*U.S.B (((j:ℝ)+1)*s)) ≤ R*((j:ℝ)+2)*U.S.B s := by
     have hR' : 0 ≤ R := by linarith
     have g₁ := mul_le_mul hR hq hB.le hR'
@@ -335,7 +335,7 @@ theorem outer_piece :
   exact ⟨e₁,hO ε C D u a y r R β lam G k j X p hε hC hk hD hu cut h hp h₁ h₂ hm hBr hR₁ hG hR hRw e₂
     hκ hc⟩
 
-/-- The hypotheses low and outer of Listed.single, with O = R B_s and σ = 4 R B_s. -/
+/-- The hypotheses low and outer of Listed.single, with O = R `U.b s` and σ = 4 R `U.b s`. -/
 theorem outside :
     Ev κ fun U s => ∀ (ε C D u a y y' r d R β lam G τ : ℝ) (k K n : ℕ) (X Y : AxisZ)
         (N : Set (ℝ × Tag)) (p : History) (q : ℕ → ℝ × Tag) (m : ℕ → ℕ),

@@ -146,7 +146,7 @@ theorem inward_bins (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M) {v : ℝ}
   have hBrh : B r ≤ B hh := hBmon r hh hr0 hrh
   have hBt0l : B t₀ ≤ B lr := hBmon t₀ lr le_rfl hl₀
   have hBt0h : B t₀ ≤ B hh := hBmon t₀ hh le_rfl (hr0.trans hrh)
-  -- B_h ≤ √M' B_r
+  -- B(h) ≤ √M' B(r)
   have hBhr : B hh ≤ sq * B r := by
     have q := (hrat r hh hr0 hrh).2.2
     rw [div_le_iff₀ hBr] at q
@@ -326,7 +326,7 @@ theorem inward_bins (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M) {v : ℝ}
     · rw [ENNReal.ofReal_mul hKf0, hKf, ENNReal.ofReal_toReal (followK_ne_top hc hCs)]
       refine mul_le_mul_of_nonneg_left (ENNReal.ofReal_le_ofReal (Real.exp_le_exp.mpr ?_))
         (by simp)
-      -- λ B_h²/B_l² ≥ c₀ M'^ν
+      -- λ B(h)²/B(l)² ≥ c₀ M'^ν
       have q := ratio_sq_down hR hl₀ (hlr_r.trans hrh)
       have hhl : sq ≤ hh / lr := by
         rw [le_div_iff₀ hlr0, hhh]; exact mul_le_mul_of_nonneg_left hlr_r (by linarith)

@@ -146,8 +146,8 @@ lemma count_pow {a k t : ℝ} (ha : 0 < a) (hk : 0 < k) (ht : 1 ≤ t) {J : ℕ}
           div_mul_cancel₀ a hk.ne']
 
 /-- J2 step 7, the last-stage cost. If h_J < 2 m_J ts (`last_stage`) then
-h_J ≤ A B_t u^{1/(2a)}: for 2^J ≥ t, h_J ≤ 1 ≤ B_t / β; otherwise J < log₂ t, so
-m_J ≤ 2 C₁ u^k (1 + J)^k ≤ 2 C₁ u^k E t^a (`count_pow`) and t^a ≤ t₀^a B_t / β
+h_J ≤ A B(t) u^{1/(2a)}: for 2^J ≥ t, h_J ≤ 1 ≤ B(t) / β; otherwise J < log₂ t, so
+m_J ≤ 2 C₁ u^k (1 + J)^k ≤ 2 C₁ u^k E t^a (`count_pow`) and t^a ≤ t₀^a B(t) / β
 (`ratio_low`), with β = B t₀ / R. -/
 lemma cost_absorb {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {C₁ ts : ℝ}
     (hC₁ : 1 ≤ C₁) (hts : 0 < ts) :
@@ -232,7 +232,7 @@ variable {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasu
   {α : unitInterval} {N : Ω → Counts} {M : Ω → Bits}
 
 /-- J2 steps 4–7 for one pair, on P. Except with P-probability ≤ (Cst + 16) e^{−u},
-`Joined` holds over [s, top] from x to y at cost K₂ B_t u^{1/(2a)} + v h_J
+`Joined` holds over [s, top] from x to y at cost K₂ B(t) u^{1/(2a)} + v h_J
 (h_J < 2 m_J ts): `pair_route`, both ends quiet a.s. (`quiet_at`), `joined_of_route`,
 and `clock_event` (the event depends on the clocks only). -/
 lemma pair_joined (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
@@ -265,7 +265,7 @@ lemma pair_joined (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
         (clock_event P _).symm
     _ ≤ _ := hP
 
-/-- J2 steps 4–7 for one pair, on P, at cost C B_t u^{1/(2a)}: `pair_joined` with the
+/-- J2 steps 4–7 for one pair, on P, at cost C B(t) u^{1/(2a)}: `pair_joined` with the
 last-stage cost v h_J absorbed by `cost_absorb` (ts raised to at least t₀). -/
 lemma pair_joined_cost (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
     {v : ℝ} {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {c C t₁ : ℝ}
@@ -303,7 +303,7 @@ lemma pair_joined_cost (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
     mul_le_mul_of_nonneg_left h1 (le_max_right _ _)
   nlinarith [h2, h3]
 
-/-- J2 steps 4–7 for one pair, on P, in route form at cost K B_t u^{1/(2a)}: the links of
+/-- J2 steps 4–7 for one pair, on P, in route form at cost K B(t) u^{1/(2a)}: the links of
 the chain for L:tt-join. `pair_route` with `cost_absorb`, moved to P by `clock_event`. -/
 lemma pair_route_cost (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
     {v : ℝ} {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {c C t₁ : ℝ}

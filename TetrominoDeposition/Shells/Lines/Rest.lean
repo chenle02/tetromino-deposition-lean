@@ -22,8 +22,8 @@ open Interior (CostComparison exitError exit_error_pos)
 variable {S : Scales} {v : ℝ → ℝ} {F : Shape} {B₀ : ℝ}
 
 /-- An old part o in a slab of length T, with ends in boxes about y and y'. It spans m+1
-panels. If m is small, it has a site at distance δ W_r from its end, and B_T is at most
-β B_r. Then it costs at least M B_r after the adjustment. -/
+panels. If m is small, it has a site at distance δ W_r from its end, and b(T) is at most
+β b(r). Then it costs at least M b(r) after the adjustment. -/
 theorem old_dear (hS : S.Physical v) (hF : F.Valid S v B₀) :
     ∀ᶠ T : ℝ in atTop, ∀ (ε C D u a y y' σ s₀ r δ β θ κ M m : ℝ) (k K : ℕ) (X : AxisZ)
       (o : History),

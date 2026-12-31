@@ -263,7 +263,7 @@ lemma big_cone (D : ℝ) {n : ℝ} (hn : 0 < n) :
     _ ≤ 1 * (U.q * (U.α * s)) := mul_le_mul_of_nonneg_right h (by positivity)
     _ = _ := one_mul _
 
-/-- The error of the cost comparison in a box of radius D, in units B_T. -/
+/-- The error of the cost comparison in a box of radius D, in units B(T). -/
 def exitError (κ : Const) (D C u : ℝ) (k : ℕ) : ℝ :=
   C * (u + Real.log (2 + κ.t₀) + Real.log (2 + D) + (k:ℝ) / κ.a) ^ k * κ.R
 

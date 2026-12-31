@@ -729,8 +729,8 @@ lemma stage_rate {A c b : ℝ} (hA : 0 ≤ A) (hc : 0 < c) (hb : b < 1 / 2) :
         conv_rhs => rw [split]
         ring
 
-/-- One stage of length h = 2ml under E:tt-R, in units W = B_l²: the start radius
-D B_h² is at most D R² (2m)^{2b} W and the end radius D B_{ml}² at least D m^{2a} W/R². -/
+/-- One stage of length h = 2ml under E:tt-R, in units W = B(l)²: the start radius
+D B(h)² is at most D R² (2m)^{2b} W and the end radius D B(ml)² at least D m^{2a} W/R². -/
 lemma stage_scales {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {l m D : ℝ}
     (hl : t₀ ≤ l) (hm : 1 ≤ m) (hD : 0 ≤ D) :
     D * B (2 * m * l) ^ 2 / B l ^ 2 ≤ D * R ^ 2 * (2 * m) ^ (2 * b) ∧
@@ -1049,8 +1049,8 @@ lemma last_stage {C₁ k₁ u t ts : ℝ} (hC₁ : 1 ≤ C₁) (hk₁ : 0 ≤ k�
   have := Nat.find_spec hex
   nlinarith
 
-/-- The cost levels of the stages sum to O(B_t u^{k₁}): T_j = (B_{l_j}/c)(m_j log max C 1
-+ 2(u+j)) with u + j ≤ m_j ≤ 2C₁(u+j)^{k₁} (k₁ ≥ 1), B_{l_j} ≤ R B_t (2^{-a})^j
+/-- The cost levels of the stages sum to O(B(t) u^{k₁}): T_j = (B(l_j)/c)(m_j log max C 1
++ 2(u+j)) with u + j ≤ m_j ≤ 2C₁(u+j)^{k₁} (k₁ ≥ 1), B(l_j) ≤ R B(t) (2^{-a})^j
 (`scale_down`) and `poly_geom_sum`. K₂ comes before u, t and J. -/
 lemma stages_cost {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {c C C₁ k₁ : ℝ}
     (hc : 0 < c) (hC₁ : 1 ≤ C₁) (hk₁ : 1 ≤ k₁) :
@@ -1244,7 +1244,7 @@ lemma directions_selector {α : unitInterval} {v : ℝ} {B : ℝ → ℝ} (hd : 
   exact ⟨c, C, t₁, F, hc, hC, hF⟩
 
 /-- The moments of a selector at a duration l ≥ t₁ on Ω × coins (as in
-`follow_directions`): the displacement in units B_l² and the cost at rate c/B_l. -/
+`follow_directions`): the displacement in units B(l)² and the cost at rate c/B(l). -/
 lemma selector_moments {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]
     {α : unitInterval} {N : Ω → Counts} {M : Ω → Cell.Bits} (h : MarkedClocks α P N M)
     {v : ℝ} {B : ℝ → ℝ} {c C t₁ : ℝ} {F : Time → Bool → Cell.Catalogue × ℝ → ℤ × ℤ}
@@ -1292,8 +1292,8 @@ def stagedWalk (Fj : ℕ → Bool → Cell.Catalogue × ℝ → ℤ × ℤ) {m :
   walkG (fun k => Fj (stageOf hm k)) (fun _ => yv) x₀ (fun k => (l (stageOf hm k) : ℝ) * v)
     (cut top fun k => l (stageOf hm k))
 
-/-- J2 step 4. With a Selector family and E:tt-R, the staged walk from x (|x − y| ≤ D B_t²) toward
-y is within D B_{h_J}² of y after the stages before J, at cost ≤ K₂ B_t u^{k₁} (k₁ = 1/(2a)),
+/-- J2 step 4. With a Selector family and E:tt-R, the staged walk from x (|x − y| ≤ D B(t)²) toward
+y is within D B(h_J)² of y after the stages before J, at cost ≤ K₂ B(t) u^{k₁} (k₁ = 1/(2a)),
 except with probability ≤ Cst e^{-u} on Ω × coins. C₁, K₂, Cst come before u, t, the sites and the
 space's data (G1). -/
 lemma stages_bound {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]

@@ -1,6 +1,6 @@
 /-
 Le Chen. The speed at two slopes, from the scales with both powers. Book, Chapter 16
-(for E:tt-dual). Also the growth of K_r(P₀) = r κ(P₀/B_r) / B_r, used for
+(for E:tt-dual). Also the growth of K_r(P₀) = r κ(P₀/b(r)) / b(r), used for
 E:tt-prescribe and E:tt-given-mean.
 -/
 module

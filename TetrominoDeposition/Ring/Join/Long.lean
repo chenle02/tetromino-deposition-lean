@@ -7,8 +7,8 @@ the walk (`walk_routes_ae`), moved to P by `clock_event`.
 
 The assembly (`tt_long_join`): for M' ≥ 16 reserve h = √M' r at both ends; the ends are
 `tt_route_at` at the base times s and s + M' r − h with t = h, tail parameter u = M'^{1/(2k)}
-and D_e = D + 1/B_{t₀}²; the middle is `follow_route` with m = ⌈K M'⌉ steps of length
-l = (M' r − 2h)/m along the linear target from ⌊z₂⌋ to z₁, ρ = B_h²; the gaps are stays
+and D_e = D + 1/B(t₀)²; the middle is `follow_route` with m = ⌈K M'⌉ steps of length
+l = (M' r − 2h)/m along the linear target from ⌊z₂⌋ to z₁, ρ = B(h)²; the gaps are stays
 (`route_stay`) and the pieces glue in `long_glue`. For M' < 16 the bound is trivial.
 -/
 module
@@ -41,7 +41,7 @@ def followK (c C : ℝ) : ℝ≥0∞ :=
 /-- J5, the middle part. The Selector walk of m steps of length l from x₀ at time `top`
 down to `stepEnd top (fun _ => l) m`, following the target y (moving ≤ c W_l/2 per step,
 starting within c m W_l/4), carries a route from x₀ to a site w with |y m − w| < ρ, of
-weight ≥ m l v − T, except with probability ≤ followK e^{−λρ/W_l} + C^m e^{−(c/B_l)T}. -/
+weight ≥ m l v − T, except with probability ≤ followK e^{−λρ/W_l} + C^m e^{−(c/B(l))T}. -/
 lemma follow_route (h : MarkedClocks α P N M) {v : ℝ} {B : ℝ → ℝ} {c C t₁ : ℝ}
     {F : Time → Bool → Catalogue × ℝ → ℤ × ℤ} (hS : Selector.{w} α v B c C t₁ F)
     (hc : 0 < c) (hC : 0 < C) {l top : Time} (hl : t₁ ≤ (l : ℝ)) (hB : 0 < B l) {m : ℕ}
@@ -294,7 +294,7 @@ theorem tt_long_join (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M) {v : ℝ
   have hBrh : B r ≤ B hh := hBmon r hh hr0 hrh
   have hBt0l : B t₀ ≤ B lr := hBmon t₀ lr le_rfl hl₀
   have hBt0h : B t₀ ≤ B hh := hBmon t₀ hh le_rfl (hr0.trans hrh)
-  -- B_h ≤ √M' B_r
+  -- B(h) ≤ √M' B(r)
   have hBhr : B hh ≤ sq * B r := by
     have q := (hrat r hh hr0 hrh).2.2
     rw [div_le_iff₀ hBr] at q
@@ -474,7 +474,7 @@ theorem tt_long_join (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M) {v : ℝ
     · rw [ENNReal.ofReal_mul hKf0, hKf, ENNReal.ofReal_toReal (followK_ne_top hc hCs)]
       refine mul_le_mul_of_nonneg_left (ENNReal.ofReal_le_ofReal (Real.exp_le_exp.mpr ?_))
         (by simp)
-      -- λ B_h²/B_l² ≥ c₀ M'^ν
+      -- λ B(h)²/B(l)² ≥ c₀ M'^ν
       have q := ratio_sq_down hR hl₀ (hlr_r.trans hrh)
       have hhl : sq ≤ hh / lr := by
         rw [le_div_iff₀ hlr0, hhh]; exact mul_le_mul_of_nonneg_left hlr_r (by linarith)

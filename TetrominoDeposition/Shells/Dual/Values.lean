@@ -59,7 +59,7 @@ lemma phi_mono {q q' : ℝ} (hq : 0 ≤ q) (hqq : q ≤ q') (hb : BddAbove (valu
 /-- The scale ratio used for both trial slopes. -/
 def m₀ (S : Scales) : ℝ := (2 * S.R ^ 2) ^ (1 - 2 * S.b)⁻¹
 
-/-- The slope constant: maximizers at u_r lie in (0, K/B_r]. -/
+/-- The slope constant: maximizers at u_r lie in (0, K/b(r)]. -/
 def K (S : Scales) : ℝ := S.R * m₀ S ^ S.b
 
 lemma one_le_m₀ : 1 ≤ m₀ S := by

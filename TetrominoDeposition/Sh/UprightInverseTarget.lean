@@ -22,11 +22,11 @@ open Graphical Speed
 universe u
 
 /-- The gain of g is positive away from zero, and t κ(1/B) = B has a solution with the elementary
-properties of B_t. -/
+properties of B(t). -/
 def Solvable (g : ℝ → ℝ) : Prop :=
   Cell.StrictSpeedGain g ∧ ∃ B : ℝ → ℝ, Cell.PhysicalScaleProps g B
 
-/-- E|∇P_t(0) - ∇F_t(0)| ≤ C/B_t for each pinned law of I3 at tilt zero. The profile is
+/-- E|∇P_t(0) - ∇F_t(0)| ≤ C/B(t) for each pinned law of I3 at tilt zero. The profile is
 independent of the clocks, and both fields evolve on the same clocks without repinning. -/
 def Gradient (B : ℝ → ℝ) : Prop :=
   ∃ C t₀ : ℝ, 0 < C ∧ 1 ≤ t₀ ∧

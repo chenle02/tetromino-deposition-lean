@@ -55,7 +55,7 @@ lemma chain_costs {n : Counts} {b : Marks} {v : ℝ} (τ : ℕ → Time) (z : �
     exact ⟨cs, q, hr, by rw [Finset.sum_range_succ]; linarith⟩
 
 /-- A link (s, top, x, y) is good: a route over (s, top] from x to y of cost
-≤ K B_{top−s} u'^k. -/
+≤ K B(top−s) u'^k. -/
 def linkBound (n : Counts) (b : Marks) (v K k u' : ℝ) (B : ℝ → ℝ) (τ : Time × Time × ℤ × ℤ) :
     Prop :=
   ∃ cs r, WeightedRoute n b τ.1 τ.2.2.1 (Ioc τ.1 τ.2.1) cs τ.2.2.2 r ∧
@@ -246,7 +246,7 @@ lemma bottom_chain_cost {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀
 
 /-- J2 step 7 (e), the central link, deterministic: if the central family is good, the
 level-0 grid point above the first end is joined to the level-0 grid point below the second
-end, at cost ≤ K B_d u^k for the duration d. -/
+end, at cost ≤ K B(d) u^k for the duration d. -/
 lemma central_cost {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R)
     {o v D t z ts D' K k u C₂ : ℝ} {n : Counts} {bm : Marks}
     (hD : 1 ≤ D) (hts : 0 < ts) (hC₂ : 16 * ts ≤ C₂) (hC₂t : 2 * t₀ ≤ C₂) (hu : 1 ≤ u)

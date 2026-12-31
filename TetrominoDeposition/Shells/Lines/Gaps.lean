@@ -22,7 +22,7 @@ open Interior (CostComparison exitError)
 variable {S : Scales} {v : ℝ → ℝ} {F : Shape} {B₀ : ℝ}
 
 /-- A path with both ends in boxes, about y and y', and a site at distance Δ from its
-end, costs at least Δ/(2 C B_T) up to the errors of the two pieces. -/
+end, costs at least Δ/(2 C b(T)) up to the errors of the two pieces. -/
 theorem gap_dear (hS : S.Physical v) (hF : F.Valid S v B₀) :
     ∀ᶠ T : ℝ in atTop, ∀ (ε C D u a y y' Δ : ℝ) (k : ℕ) (X : AxisZ) (p : History) (c : Layer),
       ε ∈ Ioo (0:ℝ) (1/4) → 1 ≤ C → 1 ≤ k → 0 < D → 1 ≤ u → Cutting X →

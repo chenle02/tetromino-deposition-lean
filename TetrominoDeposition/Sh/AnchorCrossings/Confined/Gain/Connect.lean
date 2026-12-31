@@ -28,7 +28,7 @@ open ForceRange (far far_one)
 
 variable {S : Scales} {F : Shape} {v : ℝ → ℝ} {B₀ : ℝ}
 
-/-- All pairs within A W_T of y are connected in duration T at cost at most G B_T. -/
+/-- All pairs within A W_T of y are connected in duration T at cost at most G b(T). -/
 theorem connect (f : S.Physical v) (g : F.Valid S v B₀) {ε C u : ℝ} (hε : 0 ≤ ε)
     (hC : 1 ≤ C) (hu : 1 ≤ u) (k : ℕ) (A : ℝ) (hA : 0 < A) :
     ∃ G : ℝ, 0 < G ∧ ∀ᶠ T : ℝ in atTop, ∀ (a : ℝ) (y : ℤ) (X : AxisZ),

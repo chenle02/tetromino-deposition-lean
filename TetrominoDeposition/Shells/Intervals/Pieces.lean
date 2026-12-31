@@ -20,7 +20,7 @@ open Variables (Scales Shape)
 open Interior (CostComparison allowance)
 
 /-- E:tt-piece at every scale l ≥ s, for ordinary paths in the slab with one
-end within M of y. The error e is relative to B_l. Duration zero is included. -/
+end within M of y. The error e is relative to b(l). Duration zero is included. -/
 def Lower (S : Scales) (F : Shape) (v ε e a T s y M : ℝ) (X : AxisZ) : Prop :=
   ∀ (l : ℝ) (p : History), s ≤ l → l ≤ T → p.Valid X none →
     a ≤ time p.first → time p.last ≤ a+T → p.duration ≤ l →
@@ -41,7 +41,7 @@ lemma time_mono_of {X : AxisZ} {p : History} (hp : p.Valid X none) :
     time p.first ≤ time p.last := Variables.time_mono hp.2.2.1
 
 /-- One event of P:tt-cost gives both bounds in every window of radius
-(D+V L^k) W_T, with an error of order B_l L^k, under the size test. -/
+(D+V L^k) W_T, with an error of order b(l) L^k, under the size test. -/
 lemma pieces (f : S.Physical v) (g : F.Valid S v B₀) {ε C V : ℝ} (hε : 0 ≤ ε) (hC : 1 ≤ C)
     (hV : 0 ≤ V) (k : ℕ) :
     ∃ E : ℝ, 1 ≤ E ∧ ∀ (a T D u s : ℝ) (y : ℤ) (X : AxisZ), 1 ≤ u → 0 ≤ D → S.t₀ ≤ s → s ≤ T →

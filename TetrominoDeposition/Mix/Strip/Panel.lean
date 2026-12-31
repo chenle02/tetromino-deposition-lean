@@ -20,7 +20,7 @@ open Shells Shells.Lines
 
 variable {κ : Const}
 
-/-- For every shorter duration the shape is at least linear, up to one unit B_t. -/
+/-- For every shorter duration the shape is at least linear, up to one unit B(t). -/
 theorem shape_linear :
     Ev κ fun U t => ∀ h z : ℝ, 0 ≤ h → h ≤ U.α*t →
       (|z|/U.S.B t-U.S.B t)/κ.C ≤ U.Φ h z := by
@@ -42,7 +42,7 @@ theorem shape_linear :
     exact hz
 
 /-- E:tt-panel-cost from the lower half of the cost comparison, when its error for the
-duration of the path is at most L B_t. -/
+duration of the path is at most L B(t). -/
 theorem panel_lower :
     Ev κ fun U t => ∀ (ε e L h z w : ℝ), 0 ≤ ε → ε ≤ 1/2 → 0 ≤ h → h ≤ U.α*t →
       e ≤ L*U.S.B t → (1-ε)*U.Φ h z-e ≤ w →
@@ -218,7 +218,7 @@ theorem cheap_range :
   linarith only [hm]
 
 /-- A path with both ends in boxes, about y and y', and a site at distance Δ from its
-end, costs at least Δ/(2 C B_T) up to the errors of the two pieces. -/
+end, costs at least Δ/(2 C B(T)) up to the errors of the two pieces. -/
 theorem gap_dear :
     Ev κ fun U T => ∀ (ε C D u a y y' Δ : ℝ) (k : ℕ) (X : AxisZ) (p : History) (c : Layer),
       ε ∈ Ioo (0:ℝ) (1/4) → 1 ≤ C → 1 ≤ k → 0 < D → 1 ≤ u → Cutting X →
@@ -277,7 +277,7 @@ theorem gap_range :
   rw [hW]
   linarith
 
-/-- The size of the enlarged box for a cost of at most E B_T. -/
+/-- The size of the enlarged box for a cost of at most E B(T). -/
 def wider (κ : Const) (D C u E : ℝ) (k : ℕ) : ℝ :=
   D+2*κ.C*(|E|+exitError κ D C u k+3)
 
@@ -330,7 +330,7 @@ theorem scaled_outer_range :
   exact ⟨hboth.1,hboth.2,hT ε C _ u a y y E k X p hε hC hk (hD.trans_le hD') hu cut h h hp
     h₁ h₂ hboth.1 hboth.2 hE⟩
 
-/-- Every part with an end in a box costs at least -E B_T. -/
+/-- Every part with an end in a box costs at least -E B(T). -/
 theorem scaled_part_floor :
     Ev κ fun U T => ∀ (ε C D u a y : ℝ) (k : ℕ) (X : AxisZ) (p : History),
       ε ∈ Ioo (0:ℝ) (1/4) → 1 ≤ C → 1 ≤ k → 0 < D → 1 ≤ u →
@@ -348,8 +348,8 @@ theorem scaled_part_floor :
   linarith
 
 /-- An old part o in a slab of length T, with ends in boxes about y and y'. It spans m+1
-panels. If m is small, it has a site at distance δ W_r from its end, and B_T is at most
-β B_r. Then it costs at least M B_r after the adjustment. -/
+panels. If m is small, it has a site at distance δ W_r from its end, and B(T) is at most
+β B(r). Then it costs at least M B(r) after the adjustment. -/
 theorem scaled_old_dear :
     Ev κ fun U T => ∀ (ε C D u a y y' σ s₀ r δ β θ lam M m : ℝ) (k K : ℕ) (X : AxisZ)
       (o : History),

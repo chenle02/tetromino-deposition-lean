@@ -99,7 +99,7 @@ def BookClauses (α : unitInterval) (v B : ℝ → ℝ) (σ : Gaussian.Law) [IsP
   FlatProfile.{u} α σ ∧ ZeroMeanSteps σ ∧ GrowthStationary.{u} α σ ∧
   -- the two constants
   StepVarianceOf σ D ∧ 0 < D ∧ ResponseAt.{u} α D Λ ∧ 0 < Λ ∧
-  -- the speed, and the scale with t κ(1/B_t) = B_t
+  -- the speed, and the scale with t κ(1/B(t)) = B(t)
   Mix.PhysicalSpeed.{u} α v ∧
   (∀ t : ℝ, 0 < t → 0 < B t ∧ t * (v (1 / B t) - v 0) = B t) ∧
   (∃ c C t₀ : ℝ, 0 < c ∧ 0 < t₀ ∧ ∀ t : ℝ, t₀ ≤ t → c * t ≤ B t ^ 3 ∧ B t ^ 3 ≤ C * t) ∧

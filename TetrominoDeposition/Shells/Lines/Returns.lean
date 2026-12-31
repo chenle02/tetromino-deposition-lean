@@ -46,7 +46,7 @@ theorem return_join (h : Cutting X) (hw : 0 < S.W s) (hk : 1 ≤ k)
     · rw [Interior.Pack.join_cost (hp.2.2.trans hq.2.1.symm),Nat.cast_succ]
       linarith only [hv,hv']
 
-/-- 4H² pieces suffice for a gain of H B_s in a quarter of the panel. -/
+/-- 4H² pieces suffice for a gain of H b(s) in a quarter of the panel. -/
 theorem piece_gain {f : ℝ → ℝ} (hS : S.Physical f) {H s : ℝ} (hH : 0 ≤ H) (hk : 1 ≤ k)
     (hk' : 4*H^2 ≤ k) (hs : S.t₀ ≤ s/(4*k)) : H*S.B s ≤ k*S.B (s/(4*k)) := by
   have hk₀ : (0:ℝ) < k := by exact_mod_cast hk

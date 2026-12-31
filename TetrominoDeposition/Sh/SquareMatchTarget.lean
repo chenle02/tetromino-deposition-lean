@@ -155,7 +155,7 @@ def Sees (X : AxisZ) (s : Vacancy.Trial) : Prop :=
   ∀ t : ℝ, ∀ i : ℤ, t ≠ 0 → t ≤ s.rest → (Launch X t (i,true) ↔ s.launchAt t i)
 
 /-- Test 2 and the position at the cut, both from R1, with all errors at
-most τ. Negative option slack is allowed up to τ B_r. -/
+most τ. Negative option slack is allowed up to τ b(r). -/
 structure Ready (S : Scales) (r L τ R : ℝ) (s : Vacancy.Trial) : Prop where
   valid : s.Valid
   quiet : s.Quiet

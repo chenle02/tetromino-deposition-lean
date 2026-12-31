@@ -62,7 +62,7 @@ lemma repeated (h : Regular μ) (law : ClockLaw μ) (cut : ∀ X, RegularAxis X 
     rw [pow_succ,mul_assoc,mul_comm (ζ^2),← mul_assoc,mul_comm]
     exact mul_le_mul h1 h2 (by positivity) ((sq_nonneg ζ).trans h1)
 
-/-- A connection with a gain of order B_T gives a return with any gain, at a
+/-- A connection with a gain of order b(T) gives a return with any gain, at a
 fixed multiple of the duration. -/
 theorem returns {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]
     {f : Ω → AxisZ} (mf : Measurable f) (reg : ∀ᵐ w ∂P, RegularAxis (f w))

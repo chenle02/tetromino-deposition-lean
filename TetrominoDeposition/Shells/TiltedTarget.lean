@@ -22,7 +22,7 @@ open Variables (Scales kappa)
 
 universe u
 
-/-- K_r(p) = r κ(p/B_r)/B_r (E:tt-K). -/
+/-- K_r(p) = r κ(p/b(r))/b(r) (E:tt-K). -/
 def gainAt (S : Scales) (v : ℝ → ℝ) (r p : ℝ) : ℝ := r * kappa v (p/S.B r) / S.B r
 
 /-- F_t(h) = max (h d - C(π)) over the paths of duration t from the output

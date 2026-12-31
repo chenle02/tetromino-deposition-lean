@@ -56,7 +56,7 @@ lemma finite_slope {ι : Type*} {s : Set ι} (hs : s.Finite) {d c : ι → ℝ} 
 lemma fromZero_finite {X : Cell.AxisZ} (h : FiniteSearch X) (t : ℝ) :
     {q | FromZero t X q}.Finite := h _ _ _ _
 
-/-- For each sign σ there is a best path at tilt p/B_r whose displacement D is
+/-- For each sign σ there is a best path at tilt p/b(r) whose displacement D is
 measurable, and σ E D is at least the slope of the mean score on that side. -/
 theorem extreme_mean {α : unitInterval} (hα : 0 < (α:ℝ)) {S : Scales} {v : ℝ → ℝ}
     (hS : S.Physical v) (hF : Cell.FixedTailBounds.{u} α v S.B) {P₀ : ℝ} (hP : 0 ≤ P₀) :

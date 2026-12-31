@@ -18,7 +18,7 @@ open TetrominoDeposition.Shells.Dual
 
 variable {S : Scales} {v : ℝ → ℝ}
 
-/-- The dual cost at a fixed multiple of u_r is at most a multiple of B_r/r. -/
+/-- The dual cost at a fixed multiple of u_r is at most a multiple of b(r)/r. -/
 lemma phi_multiple (h : Standing S v) (k : ℕ) :
     ∃ C T : ℝ, 0 < C ∧ S.t₀ ≤ T ∧ ∀ r, T ≤ r →
       BddAbove (values v (3^k*S.u r)) ∧ phi v (3^k*S.u r)*r ≤ C*S.B r := by

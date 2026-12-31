@@ -67,7 +67,7 @@ lemma lower_test (paths : Facts.{u}) {S : Scales} {v : ℝ → ℝ} (hS : S.Phys
     linarith
 
 /-- The lower free-end bound, E:tt-compact-lower. Durations M r with M ≥ 1 real,
-all tilts |h| ≤ P₀/B_r at once, allowance C M y at probability C exp(-c y). -/
+all tilts |h| ≤ P₀/b(r) at once, allowance C M y at probability C exp(-c y). -/
 lemma compact_lower (paths : Facts.{u}) {S : Scales} {v : ℝ → ℝ} (hS : S.Physical v)
     (hF : III2.FixedTails.{u} (v 0) S.B) {P₀ : ℝ} (hP : 0 ≤ P₀) :
     ∃ C c r₀ : ℝ, 0 < C ∧ 0 < c ∧ S.t₀ ≤ r₀ ∧

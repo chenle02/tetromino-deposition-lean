@@ -194,7 +194,7 @@ lemma stageOf_lt {m : ℕ → ℕ} (hm : ∀ j, 1 ≤ m j) {k J : ℕ} (hk : k <
 
 /-- J2 steps 4–6 for one pair: one route over (s, top] from the output x at top to the
 input y at s. Except with (P × coins)-probability ≤ (Cst + 16) e^{−u} there is a route of
-the clocks with v t − weight ≤ K₂ B_t u^{1/(2a)} + v h_J (h_J < 2 m_J ts): the walk's
+the clocks with v t − weight ≤ K₂ B(t) u^{1/(2a)} + v h_J (h_J < 2 m_J ts): the walk's
 steps carry routes of weight ≥ Q (`walk_routes_ae`, Selector route clause), glued with
 the last stage's route of weight ≥ 0 (`one_pair_last`) by `join_route`. -/
 lemma pair_route (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)

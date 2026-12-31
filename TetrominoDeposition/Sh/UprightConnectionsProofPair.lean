@@ -24,7 +24,7 @@ variable {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasu
 
 /-- J2 steps 4–6 for one pair: one route over (s, top] from the output x at top to the
 input y at s. Except with (P × coins)-probability ≤ (Cst + 16) e^{−u} there is a route of
-the clocks with v t − weight ≤ K₂ B_t u^{1/(2a)} + v h_J (h_J < 2 m_J ts): the walk's
+the clocks with v t − weight ≤ K₂ B(t) u^{1/(2a)} + v h_J (h_J < 2 m_J ts): the walk's
 steps carry routes of weight ≥ Q (`realize_walk`, WeightedSelector route clause), glued with
 the last stage's route of weight ≥ 0 (`pair_last`) by `join_weighted`. -/
 lemma pair_weight (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
@@ -92,7 +92,7 @@ lemma pair_weight (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
   have : (0 : ℝ) ≤ r2 := by exact_mod_cast hr2
   linarith
 
-/-- J2 steps 4–7 for one pair, on P, in route form at cost K B_t u^{1/(2a)}: the links of
+/-- J2 steps 4–7 for one pair, on P, in route form at cost K B(t) u^{1/(2a)}: the links of
 the chain for L:tt-join. `pair_weight` with `cost_absorb`, moved to P by `clock_event`. -/
 lemma pair_cost (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
     {v : ℝ} {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {c C t₁ : ℝ}

@@ -19,7 +19,7 @@ open Variables (Scales)
 
 universe u
 
-/-- a_{m,r}(p), the mean of F_{mr}(p/B_r) in units m B_r. -/
+/-- a_{m,r}(p), the mean of F_{mr}(p/b(r)) in units m b(r). -/
 def meanAt {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) (N : Ω → Counts) (M : Ω → Cell.Bits)
     (S : Scales) (v : ℝ → ℝ) (m : ℕ) (r : Time) (p : ℝ) : ℝ :=
   (∫ ω, excess N M v (p/S.B r) (m*r) ω ∂P)/(m*S.B r)
@@ -130,7 +130,7 @@ theorem mean_bounds {α : unitInterval} (hα : 0 < (α:ℝ)) {S : Scales} {v : �
     rw [show -s*-1 = s by ring] at this
     rwa [abs_of_nonpos hn]
 
-/-- Chebyshev at the scale m B_r. -/
+/-- Chebyshev at the scale m b(r). -/
 theorem mean_close (joins : Ring.Joins.{u}) {α : unitInterval} (hα : 0 < (α:ℝ)) {S : Scales}
     {v : ℝ → ℝ} (hv : Cell.CommonVelocityOn.{u} α v) (hS : S.Physical v)
     (hF : Cell.FixedTailBounds.{u} α v S.B) (hd : Ring.Join.Directions.{u} α (v 0) S.B) (P₀ : ℝ) :

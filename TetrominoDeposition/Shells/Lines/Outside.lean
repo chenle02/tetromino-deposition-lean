@@ -75,7 +75,7 @@ theorem Listed.outside {N : Set (ℝ × Tag)} {p : History} {n : ℕ} {q : ℕ �
       ((splice_before_lt_after _).le.trans h₁),h₂,h₃⟩
     exact (lt_of_after_le h₁).not_ge (h.le hi le_rfl)
 
-/-- The hypotheses low and outer of Listed.single, with O = R B_s and σ = 4 R B_s. -/
+/-- The hypotheses low and outer of Listed.single, with O = R b(s) and σ = 4 R b(s). -/
 theorem outside (hS : S.Physical v) (hF : F.Valid S v B₀) :
     ∀ᶠ s : ℝ in atTop, ∀ (ε C D u a y y' r d R β κ G τ : ℝ) (k K n : ℕ) (X Y : AxisZ)
         (N : Set (ℝ × Tag)) (p : History) (q : ℕ → ℝ × Tag) (m : ℕ → ℕ),

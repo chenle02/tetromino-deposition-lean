@@ -57,7 +57,7 @@ theorem sized (U : Units κ) {d D δ e H C R₀ D₁ : ℝ} (hd : 0 < d) (hd' : 
   have hs₀₀ : 0 ≤ s₀ := by linarith
   have hsK : 0 ≤ s₀/K := by positivity
   have hDt₀ : 0 ≤ D*(d/K) := by positivity
-  -- the small terms against B_r
+  -- the small terms against `U.b r`
   let x := stepCost κ D₁ C u ν*U.b s
   have hx : 0 ≤ x := mul_nonneg hL.le hbs.le
   let y := R₁*U.b s

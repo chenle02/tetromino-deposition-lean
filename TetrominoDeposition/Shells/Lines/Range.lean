@@ -41,7 +41,7 @@ theorem gap_range (hS : S.Physical v) (hF : F.Valid S v B₀) :
   rw [hW]
   linarith
 
-/-- The size of the enlarged box for a cost of at most E B_T. -/
+/-- The size of the enlarged box for a cost of at most E b(T). -/
 def wider (S : Scales) (F : Shape) (D C u E : ℝ) (k : ℕ) : ℝ :=
   D+2*F.C*(|E|+exitError S D C u k+3)
 

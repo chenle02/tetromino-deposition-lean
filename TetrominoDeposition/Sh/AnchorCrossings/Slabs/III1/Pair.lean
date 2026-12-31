@@ -26,7 +26,7 @@ variable {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasu
 
 /-- J2 steps 4–6 for one pair: one route over (s, top] from the output x at top to the
 input y at s. Except with (P × coins)-probability ≤ (Cst + 16) e^{−u} there is a route of
-the clocks with v t − word length ≤ K₂ B_t u^{1/(2a)} + v h_J (h_J < 2 m_J ts): the walk's
+the clocks with v t − word length ≤ K₂ B(t) u^{1/(2a)} + v h_J (h_J < 2 m_J ts): the walk's
 steps carry routes of word length ≥ Q (`walk_routes_ae`, Selector route clause), glued with
 the last stage's route of word length ≥ 0 (`one_pair_last`) by `join_route`. -/
 lemma pair_route (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
@@ -94,7 +94,7 @@ lemma pair_route (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
   have := Nat.cast_nonneg (α := ℝ) cs2.length
   linarith
 
-/-- J2 steps 4–7 for one pair, on P, in route form at cost K B_t u^{1/(2a)}: the links of
+/-- J2 steps 4–7 for one pair, on P, in route form at cost K B(t) u^{1/(2a)}: the links of
 the chain for L:tt-join. `pair_route` with `cost_absorb`, moved to P by `clock_event`. -/
 lemma pair_route_cost (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M)
     {v : ℝ} {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {c C t₁ : ℝ}

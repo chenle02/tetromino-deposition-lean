@@ -25,7 +25,7 @@ variable {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasu
 omit [IsProbabilityMeasure P] in
 /-- A family of links: finitely many tuples (s, top, x, y), each within the range of the
 one-pair estimate at parameter u' (`pair_cost` in the form `hpair`). Except with
-probability ≤ |T| Cst e^{−u'}, every link has a route of cost ≤ K B_{top−s} u'^k. -/
+probability ≤ |T| Cst e^{−u'}, every link has a route of cost ≤ K B(top−s) u'^k. -/
 lemma links_fail {v K Cst ts D k u' : ℝ} {B : ℝ → ℝ}
     (hpair : ∀ (u t : ℝ) (top s : Time) (x y : ℤ), 1 ≤ u → u * ts ≤ t → t ≤ (top : ℝ) →
       (s : ℝ) + t = top → |(y : ℝ) - x| ≤ D * B t ^ 2 →
@@ -52,7 +52,7 @@ lemma links_fail {v K Cst ts D k u' : ℝ} {B : ℝ → ℝ}
 /-- L:tt-join from base time o, in route form. For every
 D ≥ 1 there are C and k = max (1/(2a)) 1 such that, for 1 ≤ u and C u^k ≤ t, except with
 probability ≤ C e^{−u} the clocks are regular and every (s, r, x, y) with o ≤ s, r ≤ o + D t,
-t/2 ≤ r − s ≤ 2t and x, y within D W_t of z is joined in route form at cost C B_t u^k. -/
+t/2 ≤ r − s ≤ 2t and x, y within D W_t of z is joined in route form at cost C B(t) u^k. -/
 theorem inward_windows (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M) {v : ℝ} {B : ℝ → ℝ}
     {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) (hd : Choices.{w} α v B) {D : ℝ} (hD : 1 ≤ D) :
     ∃ C k : ℝ, 0 < C ∧ 0 < k ∧

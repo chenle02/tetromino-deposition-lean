@@ -39,7 +39,7 @@ def Penalties {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) (f : Ω → Axi
 
 variable {S : Scales} {s r v a : ℝ} {X : AxisZ}
 
-/-- N consecutive pieces from y with total cost at most N B_s, at least half of
+/-- N consecutive pieces from y with total cost at most N b(s), at least half of
 them with largest subcost at most r. -/
 def Good (S : Scales) (v a s r : ℝ) (y : ℤ) (N : ℕ) (X : AxisZ) : Prop :=
   ∃ (q : ℕ → History) (x : ℕ → ℤ), x 0 = y ∧

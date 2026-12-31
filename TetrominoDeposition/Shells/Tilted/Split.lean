@@ -62,7 +62,7 @@ lemma power_decay {c ν : ℝ} (hc : 0 < c) (hν : 0 < ν) (j : ℕ) :
   calc x^j*c^k ≤ (x^ν)^k*c^k := mul_le_mul_of_nonneg_right h₁ (by positivity)
     _ ≤ _ := by linarith
 
-/-- The choice Y = m^ε. All quantities are divided by B_r. -/
+/-- The choice Y = m^ε. All quantities are divided by the scale b(r). -/
 lemma power_choice {θ b : ℝ} (hθ : 0 < θ) (hb : b ≤ 1/2) :
     ∃ ε δ : ℝ, 0 < ε ∧ ε ≤ 1 ∧ 0 < δ ∧ δ ≤ 1 ∧ ∀ (A G : ℝ), 0 ≤ A → 0 ≤ G → ∀ x : ℝ, 1 ≤ x →
       A*((x^(-θ)*(G*x*x^ε)+G*x^b*x^ε)*(G*x*x^ε+x*(G*x^ε))+x*(G*x^ε)^2) ≤

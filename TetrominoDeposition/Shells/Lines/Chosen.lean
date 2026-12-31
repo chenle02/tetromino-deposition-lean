@@ -59,7 +59,7 @@ theorem sized (hS : S.Physical v) (hF : F.Valid S v B₀) (hd : 0 < d) (hd' : d 
   have hs₀₀ : 0 ≤ s₀ := by linarith
   have hsK : 0 ≤ s₀/K := by positivity
   have hDt₀ : 0 ≤ D*(d/K) := by positivity
-  -- the small terms against B_r
+  -- the small terms against b(r)
   let x := stepCost S F D₁ C (u) w κ*S.B s
   have hx : 0 ≤ x := mul_nonneg hL.le hbs.le
   let y := R₁*S.B s

@@ -402,7 +402,7 @@ lemma central_card_at {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a
 
 /-- J2 step 7 (e), the central link, deterministic: if the central family is good, the
 level-0 grid point above the first end is joined to the level-0 grid point below the second
-end, at cost ≤ K B_d u^k for the duration d. -/
+end, at cost ≤ K B(d) u^k for the duration d. -/
 lemma central_link_at {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R)
     {o v D t z ts D' K k u C₂ : ℝ} {n : Counts} {bm : Marks}
     (hD : 1 ≤ D) (hts : 0 < ts) (hC₂ : 16 * ts ≤ C₂) (hC₂t : 2 * t₀ ≤ C₂) (hu : 1 ≤ u)
@@ -672,7 +672,7 @@ variable {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasu
 /-- J2 step 7 (e), the L:tt-join clause from a base time o, in route form: for every
 D ≥ 1 there are C and k = max (1/(2a)) 1 such that, for 1 ≤ u and C u^k ≤ t, except with
 probability ≤ C e^{−u} the clocks are regular and every (s, r, x, y) with o ≤ s, r ≤ o + D t,
-t/2 ≤ r − s ≤ 2t and x, y within D W_t of z is joined in route form at cost C B_t u^k. -/
+t/2 ≤ r − s ≤ 2t and x, y within D W_t of z is joined in route form at cost C B(t) u^k. -/
 theorem tt_route_at (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M) {v : ℝ} {B : ℝ → ℝ}
     {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) (hd : Directions.{w} α v B) {D : ℝ} (hD : 1 ≤ D) :
     ∃ C k : ℝ, 0 < C ∧ 0 < k ∧

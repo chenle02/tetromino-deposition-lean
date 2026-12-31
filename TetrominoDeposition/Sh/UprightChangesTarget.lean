@@ -63,7 +63,7 @@ def Admitted (E : Bounds) (Φ : Finset (ℝ × ℝ × ℝ)) (S : Scales) (v r D 
 /-! ### Test 2 and the witnesses of one original -/
 
 /-- The part of test 2 on the system and its options, with every error at
-most τ. An option may beat the ordinary maximum by τ B_r. -/
+most τ. An option may beat the ordinary maximum by τ b(r). -/
 structure Ready (S : Scales) (r L τ R : ℝ) (d : Cuts.Data) (m : Counts) (o : Cut) : Prop where
   admissible : Windows.Admissible (Refill.system d m o)
   slack : 0 < L ∧ 5*L ≤ τ * S.B r
@@ -95,7 +95,7 @@ def face (u : ℝ) : Layer := before (o.1 + u*r - d.H)
 /-- y_J(u). -/
 def place (J : Bool) (u : ℝ) : ℝ := (((p J).site (face r d o u) : ℝ) - o.2) / S.W r
 
-/-- The cost from u to the end in units B_r. -/
+/-- The cost from u to the end in units b(r). -/
 def rest (J : Bool) (u : ℝ) : ℝ :=
   cost v ((p J).restrict (face r d o u) (pre 0)) / S.B r
 

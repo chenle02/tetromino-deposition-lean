@@ -47,7 +47,7 @@ def Power (S : Scales) (v : ℝ → ℝ) : Prop :=
     BddAbove (values v q) ∧ BddAbove (values v (l * q)) ∧
     phi v (l * q) ≤ C * l ^ (1 + S.a) * phi v q
 
-/-- E:tt-K: K_r(p) = r κ(p/B_r)/B_r is bounded on |p| ≤ P₀. -/
+/-- E:tt-K: K_r(p) = r κ(p/b(r))/b(r) is bounded on |p| ≤ P₀. -/
 def BoundedK (S : Scales) (v : ℝ → ℝ) : Prop :=
   ∀ P₀ : ℝ, ∃ M : ℝ, ∀ᶠ r in atTop, ∀ p, |p| ≤ P₀ →
     r * kappa v (p / S.B r) / S.B r ≤ M

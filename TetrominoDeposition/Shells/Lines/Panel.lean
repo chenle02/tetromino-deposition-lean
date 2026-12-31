@@ -24,7 +24,7 @@ open Interior (CostComparison exitError exit_error_pos exit_allowance)
 
 variable {S : Scales} {v : ℝ → ℝ} {F : Shape} {B₀ : ℝ}
 
-/-- For every shorter duration the shape is at least linear, up to one unit B_t. -/
+/-- For every shorter duration the shape is at least linear, up to one unit b(t). -/
 theorem shape_linear (hS : S.Physical v) (hF : F.Valid S v B₀) :
     ∀ᶠ t : ℝ in atTop, ∀ h z : ℝ, 0 ≤ h → h ≤ t →
       (|z|/S.B t-S.B t)/F.C ≤ F.Φ h z := by
@@ -43,7 +43,7 @@ theorem shape_linear (hS : S.Physical v) (hF : F.Valid S v B₀) :
     exact hz
 
 /-- E:tt-panel-cost from the lower half of the cost comparison, when its error for the
-duration of the path is at most L B_t. -/
+duration of the path is at most L b(t). -/
 theorem panel_lower (hS : S.Physical v) (hF : F.Valid S v B₀) :
     ∀ᶠ t : ℝ in atTop, ∀ (ε e L h z w : ℝ), 0 ≤ ε → ε ≤ 1/2 → 0 ≤ h → h ≤ t →
       e ≤ L*S.B t → (1-ε)*F.Φ h z-e ≤ w →

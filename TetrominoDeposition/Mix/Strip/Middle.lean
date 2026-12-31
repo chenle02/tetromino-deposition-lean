@@ -224,7 +224,7 @@ theorem finish_new {D C u ε : ℝ} {k : ℕ}
   have : 0 ≤ A*U.b s := mul_nonneg hA.le (zero_le_one.trans hB)
   linarith
 
-/-- The upper half between least costs. A return of the changed clocks saves H B_s at the
+/-- The upper half between least costs. A return of the changed clocks saves H `U.b s` at the
 site i, in the middle part of the panel. -/
 theorem up_new {D C u ε : ℝ} {k : ℕ}
     (hD : 0 < D) (hu : 1 ≤ u) (hC : 1 ≤ C) (hk : 1 ≤ k) (hε : ε ∈ Ioo (0:ℝ) (1/4))

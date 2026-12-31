@@ -51,7 +51,7 @@ lemma directions_selector {v : ℝ} {B : ℝ → ℝ} (hd : Directions.{w} v B) 
   exact ⟨c, C, t₁, F, hc, hC, hF⟩
 
 /-- The moments of a selector at a duration l ≥ t₁ on Ω × coins (as in
-`follow_directions`): the displacement in units B_l² and the cost at rate c/B_l. -/
+`follow_directions`): the displacement in units B(l)² and the cost at rate c/B(l). -/
 lemma selector_moments {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]
     {α : unitInterval} {N : Ω → Counts} {M : Ω → Cell.Bits} (h : MarkedClocks α P N M)
     {v : ℝ} {B : ℝ → ℝ} {c C t₁ : ℝ} {F : Time → Bool → Cell.Catalogue × ℝ → ℤ × ℤ}

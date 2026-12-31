@@ -27,7 +27,7 @@ def Covered {m : ℕ} (μ : Measure AxisZ) (a t y W w b h l τ : ℝ) (ends : Fi
     ∀ r, μ.real {X | (r,X) ∈ A} ≤ τ
 
 /-- The test at the radius r: the cylinder has the times [u-6r,u+6r] and the radius
-D W_r, the tested paths stay within (D-1) W_r with slack 2p B_r. Failure: some two are
+D W_r, the tested paths stay within (D-1) W_r with slack 2p b(r). Failure: some two are
 not within ω W_r, or do not meet in some interval of length l r. The tolerance p is
 chosen after D, τ, ω, l. -/
 def FailTest (μ : Measure AxisZ) (S : Scales) : Prop :=

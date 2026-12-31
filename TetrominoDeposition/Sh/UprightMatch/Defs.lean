@@ -32,7 +32,7 @@ abbrev Tested (E : Bounds) (Φ : Finset (ℝ × ℝ × ℝ)) (S : Scales) (v r h
 abbrev Admitted (E : Bounds) (Φ : Finset (ℝ × ℝ × ℝ)) (S : Scales) (v r D h R : ℝ)
     (Z : Copies) : Prop := Matching.Admitted E Φ S v r D h R Z
 
-/-- Tests 2 and R4 for one original system, with all slacks at most τ B_r. -/
+/-- Tests 2 and R4 for one original system, with all slacks at most τ b(r). -/
 structure Original (S : Scales) (r D₀ ξ ξ' w τ R : ℝ) (s : System) : Prop where
   good : Able s
   room : 8*r ≤ s.cut.1 ∧ 8*r ≤ s.rest ∧ s.hor ≤ R

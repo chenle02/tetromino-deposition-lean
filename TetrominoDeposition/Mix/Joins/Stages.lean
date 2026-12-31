@@ -98,7 +98,7 @@ lemma rules_exist (h : UniformDirections.{v}) :
 
 /-! ### The stages -/
 
-/-- The costs of the stages add up to at most K₂ B_t u^k₁, as in `Ring.Join.stages_cost`, with K₂
+/-- The costs of the stages add up to at most K₂ B(t) u^k₁, as in `Ring.Join.stages_cost`, with K₂
 chosen before the scale B. -/
 lemma stage_costs {a R c C C₁ k₁ : ℝ} (ha : 0 < a) (hR1 : 1 ≤ R)
     (hc : 0 < c) (hC₁ : 1 ≤ C₁) (hk₁ : 1 ≤ k₁) :

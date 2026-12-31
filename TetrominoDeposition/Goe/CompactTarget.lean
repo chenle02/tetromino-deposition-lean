@@ -120,7 +120,7 @@ def FieldClose (P : Measure Ω) (N : Ω → ℤ → ℝ≥0 → ℕ) (B : Ω →
     Tendsto (fun n : ℝ => (P.prod P) {ω | FarFromField (wholeAxis N B ω) c n M η ε}) atTop (𝓝 0)
 
 /-- What the model has to supply, at one scale S: the cost comparison P:tt-cost, the intervals
-of ordinary paths L:tt-ordinary, and B_t³ ≍ t. -/
+of ordinary paths L:tt-ordinary, and b(t)³ ≍ t. -/
 def SlabInputs (P : Measure Ω) (N : Ω → ℤ → ℝ≥0 → ℕ) (B : Ω → ℤ × ℕ → Bool) (v : ℝ → ℝ) :
     Prop :=
   ∃ S : Shells.Variables.Scales, S.Physical v ∧

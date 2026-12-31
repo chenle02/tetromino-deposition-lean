@@ -18,8 +18,8 @@ open Graphical Cell Ring.Join
 
 universe w
 
-/-- J2 step 4. With a WeightedSelector family and E:tt-R, the staged walk from x (|x − y| ≤ D B_t²)
-toward y is within D B_{h_J}² of y after the stages before J, at cost ≤ K₂ B_t u^{k₁}
+/-- J2 step 4. With a WeightedSelector family and E:tt-R, the staged walk from x (|x − y| ≤ D B(t)²)
+toward y is within D B(h_J)² of y after the stages before J, at cost ≤ K₂ B(t) u^{k₁}
 (k₁ = 1/(2a)), except with probability ≤ Cst e^{-u} on Ω × coins. C₁, K₂, Cst come
 before u, t and the sites. The proof uses Ring.Join.stages_walk directly. -/
 lemma staged_bound {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]

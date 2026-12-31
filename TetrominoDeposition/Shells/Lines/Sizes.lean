@@ -17,7 +17,7 @@ open Variables (Scales)
 
 variable {S : Scales} {v : ℝ → ℝ} {d : ℝ}
 
-/-- K panels save at least √(d K) B_r in units of the panel saving. -/
+/-- K panels save at least √(d K) b(r) in units of the panel saving. -/
 theorem saving_large (hS : S.Physical v) (hd : 0 < d) (hd' : d ≤ 1) {K : ℕ} (hK : 0 < K)
     {r : ℝ} (hr : S.t₀ ≤ d*r/K) : Real.sqrt (d*K)*S.B r ≤ K*S.B (d*r/K) := by
   have hk : (0:ℝ) < K := Nat.cast_pos.mpr hK
@@ -70,7 +70,7 @@ theorem short_scale (hS : S.Physical v) {β : ℝ} (hβ : 0 < β) :
   linarith
 
 /-- The constants of the parts between used launches: with s₀ the whole saving in units
-B_r, all three conditions of old_dear hold for large K and then for all large r. -/
+b(r), all three conditions of old_dear hold for large K and then for all large r. -/
 theorem constants (hS : S.Physical v) (hd : 0 < d) (hd' : d ≤ 1) {M δ F : ℝ} (hM : 0 ≤ M)
     (hδ : 0 < δ) (hF : 0 < F) : ∃ β θ : ℝ, 0 < β ∧ 0 < θ ∧ ∀ (m : ℕ) (C : ℝ),
       ∀ᶠ K : ℕ in atTop, 0 < K ∧ ∀ r : ℝ, S.t₀ ≤ d*r/K → ∀ R₁ : ℝ, 1 ≤ R₁ →

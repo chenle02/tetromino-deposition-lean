@@ -203,7 +203,7 @@ lemma bot_chain_at {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b 
 
 /-- J2 step 7 (e), the central link, deterministic: if the central family is good, the
 level-0 grid point above the first end is joined to the level-0 grid point below the second
-end, at cost ≤ K B_d u^k for the duration d. -/
+end, at cost ≤ K B(d) u^k for the duration d. -/
 lemma central_link_at {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R)
     {o v D t z ts D' K k u C₂ : ℝ} {n : Counts} {bm : Marks}
     (hD : 1 ≤ D) (hts : 0 < ts) (hC₂ : 16 * ts ≤ C₂) (hC₂t : 2 * t₀ ≤ C₂) (hu : 1 ≤ u)

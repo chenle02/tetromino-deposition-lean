@@ -35,7 +35,7 @@ theorem outer_part {R C L b c G σ s d r θ : ℝ} {K : ℕ} (m : ℕ) (hb : 0 <
 
 variable {S : Scales} {v : ℝ → ℝ} {F : Shape} {B₀ : ℝ}
 
-/-- Every part with an end in a box costs at least -E B_T. -/
+/-- Every part with an end in a box costs at least -E b(T). -/
 theorem part_floor (hS : S.Physical v) (hF : F.Valid S v B₀) :
     ∀ᶠ T : ℝ in atTop, ∀ (ε C D u a y : ℝ) (k : ℕ) (X : AxisZ) (p : History),
       ε ∈ Ioo (0:ℝ) (1/4) → 1 ≤ C → 1 ≤ k → 0 < D → 1 ≤ u →

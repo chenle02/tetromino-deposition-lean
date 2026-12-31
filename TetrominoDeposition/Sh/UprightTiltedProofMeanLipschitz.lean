@@ -22,7 +22,7 @@ open Shells.Tilted
 
 universe u
 
-/-- a_{m,r}(p), the mean of F_{mr}(p/B_r) in units m B_r. -/
+/-- a_{m,r}(p), the mean of F_{mr}(p/b(r)) in units m b(r). -/
 def meanAt {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) (N : Ω → Counts) (M : Ω → Cell.Bits)
     (S : Scales) (v : ℝ → ℝ) (m : ℕ) (r : Time) (p : ℝ) : ℝ :=
   (∫ ω, barExcess N M v (p/S.B r) (m*r) ω ∂P)/(m*S.B r)
@@ -121,7 +121,7 @@ theorem mean_bounds (paths : UprightPaths.{u}) {S : Scales} {v : ℝ → ℝ}
     rw [show -s*-1 = s by ring] at this
     rwa [abs_of_nonpos hn]
 
-/-- Chebyshev at the scale m B_r. -/
+/-- Chebyshev at the scale m b(r). -/
 theorem mean_close (paths : UprightPaths.{u}) {S : Scales}
     {v : ℝ → ℝ} (hv : Upright.Speed.{u} v) (hS : S.Physical v)
     (hF : Upright.FixedTails.{u} (v 0) S.B) (hd : Upright.TwoBins.{u} (v 0) S) (P₀ : ℝ) :

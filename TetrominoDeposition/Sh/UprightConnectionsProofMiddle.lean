@@ -25,7 +25,7 @@ variable {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasu
 /-- J5, the middle part. The WeightedSelector walk of m steps of length l from x₀ at time `top`
 down to `stepEnd top (fun _ => l) m`, following the target y (moving ≤ c W_l/2 per step,
 starting within c m W_l/4), carries a route from x₀ to a site w with |y m − w| < ρ, of
-weight ≥ m l v − T, except with probability ≤ followK e^{−λρ/W_l} + C^m e^{−(c/B_l)T}. -/
+weight ≥ m l v − T, except with probability ≤ followK e^{−λρ/W_l} + C^m e^{−(c/B(l))T}. -/
 lemma middle_route (h : MarkedClocks α P N M) {v : ℝ} {B : ℝ → ℝ} {c C t₁ : ℝ}
     {F : Time → Bool → Catalogue × ℝ → ℤ × ℤ} (hS : WeightedSelector.{w} α v B c C t₁ F)
     (hc : 0 < c) (hC : 0 < C) {l top : Time} (hl : t₁ ≤ (l : ℝ)) (hB : 0 < B l) {m : ℕ}

@@ -18,7 +18,7 @@ open Variables (Scales)
 variable {S : Scales} {v : ℝ → ℝ} {d : ℝ}
 
 /-- The constants of the parts between used launches, with θ below a given bound: with s₀ the whole saving in units
-B_r, all three conditions of old_dear hold for large K and then for all large r. -/
+b(r), all three conditions of old_dear hold for large K and then for all large r. -/
 theorem constants_below (hS : S.Physical v) (hd : 0 < d) (hd' : d ≤ 1) {M δ F : ℝ} (hM : 0 ≤ M)
     (hδ : 0 < δ) (hF : 0 < F) {θ₀ : ℝ} (hθ₀ : 0 < θ₀) :
     ∃ β θ : ℝ, 0 < β ∧ 0 < θ ∧ θ ≤ θ₀ ∧ ∀ (m : ℕ) (C : ℝ),

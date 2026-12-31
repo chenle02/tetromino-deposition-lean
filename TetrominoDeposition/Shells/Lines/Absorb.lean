@@ -1,6 +1,6 @@
 /-
-Le Chen. The lost saving 4 R B_s of each panel pays for the errors, which grow as the
-square root of the number of panels. So the errors need no bound in units of B_r. Book,
+Le Chen. The lost saving 4 R b(s) of each panel pays for the errors, which grow as the
+square root of the number of panels. So the errors need no bound in units of b(r). Book,
 Chapter 16.
 -/
 module
@@ -69,7 +69,7 @@ theorem old_dear_paid (hS : S.Physical v) (hF : F.Valid S v B₀) :
   have hq := (scale_sqrt hS hs₀ j).1
   have hx : 2*Real.sqrt ((j:ℝ)+1) ≤ j+2 := by
     nlinarith [Real.sq_sqrt (show 0 ≤ (j:ℝ)+1 by linarith),sq_nonneg (Real.sqrt ((j:ℝ)+1)-1)]
-  -- twice the error is at most R (j+2) B_s
+  -- twice the error is at most R (j+2) b(s)
   have he : 2*((exitError S D C u k+3)*S.B (((j:ℝ)+1)*s)) ≤ R*((j:ℝ)+2)*S.B s := by
     have hR' : 0 ≤ R := by linarith
     have g₁ := mul_le_mul hR hq hB.le hR'

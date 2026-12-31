@@ -28,7 +28,7 @@ universe u
 
 variable {S : Scales} {v : ℝ → ℝ}
 
-/-- Both cost bounds with the error C B_t Y over one duration t. -/
+/-- Both cost bounds with the error C b(t) Y over one duration t. -/
 def BlockGood (S : Scales) (v : ℝ → ℝ) (c C q₁ L Y : ℝ) (X : AxisZ) (a t : ℝ) : Prop :=
   CostBelow v c q₁ L X a t (C*S.B t*Y) ∧ CostAbove v C q₁ L X a t (C*S.B t*Y)
 

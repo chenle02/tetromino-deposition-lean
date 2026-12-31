@@ -47,7 +47,7 @@ def OldWindows (q : Parameters) (S : Scales) (v r : ℝ) : Prop :=
 
 /-- L:sh-w3 at one radius. In every assignment (k,l) with an admitted filling
 the windows work, the three arrays are those of the original l, and the
-ordinary maximum gains the saving up to one unit B_r. -/
+ordinary maximum gains the saving up to one unit b(r). -/
 def Matches (q : Parameters) (S : Scales) (v r : ℝ) (σ : Fin 4 → ℝ) : Prop :=
   ∀ (O : Originals) (L R : ℝ) (Z Y f : Copies) (pts : Bool → Set (ℝ × Tag)),
     O.Pass q S v r L R Z → O.Changed q S v r R σ pts Z Y f →

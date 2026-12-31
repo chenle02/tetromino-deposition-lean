@@ -63,7 +63,7 @@ structure Change (Q : Region) {V : Type} [MeasurableSpace V]
   stays : ∀ X x, (∃ p ∈ pts X x, ∃ z, Launch X.1 p.1 z) → c X x = X
 
 /-- One line and its offset: the positions at the two faces of the strip, in units
-W_r, and ω, in units B_r. -/
+W_r, and ω, in units b(r). -/
 abbrev Datum := ℝ × ℝ × ℝ
 
 /-- The position at scaled time s in a strip of scaled duration d. -/
@@ -85,7 +85,7 @@ def Follows (S : Scales) (v a r d e s : ℝ) (l : Datum) (X : AxisZ) : Prop :=
     Near S a r d e l p ∧ p.cost v ≤ (-s+l.2.2+e)*S.B r
 
 /-- Conclusion 2: a segment that uses an added launch, also by a stay, and has cost at
-most (-s+H) B_r takes nearly the whole strip, near one line, at nearly full cost. -/
+most (-s+H) b(r) takes nearly the whole strip, near one line, at nearly full cost. -/
 def Single (S : Scales) (v a r d e s H : ℝ) {k : ℕ} (l : Fin k → Datum)
     (N : Set (ℝ × Tag)) (X : AxisZ) : Prop :=
   ∀ p : History, p.Valid X none → before a ≤ p.first → p.last ≤ after (a+d*r) →

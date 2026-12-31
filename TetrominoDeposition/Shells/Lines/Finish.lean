@@ -96,7 +96,7 @@ theorem stay_link (hY : RegularAxis Y) (cut : Cutting Y) {t δ h v r : ℝ} (hδ
 
 variable {S : Scales} {v : ℝ → ℝ} {F : Shape} {B₀ : ℝ}
 
-/-- The cost of an old connection, in units B_s. It depends on the parameter u, so it is
+/-- The cost of an old connection, in units b(s). It depends on the parameter u, so it is
 named here: later u grows with the number of panels. -/
 def linkCost (S : Scales) (F : Shape) (D C u : ℝ) (k : ℕ) : ℝ :=
   2*F.C*(1+16*D)^F.m+exitError S D C u k
@@ -105,7 +105,7 @@ def linkCost (S : Scales) (F : Shape) (D C u : ℝ) (k : ℕ) : ℝ :=
 def stepRange (S : Scales) (F : Shape) (D C u : ℝ) (k : ℕ) : ℝ :=
   2*F.C*(linkCost S F D C u k+2*(exitError S D C u k+3))
 
-/-- The cost of the pieces of a panel step, in units B_s; w is the velocity. -/
+/-- The cost of the pieces of a panel step, in units b(s); w is the velocity. -/
 def stepCost (S : Scales) (F : Shape) (D C u w : ℝ) (k : ℕ) : ℝ :=
   |w|+2*linkCost S F D C u k+1
 

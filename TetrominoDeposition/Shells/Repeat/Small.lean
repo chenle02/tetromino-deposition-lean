@@ -1,5 +1,5 @@
 /-
-Le Chen. Proof. The errors of P:tt-cost on pieces of length of order B_s are o(B_s), and
+Le Chen. Proof. The errors of P:tt-cost on pieces of length of order b(s) are o(b(s)), and
 the error on the whole slab is o(s). Book, Chapter 16.
 -/
 module
@@ -21,7 +21,7 @@ open Variables (Scales)
 
 variable {S : Scales} {w : ℝ → ℝ}
 
-/-- B_s is at least a multiple of s^a. -/
+/-- b(s) is at least a multiple of s^a. -/
 lemma height_lower (h : S.Physical w) :
     ∃ c : ℝ, 0 < c ∧ ∀ s, S.t₀ ≤ s → c*s^S.a ≤ S.B s := by
   have h0 := h.t₀_pos
@@ -115,7 +115,7 @@ theorem small (h : S.Physical w) {u M C G l ρ : ℝ} (hu : 1 ≤ u) (hM : 0 ≤
   have hB := height_atTop h
   set E' := E*(1/c)^((1-S.b)/2) with hE'
   have hE0 : 0 < E' := by positivity
-  -- the logarithms against a power of B_s
+  -- the logarithms against a power of b(s)
   have key : ∀ s, S.t₀ ≤ s → logs S u M s^k ≤ E'*S.B s^((1-S.b)/2) := by
     intro s hs
     have hs0 := h0.trans_le hs

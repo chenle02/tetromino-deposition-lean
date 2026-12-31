@@ -37,7 +37,7 @@ lemma root_sq {x : ℝ} (h : 0 ≤ x) : x ^ (2 / 3 : ℝ) = root x ^ 2 := by
 lemma root_eight {x : ℝ} (h : 0 ≤ x) : root (8 * x) = 2 * root x := by
   rw [root_mul (by norm_num) h, show (8 : ℝ) = 2 ^ 3 by norm_num, cube_root (by norm_num)]
 
-/-- B_t is of order t^(1/3). -/
+/-- B(t) is of order t^(1/3). -/
 lemma scale_root {B : ℝ → ℝ} (hB : ∀ t, 0 < t → 0 < B t)
     (h : ∃ l L : ℝ, 0 < l ∧ ∀ᶠ t : ℝ in atTop, l * t ≤ B t ^ 3 ∧ B t ^ 3 ≤ L * t) :
     ∃ b₁ b₂ t₁ : ℝ, 0 < b₁ ∧ 1 ≤ b₂ ∧ ∀ t, t₁ ≤ t → b₁ * root t ≤ B t ∧ B t ≤ b₂ * root t := by

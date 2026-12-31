@@ -111,7 +111,7 @@ lemma tilt_grid {S : Scales} {v : ℝ → ℝ} (h : Dual.Standing S v) {Q ξ : �
     nlinarith
 
 /-- L:tt-bins, lower bound. Every path from a window of the axis, over K units
-of time r and with slope in the range, costs at least its value less ξ K B_r. The
+of time r and with slope in the range, costs at least its value less ξ K b(r). The
 threshold on r does not depend on K. -/
 theorem lower_bins {α : unitInterval} {S : Scales} {v : ℝ → ℝ} (h : Dual.Standing S v)
     (hT : TiltBound.{u} α S v) {D Q ξ : ℝ} (hD : 0 < D) (hQ : 0 ≤ Q) (hξ : 0 < ξ) :

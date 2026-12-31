@@ -45,7 +45,7 @@ theorem joined_local {a s : ℝ} {A B J : Set ℤ} {D : Region} (h1 : D.lo ≤ a
   refine propext ((hE.2 X hX).trans (Iff.trans ⟨key X Y he,key Y X ?_⟩ (hE.2 Y hY).symm))
   exact fun t ht z hz => (he t ht z hz).symm
 
-/-- N consecutive pieces from y with total cost at most N B_s, at least half of
+/-- N consecutive pieces from y with total cost at most N b(s), at least half of
 them with largest subcost at most r. -/
 def Good (S : Scales) (v a s r : ℝ) (y : ℤ) (N : ℕ) (X : AxisZ) : Prop :=
   ∃ (q : ℕ → History) (x : ℕ → ℤ), x 0 = y ∧

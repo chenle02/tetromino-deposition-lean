@@ -60,7 +60,7 @@ def Admitted (E : Bounds) (Φ : Finset (ℝ × ℝ × ℝ)) (S : Scales) (v r D 
       ¬ Launch (assigned S r D Z k l) (h*r) z) ∧
     Tested E Φ S v r h R (assigned S r D Z k l)
 
-/-- Tests 2 and 3 for one original system, with all slacks at most τ B_r. -/
+/-- Tests 2 and 3 for one original system, with all slacks at most τ b(r). -/
 structure Original (S : Scales) (r D₀ ξ ξ' w τ R : ℝ) (s : System) : Prop where
   good : s.Admissible
   room : 8*r ≤ s.cut.1 ∧ 8*r ≤ s.rest ∧ s.hor ≤ R

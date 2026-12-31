@@ -20,7 +20,7 @@ open Shells Shells.Lines
 
 variable {κ : Const}
 
-/-- All errors of size a power of log(2K) in one panel are a small part of B_r, after K
+/-- All errors of size a power of log(2K) in one panel are a small part of `U.b r`, after K
 and then r. The strip has length d r and K panels. -/
 theorem panel_small (κ : Const) {d e : ℝ} (hd : 0 < d)
     (hd' : d ≤ 1) (m : ℕ) (C : ℝ) (he : 0 < e) :
@@ -49,7 +49,7 @@ theorem panel_small (κ : Const) {d e : ℝ} (hd : 0 < d)
   have h₄ : e/κ.R*(κ.R*U.b r) = e*U.b r := by field_simp
   linarith only [h₁,h₃,h₄]
 
-/-- K panels save at least √(d K) B_r in units of the panel saving. -/
+/-- K panels save at least √(d K) `U.b r` in units of the panel saving. -/
 theorem saving_large (U : Units κ) {d : ℝ} (hd : 0 < d) (hd' : d ≤ 1) {K : ℕ} (hK : 0 < K)
     {r : ℝ} (hr : κ.t₀ ≤ U.α*(d*r/K)) : Real.sqrt (d*K)*U.b r ≤ K*U.b (d*r/K) := by
   have hk : (0:ℝ) < K := Nat.cast_pos.mpr hK
@@ -179,7 +179,7 @@ theorem numbers (κ : Const) {D C A₀ : ℝ} {L D' u : ℕ → ℝ} {k : ℕ} (
   · change _ ≤ exitError κ D C (u₁ K) k+3+(L K+4*A K); linarith [E₁ K]
 
 /-- The constants of the parts between used launches, with θ below a given bound: with s₀ the whole
-saving in units B_r, all three conditions of old_dear hold for large K and then for all large r. -/
+saving in units `U.b r`, all three conditions of old_dear hold for large K and then for all large r. -/
 theorem constants_below (κ : Const) {d : ℝ} (hd : 0 < d) (hd' : d ≤ 1) {M δ F : ℝ} (hM : 0 ≤ M)
     (hδ : 0 < δ) (hF : 0 < F) {θ₀ : ℝ} (hθ₀ : 0 < θ₀) :
     ∃ β θ : ℝ, 0 < β ∧ 0 < θ ∧ θ ≤ θ₀ ∧ ∀ (m : ℕ) (C : ℝ),
@@ -238,7 +238,7 @@ theorem constants_below (κ : Const) {d : ℝ} (hd : 0 < d) (hd' : d ≤ 1) {M �
         _ = 2*θ*(d*r) := by field_simp
         _ ≤ 2*θ*r := by gcongr; exact mul_le_of_le_one_left hr₀.le hd'
 
-/-- A power of log(2K) times B_s is a small part of B_r. -/
+/-- A power of log(2K) times `U.b s` is a small part of `U.b r`. -/
 theorem bound_small {f : ℕ → ℝ} (h : LogBound f) {d : ℝ} (hd : 0 < d)
     (hd' : d ≤ 1) {e : ℝ} (he : 0 < e) :
     ∀ᶠ K : ℕ in atTop, 0 < K ∧ ∀ (U : Units κ) (r : ℝ), κ.t₀ ≤ U.α*(d*r/K) →
@@ -260,7 +260,7 @@ theorem exit_mono {D D' C u u' : ℝ} (k : ℕ) (hD : 0 ≤ D) (hD' : D ≤ D')
   refine mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left ?_ hC) κ.R_pos.le
   exact pow_le_pow_left₀ (by linarith) (by linarith) k
 
-/-- The enlarged box of an outside part of cost at most G B_r, for all its lengths T. -/
+/-- The enlarged box of an outside part of cost at most G `U.b r`, for all its lengths T. -/
 theorem wider_le (U : Units κ) {d : ℝ} (hd : 0 < d) (hd' : d ≤ 1)
     {K : ℕ} (hK : 0 < K) {r T D C u G : ℝ} (k : ℕ) (hr : κ.t₀ ≤ U.α*(d*r/K)) (hT : d*r/K ≤ T)
     (hG : 0 ≤ G) :
@@ -293,7 +293,7 @@ theorem wider_le (U : Units κ) {d : ℝ} (hd : 0 < d) (hd' : d ≤ 1)
   have := mul_le_mul_of_nonneg_left h₄ (show 0 ≤ 2*κ.C by linarith)
   linarith
 
-/-- The outside parts: for a cost of at most G B_r the length is at most τ r and the range
+/-- The outside parts: for a cost of at most G `U.b r` the length is at most τ r and the range
 at most ρ W_r. The constants β and λ come before K, and K before r. -/
 theorem fit (κ : Const) {d : ℝ} (hd : 0 < d) (hd' : d ≤ 1) {G ρ τ F κ₀ : ℝ} (hG : 0 ≤ G)
     (hρ : 0 < ρ) (hτ : 0 < τ) (hF : 0 < F) (hκ₀ : 0 < κ₀) :

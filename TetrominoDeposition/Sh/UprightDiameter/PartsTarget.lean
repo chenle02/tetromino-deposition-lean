@@ -67,7 +67,7 @@ def ConfinedGain (μ : Measure AxisZ) (S : Scales) (v : ℝ) : Prop :=
         R.Local (fun X => X ∈ E) ∧ R.Increasing E ∧ p ≤ μ.real E
 
 /-- Restrict the ordinary interval lemma to a fixed list over the full
-duration and slack B_s. In the pair case use displacement at most
+duration and slack b(s). In the pair case use displacement at most
 2 K W_T and start radius K W_T. D is the start radius in the free case.
 The constants may absorb the enlargement from D to D+K. -/
 def Ordinary {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) (f : Ω → AxisZ)

@@ -1,6 +1,6 @@
 /-
 Le Chen. T:goe-flat, L:goe-compact, step 1: the cost comparison, the intervals of ordinary paths and
-B_t³ ≍ t hold on every marked clock space, at one scale of the speed of the book. Book, Chapter 18
+b(t)³ ≍ t hold on every marked clock space, at one scale of the speed of the book. Book, Chapter 18
 (the use of P:tt-cost and L:tt-ordinary).
 -/
 module

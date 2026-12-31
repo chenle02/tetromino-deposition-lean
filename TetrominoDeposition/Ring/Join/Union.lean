@@ -1,7 +1,7 @@
 /-
 Le Chen. Joins, stage J2 step 7 (e): the union for L:tt-join. Book, Chapter 16.
 
-Fixed t, u ≥ 1, D ≥ 1 and centre z; W_h = B_h². The ends are (s, y) and (r, x) with
+Fixed t, u ≥ 1, D ≥ 1 and centre z; W_h = B(h)². The ends are (s, y) and (r, x) with
 s, r ∈ [0, D t], t/2 ≤ r − s ≤ 2t, and sites in [z − D W_t, z + D W_t]. Every event
 below is at deterministic grid times and sites, so the union over real s, r is finite;
 `joined_inner` (via `ends_joined`) handles the windows at the real ends.
@@ -21,9 +21,9 @@ below is at deterministic grid times and sites, so the union over real s, r is f
     each level-J grid time, for each end site: at most (D+4)(2 D W_{t₀} + 1)(1+t)² per end
     (`walk_count`), each failing with probability ≤ e^{−α h_J/16}; distance < M_J ≤ α h_J/4
     once h_J ≥ H (`width_small`, b < 1/2).
-(5) Costs (`total_cost`): links Σ_j K B_{2h_j} (12(u+j))^{k₀} ≤ K R 12^{k₀} B_t S u^{k₀}
-    (`link_width`, `level_sum`), each side; central ≤ 2 K B_t u^{k₀} (`central_width`); end
-    windows v((r−s) − (g₂−g₁)) ≤ max(v,0) 4 h_J ≤ A B_t u (`end_cost`). Here k₀ = 1/(2a)
+(5) Costs (`total_cost`): links Σ_j K B(2h_j) (12(u+j))^{k₀} ≤ K R 12^{k₀} B(t) S u^{k₀}
+    (`link_width`, `level_sum`), each side; central ≤ 2 K B(t) u^{k₀} (`central_width`); end
+    windows v((r−s) − (g₂−g₁)) ≤ max(v,0) 4 h_J ≤ A B(t) u (`end_cost`). Here k₀ = 1/(2a)
     and the final exponent is k = max(1/(2a), 1).
 
 Order of the constants. From α, B (`Ratios`: t₀, a, b, R) and the selector (c, C, t₁):
@@ -136,8 +136,8 @@ lemma poly_geom {a k : ℝ} (ha : 0 < a) (hk : 0 ≤ k) :
 
 /-- J2 step 7 (e), the cost sum over the levels: Σ_{j<L} (2h_j/t)^a (u + j)^k ≤ S u^k with S
 independent of t, u, L (h_j = `levelLen t j`, so 2h_j/t = 1/(16·8^j)). With
-B_{t'} ≤ R B_t (2h_j/t)^a for a level-j link of duration t' ≤ 2h_j (`ratio_up`), the link
-costs sum to at most C B_t u^k. -/
+B(t') ≤ R B(t) (2h_j/t)^a for a level-j link of duration t' ≤ 2h_j (`ratio_up`), the link
+costs sum to at most C B(t) u^k. -/
 lemma level_sum {a k : ℝ} (ha : 0 < a) (hk : 0 ≤ k) :
     ∃ S : ℝ, 0 ≤ S ∧ ∀ (t u : ℝ) (L : ℕ), 0 < t → 1 ≤ u →
       ∑ j ∈ Finset.range L, (2 * levelLen t j / t) ^ a * (u + j) ^ k ≤ S * u ^ k := by
@@ -396,7 +396,7 @@ lemma end_sum {C₂ κ u t : ℝ} {J : ℕ} (hC₂ : 1 ≤ C₂) (hu : 0 ≤ u) 
     _ ≤ 4 * (257 * C₂) ^ 2 * exp (-u) := mul_le_mul_of_nonneg_left h4 (by positivity)
 
 /-- The ends' extra cost: with h_J ≤ 8 C₂ (u + J + 1) (maximality of J) and 2^J < t,
-max(v,0) · 4 h_J ≤ A B_t u (`count_pow`, `ratio_low`), as in `cost_absorb`. -/
+max(v,0) · 4 h_J ≤ A B(t) u (`count_pow`, `ratio_low`), as in `cost_absorb`. -/
 lemma end_cost {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {v C₂ : ℝ}
     (hC₂ : 0 ≤ C₂) :
     ∃ A : ℝ, 0 ≤ A ∧ ∀ (u t hJ : ℝ) (J : ℕ), 1 ≤ u → t₀ ≤ t → (2 : ℝ) ^ J < t →
@@ -472,7 +472,7 @@ lemma link_dist {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) 
   linarith
 
 /-- A link (s, top, x, y) is good: a route over (s, top] from x to y of cost
-≤ K B_{top−s} u'^k. -/
+≤ K B(top−s) u'^k. -/
 def linkOK (n : Counts) (b : Marks) (v K k u' : ℝ) (B : ℝ → ℝ) (τ : Time × Time × ℤ × ℤ) :
     Prop :=
   ∃ cs r, Route n b τ.1 τ.2.2.1 (Ioc τ.1 τ.2.1) cs τ.2.2.2 r ∧
@@ -861,7 +861,7 @@ lemma gridSite_gap {M : ℤ} (hM : 0 < M) (x y : ℤ) :
 
 /-- J2 step 7 (e), the central link, deterministic: if the central family is good, the
 level-0 grid point above the first end is joined to the level-0 grid point below the second
-end, at cost ≤ K B_d u^k for the duration d. -/
+end, at cost ≤ K B(d) u^k for the duration d. -/
 lemma central_link {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R)
     {v D t z ts D' K k u C₂ : ℝ} {n : Counts} {bm : Marks}
     (hD : 1 ≤ D) (hts : 0 < ts) (hC₂ : 16 * ts ≤ C₂) (hC₂t : 2 * t₀ ≤ C₂) (hu : 1 ≤ u)
@@ -1113,7 +1113,7 @@ lemma joined_of_good {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a 
     (NNReal.coe_lt_coe.mp (by rw [NNReal.coe_add, c4, cw]; linarith)) topW mid botW
   convert j using 2
 
-/-- One link's width: for t₀ ≤ d ≤ 2h ≤ t, B_d ≤ R B_t (2h/t)^a. -/
+/-- One link's width: for t₀ ≤ d ≤ 2h ≤ t, B(d) ≤ R B(t) (2h/t)^a. -/
 lemma link_width {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {d h t : ℝ}
     (hd : t₀ ≤ d) (hdh : d ≤ 2 * h) (ht : 2 * h ≤ t) : B d ≤ R * B t * (2 * h / t) ^ a := by
   have ht₀ : 1 ≤ t₀ := hR.1
@@ -1128,7 +1128,7 @@ lemma link_width {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R)
   have h3 : 0 ≤ R * B t := mul_nonneg (by linarith) (hB t (by linarith)).le
   exact h1.trans (mul_le_mul_of_nonneg_left h2 h3)
 
-/-- The central link's width: for t₀ ≤ t and 0 ≤ d ≤ 2t, B_d ≤ 2 B_t (monotonicity below t,
+/-- The central link's width: for t₀ ≤ t and 0 ≤ d ≤ 2t, B(d) ≤ 2 B(t) (monotonicity below t,
 the square-root clause above). -/
 lemma central_width {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {d t : ℝ}
     (hd : t₀ ≤ d) (ht : t₀ ≤ t) (hdt : d ≤ 2 * t) : B d ≤ 2 * B t := by
@@ -1143,7 +1143,7 @@ lemma central_width {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b
     rw [div_le_iff₀ hBt] at h1
     nlinarith
 
-/-- J2 step 7 (e), the cost sum: the cost in `joined_of_good` is ≤ C B_t u^k, with
+/-- J2 step 7 (e), the cost sum: the cost in `joined_of_good` is ≤ C B(t) u^k, with
 k = max (1/(2a)) 1 and C from the level sum, the central link and the end windows. -/
 lemma total_cost {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R)
     {v t K u C₂ S A : ℝ} {J : ℕ} (hK : 0 ≤ K) (hC₂t : 2 * t₀ ≤ C₂) (hu : 1 ≤ u) (ht : 0 < t)
@@ -1330,7 +1330,7 @@ variable {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasu
 omit [IsProbabilityMeasure P] in
 /-- A family of links: finitely many tuples (s, top, x, y), each within the range of the
 one-pair estimate at parameter u' (`pair_route_cost` in the form `hpair`). Except with
-probability ≤ |T| Cst e^{−u'}, every link has a route of cost ≤ K B_{top−s} u'^k. -/
+probability ≤ |T| Cst e^{−u'}, every link has a route of cost ≤ K B(top−s) u'^k. -/
 lemma tuples_fail {v K Cst ts D k u' : ℝ} {B : ℝ → ℝ}
     (hpair : ∀ (u t : ℝ) (top s : Time) (x y : ℤ), 1 ≤ u → u * ts ≤ t → t ≤ (top : ℝ) →
       (s : ℝ) + t = top → |(y : ℝ) - x| ≤ D * B t ^ 2 →
@@ -1374,7 +1374,7 @@ lemma walks_fail (h : MarkedClocks α P N M) {hh : Time} (hh0 : 0 < hh)
 /-- J2 step 7 (e), the L:tt-join clause of `Joins`: for every D ≥ 1 there are C and
 k = max (1/(2a)) 1 such that, for 1 ≤ u and C u^k ≤ t, except with probability
 ≤ C e^{−u} every (s, r, x, y) with r ≤ D t, t/2 ≤ r − s ≤ 2t and x, y within D W_t of z is
-joined at cost C B_t u^k. -/
+joined at cost C B(t) u^k. -/
 theorem tt_join (hα : 0 < (α : ℝ)) (h : MarkedClocks α P N M) {v : ℝ} {B : ℝ → ℝ}
     {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) (hd : Directions.{w} α v B) {D : ℝ} (hD : 1 ≤ D) :
     ∃ C k : ℝ, 0 < C ∧ 0 < k ∧

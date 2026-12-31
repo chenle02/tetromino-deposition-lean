@@ -47,7 +47,7 @@ theorem log_small {a : ℝ} (ha : 0 < a) (m : ℕ) (C : ℝ) {e : ℝ} (he : 0 <
         mul_le_mul_of_nonneg_left h₁.le (by positivity)
     _ = e*(K:ℝ)^a := by field_simp
 
-/-- All errors of size a power of log(2K) in one panel are a small part of B_r, after K
+/-- All errors of size a power of log(2K) in one panel are a small part of b(r), after K
 and then r. The strip has length d r and K panels. -/
 theorem panel_small {S : Scales} {v : ℝ → ℝ} (hS : S.Physical v) {d e : ℝ} (hd : 0 < d)
     (hd' : d ≤ 1) (m : ℕ) (C : ℝ) (he : 0 < e) :

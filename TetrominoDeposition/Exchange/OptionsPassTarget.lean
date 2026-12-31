@@ -55,7 +55,7 @@ structure Witnesses (l : Ordered.Offers) (N h t : ℝ) (x : ℤ) (X : AxisZ) (p 
   apart : ∀ c, IsLayer none c → before 0 ≤ c → c ≤ before t → (p false).site c ≠ (p true).site c
 
 /-- J5a. New clocks in the cylinder at r, and the estimates at r before and after. The slack h
-is at most B_r. The constant C₁ of the count is chosen after C and Λ. -/
+is at most b(r). The constant C₁ of the count is chosen after C and Λ. -/
 def EvidenceSupply : Prop :=
   ∀ (S : Scales) (f : ℝ → ℝ) (v K K₀ C C₁ Λ δ η D N M h r t t₁ : ℝ) (x : ℤ) (l : Ordered.Offers)
     (X Y : AxisZ) (p : Bool → History),

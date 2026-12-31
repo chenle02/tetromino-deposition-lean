@@ -86,7 +86,7 @@ lemma flat_tail {α : unitInterval} {v B : ℝ → ℝ} (hF : Cell.FixedTailBoun
   exact hbad fun i q hw => flat_control hω.1 hn.1 hn.2 hw
 
 /-- The lower free-end bound, E:tt-compact-lower. Durations M r with M ≥ 1 real,
-all tilts |h| ≤ P₀/B_r at once, allowance C M y at probability C exp(-c y). -/
+all tilts |h| ≤ P₀/b(r) at once, allowance C M y at probability C exp(-c y). -/
 lemma compact_lower {α : unitInterval} {S : Scales} {v : ℝ → ℝ} (hS : S.Physical v)
     (hF : Cell.FixedTailBounds.{u} α v S.B) {P₀ : ℝ} (hP : 0 ≤ P₀) :
     ∃ C c r₀ : ℝ, 0 < C ∧ 0 < c ∧ S.t₀ ≤ r₀ ∧

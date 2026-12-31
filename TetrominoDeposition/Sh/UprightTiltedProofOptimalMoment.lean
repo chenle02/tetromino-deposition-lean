@@ -25,7 +25,7 @@ universe u
 
 open Shells.Costs
 
-/-- The best scores at three neighbouring tilts, in units B_r. -/
+/-- The best scores at three neighbouring tilts, in units b(r). -/
 def reach {Ω : Type*} (N : Ω → Counts) (M : Ω → Cell.Bits) (S : Scales) (v : ℝ → ℝ)
     (r p : ℝ) (t : Time) (ω : Ω) : ℝ :=
   max |barExcess N M v (p/S.B r) t ω|

@@ -72,10 +72,10 @@ lemma staged_pair {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabi
 
 /-- J2 steps 4 and 5 for one pair, with the last stage chosen. Constants C₁, K₂, Cst, ts
 are chosen before u, t and the sites. Here α > 0. For u ≥ 1, t ≥ u ts, top = s + t and
-|y − x| ≤ D B_t² there is a J (`last_stage` at ts) with steps ≥ max t₀ t₁ before J,
+|y − x| ≤ D B(t)² there is a J (`last_stage` at ts) with steps ≥ max t₀ t₁ before J,
 h_J < 2 m_J ts, the walk's last
 cut at s + h_J, and, except with (P × coins)-probability ≤ (Cst + 16) e^{−u}: the walk ends
-within D B_{h_J}² of y at cost ≤ K₂ B_t u^{1/(2a)} and a route of weight ≥ 0 joins its
+within D B(h_J)² of y at cost ≤ K₂ B(t) u^{1/(2a)} and a route of weight ≥ 0 joins its
 end at s + h_J to y at s. ts = max(t₀, t₁, H, 16/α) with H from `last_scale`. -/
 lemma pair_last {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasure P]
     {α : unitInterval} (hα : 0 < (α : ℝ)) {N : Ω → Counts} {M : Ω → Cell.Bits}
