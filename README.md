@@ -77,11 +77,22 @@ Many other lemmas of the book are proved on the way. This list names only the re
 
 ## What is not proved
 
-- The other results of the book. This repository covers the results in the tables above and what their proofs need.
+- The other results of the book. This repository covers the results in the tables above and what their proofs need. It does not cover the paragraph "Two mixtures" after Theorem 1.19, whose proof is not in the book.
 - That the summaries above, or the text of the book, say the same as the Lean statements. Lean checks proofs. Whether a definition describes the right model is a question for a reader. See "How to read a statement".
 - Values of constants, except those written in a statement. "Of order t^(2/3)" means that constants exist.
 - The limit law for tetrominoes or for mixtures, a limit for several sites or times together, and any statement about a rate of convergence. The two GOE results concern one site, a flat start and the single cell with a fixed α > 0.
 - The simulations in the book.
+
+Four propositions of the book are proved there on paper. Their Lean proofs are in progress and are not part of this version. All four concern the single cell with a fixed 0 < α ≤ 1.
+
+| No. | Label | In words | Status |
+|---|---|---|---|
+| 17.9.1 | `P:rc-speed-limit` | Take the limit in time first. As L → ∞, L times the difference between the ring speed at tilt p/√L and the untilted line speed tends to Λ(p² − D)/2, locally uniformly in p. | proved on paper; Lean proof in progress |
+| 17.10.1 | `P:rc-bridge` | Remove the tilt p/√L and pin the stationary profile at zero. Let W be its width. As L → ∞ with p bounded, the profile divided by √L converges in law to a Brownian bridge of variance rate D, and W²/L converges in law with all fixed positive moments. | proved on paper; Lean proof in progress |
+| 18.26.1 | `P:goe-small-slopes` | The speed on the line has curvature Λ at zero slope. As t and L grow, b(t)³/t tends to Λ/2 and T(L)/L^(3/2) tends to 2/Λ. | proved on paper; Lean proof in progress |
+| 18.27.1 | `P:goe-profile-law` | For any single admissible initial profile and any one dyadic time in (0, 1], each subsequential limit of the rescaled rewards gives the same law of the whole output profile as the reference model. | proved on paper; Lean proof in progress |
+
+In these rows D and Λ are the constants of 1.3 and 1.4: on the line the variance of the sum of l consecutive stationary slopes grows as Dl, and Λ measures the response to a small tilt. The scale b(t) is that of 1.9. T(L) is the time that a surface of slope 1/√L needs to gain the height √L over a flat one, at their limiting speeds on the line. An initial profile f is admissible if it is continuous with f(x)/x² → 0 as |x| → ∞, or finite on a nonempty finite set of points and −∞ elsewhere.
 
 ## Axioms
 

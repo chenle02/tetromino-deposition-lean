@@ -10,6 +10,7 @@ authors:
 license: Apache-2.0
 repository-code: "https://github.com/chenle02/tetromino-deposition-lean"
 version: 1.0.0
+date-released: "2026-12-31"
 abstract: >-
   Lean 4 proofs of the main results of the book Tetromino deposition, height
   fluctuations and KPZ scaling. The book and its source are in the repository

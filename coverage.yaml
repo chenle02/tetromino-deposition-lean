@@ -16,7 +16,7 @@ rows:
   inputs: []
 - paper:
     number: Theorem 1.2
-    title: Crossover at order $L^{3/2}$
+    title: Family-Vicsek crossover at order $L^{3/2}$
     label: T:rc-powers
   class: same-assumptions
   claims:
