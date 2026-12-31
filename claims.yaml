@@ -63,7 +63,7 @@ claims:
 - id: tetromino-deposition-lean/fixed-comparison
   decl: TetrominoDeposition.Cell.fixedComparison
   kind: theorem
-  summary: '0 < α ≤ 1 fixed, t large: the variance is comparable to the square of a scale B_t that is defined by
+  summary: '0 < α ≤ 1 fixed, t large: the variance is comparable to the square of a scale b(t) that is defined by
     the speed as a function of the slope.'
   file: TetrominoDeposition/Cell/FixedComparison/Closure.lean
   status: reusable
@@ -161,7 +161,7 @@ claims:
   decl: TetrominoDeposition.Cell.fixedScale
   kind: theorem
   summary: '0 < α ≤ 1 fixed, t large: the variance and all moments of spatial differences in terms of the scale
-    B_t, and the growth exponents in terms of the speed.'
+    b(t), and the growth exponents in terms of the speed.'
   file: TetrominoDeposition/Cell/FixedScale/Closure.lean
   status: reusable
 - id: tetromino-deposition-lean/rc-scales
