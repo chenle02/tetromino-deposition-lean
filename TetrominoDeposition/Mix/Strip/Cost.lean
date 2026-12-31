@@ -123,7 +123,7 @@ theorem width_ratio (U : Units κ) {r s t : ℝ} (hs : κ.t₀ ≤ U.α*s) (hr :
   change U.S.B r^2*t ≤ U.S.B s^2
   exact le_of_mul_le_mul_left (by linarith) hr₀
 
-/-- The cost of an old connection, in units B(s). It depends on the parameter u, so it is
+/-- The cost of an old connection, in units `U.b s`. It depends on the parameter u, so it is
 named here: later u grows with the number of panels. -/
 def linkCost (κ : Const) (D C u : ℝ) (k : ℕ) : ℝ :=
   2*κ.C*(1+16*D)^κ.m+exitError κ D C u k
@@ -132,7 +132,7 @@ def linkCost (κ : Const) (D C u : ℝ) (k : ℕ) : ℝ :=
 def stepRange (κ : Const) (D C u : ℝ) (k : ℕ) : ℝ :=
   2*κ.C*(linkCost κ D C u k+2*(exitError κ D C u k+3))
 
-/-- The cost of the pieces of a panel step, in units B(s); V bounds the velocity. -/
+/-- The cost of the pieces of a panel step, in units `U.b s`; V bounds the velocity. -/
 def stepCost (κ : Const) (D C u : ℝ) (k : ℕ) : ℝ :=
   κ.V+2*linkCost κ D C u k+1
 
