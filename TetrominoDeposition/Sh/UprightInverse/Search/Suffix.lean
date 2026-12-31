@@ -31,7 +31,7 @@ private lemma short_iff {n : Counts} (hn : good n) (s : Time) (J : Set ℤ)
     exists_congr fun _ => and_congr_right fun _ => by constructor <;> intro h <;> linarith only [h]
 
 /-- The fixed upper tail ranges over all earlier cuts at time T. To bound
-an age s ≤ T at scale B(T), translate the whole interval to (T-s,T].
+an age s ≤ T at scale b(T), translate the whole interval to (T-s,T].
 Only the countable endpoint reader crosses the equality of laws. -/
 lemma shortExcess_bound {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
     [IsProbabilityMeasure P] {N : Ω → Counts} {v C c t₀ z : ℝ} {b : ℝ → ℝ}

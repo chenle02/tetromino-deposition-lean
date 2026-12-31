@@ -61,7 +61,7 @@ lemma failure_small {κ : ℝ} (hκ : 0 < κ) (q : ℕ) :
   nlinarith
 
 /-- `BothEnds` at every large age, on the clocks with coins: m is of order
-B(t)², the mean cost is of order B(t) and the failure probability is below
+B(t)², the mean cost counted on success is at most C B(t) and the failure probability is below
 any fixed power of 1/t. The constants precede the clock space. -/
 theorem bothEnds_supply {α : unitInterval} {v B : ℝ → ℝ}
     (hI : ∀ t, 0 < t → t * kappa v (1 / B t) = B t) (hl : Tendsto B atTop atTop)

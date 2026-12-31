@@ -14,12 +14,12 @@ open Filter
 
 namespace TetrominoDeposition.Shells.Variables
 
-/-- σ of, from the upper power b of E:tt-R. -/
+/-- σ = 1/b_* - 2 of the book, where b_* is the upper exponent `S.b` of E:tt-R. -/
 def Scales.sigma (S : Scales) : ℝ := 1 / S.b - 2
 
 /-- For physical scales: σ > 0; the ratio of the speed gains at two slopes up
 to 1/b(t₀); and the lower bound on K_r(P₀) with one constant c for
-all P₀, where the threshold on r may depend on P₀. -/
+all P₀ ≥ 1, where the threshold on r may depend on P₀. -/
 def SpeedRatio : Prop :=
   ∀ (S : Scales) (v : ℝ → ℝ), S.Physical v →
     0 < S.sigma ∧

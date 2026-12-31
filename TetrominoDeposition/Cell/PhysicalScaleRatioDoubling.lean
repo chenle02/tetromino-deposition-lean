@@ -1,6 +1,6 @@
 /-
 Le Chen. From a uniform good-group probability and IntervalPenalty / flatRisk tails to a
-positive-probability simultaneous sample, and hence a scale doubling B(J t) > 2 B(t). Book,
+positive-probability simultaneous sample, and hence a scale doubling b(J t) > 2 b(t). Book,
 Chapter 15.
 -/
 module
@@ -21,7 +21,7 @@ universe u
 
 namespace PhysicalScaleRatio
 
-/-- There are `J > 1` and `t₂ ≥ 1` such that `2 * B t < B (J * t)` for all `t ≥ t₂`. -/
+/-- There are `J > 1` and `t₂ ≥ 1` such that `2 * Bf t < Bf (J * t)` for all `t ≥ t₂`. -/
 lemma doubling_of_inputs {Ω : Type u} [MeasurableSpace Ω] {P : Measure Ω}
     [IsProbabilityMeasure P] {α : unitInterval} {v Bf : ℝ → ℝ}
     {N : Ω → Counts} {M : Ω → Bits}

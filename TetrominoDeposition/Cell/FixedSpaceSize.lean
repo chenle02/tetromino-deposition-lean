@@ -119,7 +119,7 @@ lemma height_diff [IsProbabilityMeasure P] (hm : MarkedClocks α P N M) (t : Tim
   refine integral_congr_ae (he.mono fun ω h => ?_)
   simp only [g, h, abs_neg]
 
-/-- Below the scale B the flat height is as rough as the stationary profile. -/
+/-- For √m ≤ k B(t) the flat height is as rough as the stationary profile. -/
 lemma flat_rough {α : unitInterval} {B : ℝ → ℝ} (tp : TwoProfileBounds.{u} α B) :
     ∃ c k t₀ : ℝ, 0 < c ∧ 0 < k ∧ ∀ (Ω : Type u) [MeasurableSpace Ω] (P : Measure Ω)
       [IsProbabilityMeasure P] (N : Ω → Counts) (M : Ω → Bits), MarkedClocks α P N M →

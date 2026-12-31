@@ -76,7 +76,7 @@ end BlockCompareProof
 
 open BlockCompareProof
 
-/-- The normalized squares differ by at most (√l / B(t))^(1/7) in second norm. -/
+/-- The normalized squares differ by at most a constant times (√l / B(t))^(1/7) in second norm. -/
 theorem blockCompare : BlockCompareSupply.{u} := by
   intro α ha B v₀ σ hB hgrad hσ hflat
   obtain ⟨C, t₀, hC, hgrad⟩ := hgrad
