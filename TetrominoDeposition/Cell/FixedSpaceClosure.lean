@@ -1,7 +1,7 @@
 /-
 Le Chen. T:fixed-space, the proof: spatial moments of the flat height at every time t > 0,
 with real orders. Early times use the depth of the search and the even powers of the vacancy
-identity; late times use the integer estimates at the scale min(√d, B t) of `flatSize`.
+identity; late times use the integer estimates at the scale min(√d, B(t)) of `flatSize`.
 -/
 module
 

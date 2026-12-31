@@ -42,7 +42,7 @@ def Linked (X : Diagram S) (s t : ℝ) (x y : ℤ) (K : ℝ) (ω : S) : Prop :=
     t * X.speed 0 - (X.d * q - X.drift * t) ≤ K
 
 /-- The facts of the scale that the grids use: one function B gives the scale at all ages from t₀
-on, with these ratios, and B t ≤ √t. -/
+on, with these ratios, and B(t) ≤ √t. -/
 def ScaleFn (X : Diagram S) (t₀ a b R : ℝ) (B : ℝ → ℝ) : Prop :=
   Ratios B t₀ a b R ∧ ∀ s, t₀ ≤ s → IsScale X s (B s) ∧ B s ≤ √s ∧ ∀ A, IsScale X s A → A = B s
 

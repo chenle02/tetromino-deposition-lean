@@ -1,6 +1,6 @@
 /-
 Le Chen. FixedTests step 1 proved: the three tests at the first allowance. Book, Chapter 15.
-M₀ = max(12/η, 2C + 4), C the oscillation constant at q = 2; t₀ makes α t ≥ 1 and B t ≥ max(1,
+M₀ = max(12/η, 2C + 4), C the oscillation constant at q = 2; t₀ makes α t ≥ 1 and B(t) ≥ max(1,
 1/√α).
 -/
 module

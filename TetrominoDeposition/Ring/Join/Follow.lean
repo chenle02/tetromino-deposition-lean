@@ -922,11 +922,11 @@ variable {Ω : Type w} [MeasurableSpace Ω] {P : Measure Ω} [IsProbabilityMeasu
   {α : unitInterval} {N : Ω → Counts} {M : Ω → Cell.Bits}
 
 /-- J1 (E:tt-follow) from L:tt-directions. The constants c, C, t₁ of `Directions`
-come before the space. For a duration l ≥ t₁ with B l > 0 its selector F drives
+come before the space. For a duration l ≥ t₁ with B(l) > 0 its selector F drives
 the walk on Ω × coins (`coin_space`); every step's moments come from the
 Directions clauses through `dir_moments`. Conclusions: the first line by
-`follow_walk` (distance in units W = B l², ρ = 1 − cλ/4, K = e^{c²/2}C) and the
-second by `cost_walk` (cost at rate c/B l, Markov). -/
+`follow_walk` (distance in units W = B(l)², ρ = 1 − cλ/4, K = e^{c²/2}C) and the
+second by `cost_walk` (cost at rate c/B(l), Markov). -/
 lemma follow_directions {v : ℝ} {B : ℝ → ℝ} (h : MarkedClocks α P N M)
     (hd : Directions.{w} α v B) :
     ∃ c C t₁ : ℝ, 0 < c ∧ 0 < C ∧ ∀ l : Time, t₁ ≤ (l : ℝ) → 0 < B l →

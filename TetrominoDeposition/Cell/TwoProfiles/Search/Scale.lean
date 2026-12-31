@@ -29,7 +29,7 @@ lemma kappa_slope_mono (hv : ConvexOn ℝ univ v) {x y : ℝ} (hx : 0 < x) (hxy 
     (hx.trans_le hxy).ne' hxy
   simpa [kappa] using h
 
-/-- The identity t κ(1/B t) = B t, read as κ(h)/h = B²/t at h = 1/B. -/
+/-- The identity t κ(1/B(t)) = B(t), read as κ(h)/h = B²/t at h = 1/B. -/
 lemma slope_at_scale (hI : ∀ t, 0 < t → t * kappa v (1 / B t) = B t) {t : ℝ} (ht : 0 < t)
     (hB : 0 < B t) : kappa v (1 / B t) / (1 / B t) = B t ^ 2 / t := by
   have h := hI t ht

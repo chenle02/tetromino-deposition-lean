@@ -1,5 +1,5 @@
 /-
-Le Chen. Pass to the speed at the fixed tilt p / B(t), using all multiples of t. Book, Chapter
+Le Chen. Pass to the speed at the fixed tilt p / b(t), using all multiples of t. Book, Chapter
 16 (L:line-speed in Chapter 4).
 -/
 module

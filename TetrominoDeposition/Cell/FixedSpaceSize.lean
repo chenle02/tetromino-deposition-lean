@@ -1,6 +1,6 @@
 /-
 Le Chen. The size of a flat height difference at fixed fraction: for t ≥ t₀ every norm of X_d
-= H_t(0) - H_t(d) is of order min(√d, B t), with B the inverse scale of the speed. Used for
+= H_t(0) - H_t(d) is of order min(√d, B(t)), with B the inverse scale of the speed. Used for
 T:fixed-space (real orders), and stated for T:fixed-scale. Book, Chapter 15.
 -/
 module
@@ -152,7 +152,7 @@ lemma flat_rough {α : unitInterval} {B : ℝ → ℝ} (tp : TwoProfileBounds.{u
   linarith
 
 /-- For late times, the integer moments of X_d from above and its second moment from below, at the
-scale min(√d, B t). All constants come before the space. -/
+scale min(√d, B(t)). All constants come before the space. -/
 theorem space_late (α : unitInterval) (hα : 0 < (α:ℝ)) :
     ∃ v B : ℝ → ℝ, CommonVelocityOn.{u} α v ∧ PhysicalScaleProps v B ∧
       FixedTailBounds.{u} α v B ∧ TwoProfileBounds.{u} α B ∧
@@ -254,7 +254,7 @@ universe u
 
 /-- **The size of a flat height difference**, at fixed 0 < α ≤ 1: there is one t₀ such that for
 t ≥ t₀, d ≥ 1 and every real q ≥ 1 the norm of X_d = H_t(0) - H_t(d) in L^q lies between two
-multiples of min(√d, B t). Here B is the inverse scale of the common speed v, and the constants
+multiples of min(√d, B(t)). Here B is the inverse scale of the common speed v, and the constants
 depend on α and q. The tails and the two profiles at B are the hypotheses of `fixedVariance`, which
 compares B² with the variance. All moments are finite, so the integrals have their meaning. -/
 theorem flatSize (α : unitInterval) (hα : 0 < (α:ℝ)) :

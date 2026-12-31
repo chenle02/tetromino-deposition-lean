@@ -17,7 +17,7 @@ open Graphical Crossover
 
 /-- Row 6C. On one flat line solution whose variance is comparable to
 W(t) = B(t)² and grows at least like t^(1/2+η), the count error √t is small
-against W(t): √t / B(t)² → 0. At a match (B T)² = L this reads √T / L → 0
+against W(t): √t / B(t)² → 0. At a match B(T)² = L this reads √T / L → 0
 as T → ∞, the form used early and late in 6E and 7D. -/
 def CountError.{u} : Prop :=
   ∀ (α : unitInterval) (B : ℝ → ℝ), LineVarianceInput.{u} α B NoiseLower →

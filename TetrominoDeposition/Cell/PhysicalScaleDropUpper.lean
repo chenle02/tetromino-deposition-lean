@@ -16,7 +16,7 @@ namespace TetrominoDeposition.Cell
 
 namespace PhysicalScaleDrop
 
-/-- The sqrt ratio B t / B s <= sqrt(t/s) makes u(s) = B(s)^2/s nonincreasing on (0, ∞). -/
+/-- The sqrt ratio B(t) / B(s) <= sqrt(t/s) makes u(s) = B(s)^2/s nonincreasing on (0, ∞). -/
 lemma u_antitone_of_sqrt_ratio {B : ℝ → ℝ}
     (hpos : ∀ t : ℝ, 0 < t → 0 < B t)
     (hsqrt : ∀ s t : ℝ, 0 < s → s ≤ t → B t / B s ≤ Real.sqrt (t / s)) :

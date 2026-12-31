@@ -14,7 +14,7 @@ open Filter
 
 namespace TetrominoDeposition.Endgame
 
-/-- At all large ages n, the integer scale lies above one and B(2n) ≤ 2B(n). -/
+/-- At all large ages n, the integer scale lies above one and b(2n) ≤ 2b(n). -/
 lemma responseOrderScale {S : Shells.Variables.Scales} {v : ℝ → ℝ} (phys : S.Physical v) :
     Doubling.Scale (fun n : ℕ => S.B (n : ℝ)) := by
   have natTop := tendsto_natCast_atTop_atTop (R := ℝ)

@@ -18,7 +18,7 @@ namespace TetrominoDeposition.Shells.Variables
 def Scales.sigma (S : Scales) : ℝ := 1 / S.b - 2
 
 /-- For physical scales: σ > 0; the ratio of the speed gains at two slopes up
-to 1/B(t₀); and the lower bound on K_r(P₀) with one constant c for
+to 1/b(t₀); and the lower bound on K_r(P₀) with one constant c for
 all P₀, where the threshold on r may depend on P₀. -/
 def SpeedRatio : Prop :=
   ∀ (S : Scales) (v : ℝ → ℝ), S.Physical v →

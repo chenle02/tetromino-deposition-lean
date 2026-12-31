@@ -15,7 +15,7 @@ namespace TetrominoDeposition.Ring
 open Cell Shells.Variables
 
 /-- **T:rc-scales, statement only.** Fix 0 < α ≤ 1. Here v is the speed on the line, the same
-on every marked space, and `kappa v x` is v x - v 0. For every t > 0 the number B t is the one
+on every marked space, and `kappa v x` is v x - v 0. For every t > 0 the number B(t) is the one
 positive solution b of t κ(1/b) = b, so the third and fourth lines determine B on (0, ∞).
 `ScaleEstimates` contains the three displays and the stationary width for this B. It reads B
 only at times t ≥ s, with s ≥ 1. -/

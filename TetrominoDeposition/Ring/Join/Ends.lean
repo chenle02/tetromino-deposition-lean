@@ -104,7 +104,7 @@ lemma joined_inner {n : Counts} {m : Cell.Bits} {v : ℝ} {a a' b' b : Time} {x 
   push_cast
   linarith
 
-/-- The lower power ratio of `Ratios` at t₀: B t ≥ (B t₀ / R)(t/t₀)^a for t ≥ t₀. -/
+/-- The lower power ratio of `Ratios` at t₀: B(t) ≥ (B(t₀) / R)(t/t₀)^a for t ≥ t₀. -/
 lemma ratio_low {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {t : ℝ} (ht : t₀ ≤ t) :
     B t₀ / R * (t / t₀) ^ a ≤ B t := by
   obtain ⟨-, -, -, -, hR1, hB, -, hrat⟩ := hR
@@ -148,7 +148,7 @@ lemma count_pow {a k t : ℝ} (ha : 0 < a) (hk : 0 < k) (ht : 1 ≤ t) {J : ℕ}
 /-- J2 step 7, the last-stage cost. If h_J < 2 m_J ts (`last_stage`) then
 h_J ≤ A B(t) u^{1/(2a)}: for 2^J ≥ t, h_J ≤ 1 ≤ B(t) / β; otherwise J < log₂ t, so
 m_J ≤ 2 C₁ u^k (1 + J)^k ≤ 2 C₁ u^k E t^a (`count_pow`) and t^a ≤ t₀^a B(t) / β
-(`ratio_low`), with β = B t₀ / R. -/
+(`ratio_low`), with β = B(t₀) / R. -/
 lemma cost_absorb {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {C₁ ts : ℝ}
     (hC₁ : 1 ≤ C₁) (hts : 0 < ts) :
     ∃ A : ℝ, 0 ≤ A ∧ ∀ (u t : ℝ) (J : ℕ), 1 ≤ u → t₀ ≤ t →

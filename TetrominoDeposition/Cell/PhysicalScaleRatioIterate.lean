@@ -1,6 +1,6 @@
 /-
 Le Chen. Iteration of the doubling B(J t) > 2 B(t) with monotonicity and positivity gives the
-lower power ratio (t/s)^a bound on B t / B s with a = log 2 / log J, c = 1/2. Book, Chapter
+lower power ratio (t/s)^a bound on B(t) / B(s) with a = log 2 / log J, c = 1/2. Book, Chapter
 15.
 -/
 module

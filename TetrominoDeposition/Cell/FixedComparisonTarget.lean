@@ -20,7 +20,7 @@ open Graphical Shells.Variables
 universe u
 
 /-- **T:fixed-comparison, statement only.** Fix 0 < α ≤ 1. Here v is the speed on the line, the
-same on every marked space, and B t is the one positive solution b of t κ(1/b) = b for t > 0, with
+same on every marked space, and B(t) is the one positive solution b of t κ(1/b) = b for t > 0, with
 κ x = v x - v 0. The three clauses on v and B are those of T:rc-scales. The constants come before
 the space, and one c serves E:fixed-comparison and E:fixed-ratios. The last clause is the sentence
 on the order t^(2/3), for the variance of each flat solution. -/

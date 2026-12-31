@@ -812,7 +812,7 @@ lemma geom_tail {u : ℝ} (hu : 0 ≤ u) (J : ℕ) :
         exact mul_le_mul i1 i2 (by positivity) (exp_pos _).le
     _ = 2 * exp (-u) := mul_comm _ _
 
-/-- E:tt-R, the cost scale downwards: B s ≤ R B t (s/t)^a for t₀ ≤ s ≤ t. -/
+/-- E:tt-R, the cost scale downwards: B(s) ≤ R B(t) (s/t)^a for t₀ ≤ s ≤ t. -/
 lemma scale_down {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {s t : ℝ} (hs : t₀ ≤ s)
     (hst : s ≤ t) : B s ≤ R * B t * (s / t) ^ a := by
   obtain ⟨ht0, -, -, -, hR1, hpos, -, hrat⟩ := hR

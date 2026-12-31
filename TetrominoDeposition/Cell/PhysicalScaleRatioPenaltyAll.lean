@@ -45,7 +45,7 @@ lemma real_not_good_eq_zero {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
   rw [measureReal_def, hm, ENNReal.toReal_zero]
 
 /-- From the flatRisk conjunct of FixedTailBounds: two-sided absolute height
-deviation at inner age s <= t and any site y bounded by z * B t with high prob. -/
+deviation at inner age s <= t and any site y bounded by z * B(t) with high prob. -/
 lemma flatHeight_dev_le_prob {α : unitInterval} {v B : ℝ → ℝ}
     (hFB : FixedTailBounds.{u} α v B) {Ω : Type u} [MeasurableSpace Ω]
     {P : Measure Ω} [IsProbabilityMeasure P] {N : Ω → Counts} {M : Ω → Bits}

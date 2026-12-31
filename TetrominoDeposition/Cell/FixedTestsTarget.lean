@@ -40,7 +40,7 @@ def firstAllowance {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
   B t + ⨆ s : Set.Iic t,
     (eLpNorm (fun ω => scoreFromZero N (marks ∘ M) .output 0 0 s ω - (s:ℝ) * v) 2 P).toReal
 
-/-- First part of FixedTests. With the inverse relation t κ(1/B t) = B t and
+/-- First part of FixedTests. With the inverse relation t κ(1/B(t)) = B(t) and
 B → ∞, the three tests hold at slope 1/B with allowance K = M·D(t), M ≥ 2
 chosen from η before the space. D(t) depends on the space; the comparison
 D ≤ C·B is the second part. Not assumed: the fixed comparison, the late

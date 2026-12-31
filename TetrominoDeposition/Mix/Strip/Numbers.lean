@@ -179,7 +179,7 @@ theorem numbers (κ : Const) {D C A₀ : ℝ} {L D' u : ℕ → ℝ} {k : ℕ} (
   · change _ ≤ exitError κ D C (u₁ K) k+3+(L K+4*A K); linarith [E₁ K]
 
 /-- The constants of the parts between used launches, with θ below a given bound: with s₀ the whole
-saving in units `U.b r`, all three conditions of old_dear hold for large K and then for all large r. -/
+saving in units `U.b r`, all three conditions of old_dear hold for large K and then all large r. -/
 theorem constants_below (κ : Const) {d : ℝ} (hd : 0 < d) (hd' : d ≤ 1) {M δ F : ℝ} (hM : 0 ≤ M)
     (hδ : 0 < δ) (hF : 0 < F) {θ₀ : ℝ} (hθ₀ : 0 < θ₀) :
     ∃ β θ : ℝ, 0 < β ∧ 0 < θ ∧ θ ≤ θ₀ ∧ ∀ (m : ℕ) (C : ℝ),

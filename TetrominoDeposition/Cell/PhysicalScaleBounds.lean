@@ -1,5 +1,5 @@
 /-
-Le Chen. The inverse scale B(t) = 1 / X(t) and all PhysicalScaleProps fields. Book, Chapters
+Le Chen. The inverse scale b(t) = 1 / X(t) and all PhysicalScaleProps fields. Book, Chapters
 15 and 16.
 -/
 module

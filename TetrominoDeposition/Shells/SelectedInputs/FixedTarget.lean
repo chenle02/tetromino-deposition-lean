@@ -20,9 +20,9 @@ open Graphical (Counts)
 open Variables (Scales)
 
 /-- Hypothesis 11 of `Physical.PhysicalShells`, in its form: the centred first
-absolute moment of the flat score at site zero is at least c B(t), and its
-deviation from vt has a bounded exponential moment at scale B(t), for the
-scale B = S.B. The inputs are the common velocity, the physical scale and
+absolute moment of the flat score at site zero is at least c b(t), and its
+deviation from vt has a bounded exponential moment at scale b(t), for the
+scale b = S.B. The inputs are the common velocity, the physical scale and
 two conclusions of `Cell.CommonBounds` at that scale. -/
 def PhysicalFixed.{u} : Prop :=
   ∀ α : unitInterval, 0 < (α:ℝ) → ∀ (v : ℝ → ℝ) (S : Scales),

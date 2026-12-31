@@ -52,7 +52,7 @@ namespace TetrominoDeposition.Ring.Join
 
 open Graphical Cell
 
-/-- The upper power ratio below t: B s ≤ R B t (s/t)^a for t₀ ≤ s ≤ t. -/
+/-- The upper power ratio below t: B(s) ≤ R B(t) (s/t)^a for t₀ ≤ s ≤ t. -/
 lemma ratio_up {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R) {s t : ℝ}
     (hs : t₀ ≤ s) (hst : s ≤ t) : B s ≤ R * B t * (s / t) ^ a := by
   obtain ⟨ht₀, -, -, -, hR1, hB, -, hrat⟩ := hR
@@ -724,7 +724,7 @@ lemma width_small {B : ℝ → ℝ} {t₀ a b R : ℝ} (hR : Ratios B t₀ a b R
   have hx0 : 0 < x := by linarith
   have hht : h = t₀ * x := by rw [hx]; field_simp
   have hth : t₀ ≤ h := by rw [hht]; exact le_mul_of_one_le_right ht0.le hx1
-  -- B h ≤ R B t₀ x^b, so B h² ≤ A x^{2b}
+  -- B(h) ≤ R B(t₀) x^b, so B(h)² ≤ A x^{2b}
   have hBh : B h ≤ R * B t₀ * x ^ b := by
     have h1 := (hrat t₀ h le_rfl hth).2.1
     rw [div_le_iff₀ (hB t₀ le_rfl)] at h1

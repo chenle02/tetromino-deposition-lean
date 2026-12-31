@@ -21,7 +21,7 @@ open Cell (AxisZ)
 variable {D : Setup} {X : AxisZ} {o : ZeroOption} {p : History}
   {j : ℕ} {T A B R M h u c : ℝ} {a b d : Layer} {i x y : ℤ}
 
-/-- The slack B(r), when present, is included in the second error unit. -/
+/-- The slack b(r), when present, is included in the second error unit. -/
 def Efficient (D : Setup) (T A : ℝ) (p : History) :=
   p.uprightCost D.v ≤ (1+D.ε)*PriceAt D p + 2*(A^3*D.S.B T)
 

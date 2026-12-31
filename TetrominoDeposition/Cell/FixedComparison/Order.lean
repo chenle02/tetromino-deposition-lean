@@ -55,7 +55,7 @@ lemma le_cube {p x y : ℝ} (hp : 0 ≤ p) (hx : 0 ≤ x) (hy : 0 ≤ y) (h : y 
 
 variable {v B : ℝ → ℝ} {V : ℝ≥0 → ℝ} {c C t₀ : ℝ}
 
-/-- From the order of V to the order of the speed gain. Every small x > 0 is 1/B t at the time
+/-- From the order of V to the order of the speed gain. Every small x > 0 is 1/B(t) at the time
 t = 1/(x κ x). -/
 lemma gain_of_order (hv : ConvexOn ℝ univ v) (hk : Continuous (kappa v))
     (hg : StrictSpeedGain v) (hB : PhysicalScaleProps v B) (hc : 0 < c) (hC : 0 < C)
