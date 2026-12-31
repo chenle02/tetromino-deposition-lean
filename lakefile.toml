@@ -1,0 +1,29 @@
+name = "tetromino-deposition-lean"
+version = "1.0.0"
+description = "Lean proofs for the book Tetromino deposition, height fluctuations and KPZ scaling"
+keywords = ["ballistic-deposition", "tetromino-deposition", "kpz", "height-fluctuations"]
+license = "Apache-2.0"
+defaultTargets = ["TetrominoDeposition"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"
+
+[[lean_lib]]
+name = "TetrominoDeposition"
+# Every file in the folder TetrominoDeposition.
+globs = ["TetrominoDeposition.+"]
+
+# The files for the comparator. They are not part of the default build.
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "ChallengeDefs"
+roots = ["ChallengeDefs"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

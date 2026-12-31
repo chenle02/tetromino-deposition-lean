@@ -1,0 +1,216 @@
+schema: claims/1
+package: tetromino-deposition-lean
+claims:
+- id: tetromino-deposition-lean/tt-order
+  decl: TetrominoDeposition.Endgame.lineOrder
+  kind: theorem
+  summary: 'Line, flat start, sticky fraction 0 < α ≤ 1 fixed: for all large t the variance of the height at a site
+    lies between two positive multiples of t^(2/3).'
+  file: TetrominoDeposition/Endgame/LineOrderClosure.lean
+  status: reusable
+- id: tetromino-deposition-lean/rc-powers
+  decl: TetrominoDeposition.Ring.rcPowers
+  kind: theorem
+  summary: 'Ring of L columns, flat start, either clock, 0 < α ≤ 1 fixed, L large: the speed differs from the speed
+    on the line by order 1/L, and the expected squared width and the two variances change their growth at time of
+    order L^(3/2). Table of orders before and after.'
+  file: TetrominoDeposition/Ring/RcPowersClosure.lean
+  status: reusable
+- id: tetromino-deposition-lean/goe-flat
+  decl: TetrominoDeposition.Goe.flatLaw
+  kind: theorem
+  summary: 'Line, flat start, 0 < α ≤ 1 fixed: the height at a site, minus vt and divided by σ t^(1/3), converges
+    in law to 4^(-1/3) times a GOE Tracy–Widom variable. Here v is the speed, and σ > 0 is a constant fixed by α.'
+  file: TetrominoDeposition/Goe/UniverseClosure.lean
+  status: reusable
+- id: tetromino-deposition-lean/goe-variance
+  decl: TetrominoDeposition.Goe.flatLawAndVariance
+  kind: theorem
+  summary: 'In the setting of T:goe-flat: the variance divided by t^(2/3) converges to σ² 4^(-2/3) times the variance
+    of the GOE Tracy–Widom law. One law serves T:goe-flat and C:goe-variance.'
+  file: TetrominoDeposition/Goe/UniverseClosure.lean
+  status: reusable
+- id: tetromino-deposition-lean/mix-order
+  decl: TetrominoDeposition.Mix.mixOrder
+  kind: theorem
+  summary: 'Bounds with constants that do not depend on α in [0,1]: the variance at all t ≥ 0, between multiples
+    of t(1+αt)^(-1/3), the same on the sticky clock, the change of speed with the slope, the lag of the mean, the
+    mean absolute deviation, the tails, the L^q norms (constants depend on q).'
+  file: TetrominoDeposition/Mix/MixOrder.lean
+  status: reusable
+- id: tetromino-deposition-lean/exit-up
+  decl: TetrominoDeposition.Later.Crossover.exitUp
+  kind: theorem
+  summary: Fix 0 < ε ≤ 1/4000. For all small enough α > 0, depending on ε, the ratio of the variance to t first
+    leaves the band 1 ± ε through the top, at a time of order 1/α.
+  file: TetrominoDeposition/Later/ExitUp/Closure.lean
+  status: reusable
+- id: tetromino-deposition-lean/no-spatial-limit
+  decl: TetrominoDeposition.Mix.noSpatialLimit
+  kind: theorem
+  summary: Let α → 0 and T → ∞. If αT stays bounded, the heights divided by √T have no continuous limit in space,
+    for any common centring and any mesh that tends to 0. If αT → 0, the centred heights divided by √T, at a fixed
+    number of sites, converge in law to independent normal variables.
+  file: TetrominoDeposition/Mix/NoSpatialLimitProof.lean
+  status: reusable
+- id: tetromino-deposition-lean/single-variance
+  decl: TetrominoDeposition.Mix.singleVariance
+  kind: theorem
+  summary: There is an absolute γ > 0 such that, up to absolute constant factors, the variance is at least t/√(1+αt)
+    and at most t/(1+αt)^(2γ), for all t ≥ 0 and 0 ≤ α ≤ 1.
+  file: TetrominoDeposition/Mix/SingleVarianceProof.lean
+  status: reusable
+- id: tetromino-deposition-lean/fixed-comparison
+  decl: TetrominoDeposition.Cell.fixedComparison
+  kind: theorem
+  summary: '0 < α ≤ 1 fixed, t large: the variance is comparable to the square of a scale B_t that is defined by
+    the speed as a function of the slope.'
+  file: TetrominoDeposition/Cell/FixedComparison/Closure.lean
+  status: reusable
+- id: tetromino-deposition-lean/power-velocity
+  decl: TetrominoDeposition.Mix.powerVelocity
+  kind: theorem
+  summary: 'Uniformly in α in [0,1]: except for velocities in a set of length at most C A^(-η), the variance on
+    the sticky clock exceeds A^(2/3-η) at every age s ≥ A. At almost every velocity in the band the lower growth
+    exponent is at least 2/3.'
+  file: TetrominoDeposition/Mix/PowerVelocityProof.lean
+  status: reusable
+- id: tetromino-deposition-lean/ring-variance
+  decl: TetrominoDeposition.Ring.ringVariance
+  kind: theorem
+  summary: On a ring the variance at one column is the mean squared width plus the variance of the spatial mean.
+  file: TetrominoDeposition/Ring/VarianceProof.lean
+  status: reusable
+- id: tetromino-deposition-lean/independence
+  decl: TetrominoDeposition.Later.Basic.ringIndependence
+  kind: theorem
+  summary: On a ring with independent clocks the column heights are independent exactly when no piece touches or
+    sticks to a neighbouring column. With a fixed number of launches they are never independent.
+  file: TetrominoDeposition/Later/Basic/RingIndependence.lean
+  status: reusable
+- id: tetromino-deposition-lean/width-classification
+  decl: TetrominoDeposition.FiniteRing.anchorWidth
+  kind: theorem
+  summary: On a ring the mean squared width stays bounded exactly when some piece has width at least two or sticks.
+    Otherwise there are exact formulas.
+  file: TetrominoDeposition/FiniteRing/AnchorWidthClosure.lean
+  status: reusable
+- id: tetromino-deposition-lean/rate-classification
+  decl: TetrominoDeposition.FiniteRing.rateClassification
+  kind: theorem
+  summary: 'On a ring, for a jar whose columns interact: the variance rate per launch at fixed count is zero exactly
+    for jars of squares at L = 3 and of horizontal bars at L = 5, 6, 7. For every other such jar there is an explicit
+    positive lower bound.'
+  file: TetrominoDeposition/FiniteRing/RateClassificationClosure.lean
+  status: reusable
+- id: tetromino-deposition-lean/line-variance
+  decl: TetrominoDeposition.LineVariance.heightVarianceOnLine
+  kind: theorem
+  summary: 'Line, flat start, any mixture of the 19 tetromino orientations and the single cell, any t ≥ 0: explicit
+    lower bound log(1+t)/146, upper bound 240000 t, and a lower bound of order √t up to logarithms, whose constant
+    depends on the smallest positive probability in the jar.'
+  file: TetrominoDeposition/LineVariance/Closure.lean
+  status: reusable
+- id: tetromino-deposition-lean/ring-sign
+  decl: TetrominoDeposition.Ring.ringSign
+  kind: theorem
+  summary: The speed on a ring is strictly increasing in the size of the ring and strictly below the speed on the
+    line, unless the columns do not interact.
+  file: TetrominoDeposition/Ring/Sign/Closure.lean
+  status: reusable
+- id: tetromino-deposition-lean/sh-order
+  decl: TetrominoDeposition.TwoPieces.shOrder
+  kind: theorem
+  summary: For large t, the t^(2/3) order of the variance also for the supported square and for the upright bar
+    with edge-first contact.
+  file: TetrominoDeposition/TwoPieces/ShOrder.lean
+  status: reusable
+- id: tetromino-deposition-lean/power-upper
+  decl: TetrominoDeposition.Mix.powerUpperAll
+  kind: theorem
+  summary: 'Upper bounds uniform in α: a strict bound for the change of speed between slopes 0 and 1, a power saving
+    for the fourth moment, and an upper bound for the variance.'
+  file: TetrominoDeposition/Mix/PowerUpperProof.lean
+  status: reusable
+- id: tetromino-deposition-lean/uniform-lower
+  decl: TetrominoDeposition.Mix.uniformLower
+  kind: theorem
+  summary: 'Lower bounds uniform in α: for the variance at all ages, and at large ages for the first absolute moment
+    and, in a limited range of distances, for spatial differences.'
+  file: TetrominoDeposition/Mix/UniformLower/Closure.lean
+  status: reusable
+- id: tetromino-deposition-lean/fixed-gain
+  decl: TetrominoDeposition.FixedLine.fixedGain
+  kind: theorem
+  summary: '0 < α ≤ 1 fixed: for all large t the mean absolute deviation is at least of order t^(1/4).'
+  file: TetrominoDeposition/FixedLine/FixedGain.lean
+  status: reusable
+- id: tetromino-deposition-lean/position
+  decl: TetrominoDeposition.FixedLine.positionPower
+  kind: theorem
+  summary: '0 < α ≤ 1 fixed: for all large t the variance is at least of order t^(1/2+η) for some η > 0.'
+  file: TetrominoDeposition/FixedLine/Position.lean
+  status: reusable
+- id: tetromino-deposition-lean/fixed-space
+  decl: TetrominoDeposition.Cell.fixedSpace
+  kind: theorem
+  summary: '0 < α ≤ 1 fixed: bounds for spatial differences of the height, uniform in the distance and in time.'
+  file: TetrominoDeposition/Cell/FixedSpaceClosure.lean
+  status: reusable
+- id: tetromino-deposition-lean/fixed-scale
+  decl: TetrominoDeposition.Cell.fixedScale
+  kind: theorem
+  summary: '0 < α ≤ 1 fixed, t large: the variance and all moments of spatial differences in terms of the scale
+    B_t, and the growth exponents in terms of the speed.'
+  file: TetrominoDeposition/Cell/FixedScale/Closure.lean
+  status: reusable
+- id: tetromino-deposition-lean/rc-scales
+  decl: TetrominoDeposition.Ring.rcScales
+  kind: theorem
+  summary: 'Ring, flat start, 0 < α ≤ 1 fixed, L large: the orders of the expected squared width and the two variances,
+    and of the variance rates, in terms of the scales on the line.'
+  file: TetrominoDeposition/Ring/RcScalesAll.lean
+  status: reusable
+- id: tetromino-deposition-lean/attractive
+  decl: TetrominoDeposition.Later.Basic.attractive
+  kind: theorem
+  summary: With the same launches a higher start gives a higher surface. Adding a constant to the start adds it
+    to the result. The largest difference between two surfaces never grows.
+  file: TetrominoDeposition/Later/Basic/Attractive.lean
+  status: internal
+- id: tetromino-deposition-lean/one-map
+  decl: TetrominoDeposition.Later.Basic.oneMap
+  kind: theorem
+  summary: One launch keeps the order of two profiles, commutes with adding a constant and does not increase their
+    distance. It is the landing rule of the model.
+  file: TetrominoDeposition/Later/Basic/OneMap.lean
+  status: internal
+- id: tetromino-deposition-lean/transpose
+  decl: TetrominoDeposition.Later.Transpose.oneTimeDuality
+  kind: theorem
+  summary: 'Ring, empty start: the height at a site has the same law as the maximum of a second process that reads
+    the launches in the opposite direction. For a fixed number of launches and for a fixed time.'
+  file: TetrominoDeposition/Later/Transpose/Proof.lean
+  status: internal
+- id: tetromino-deposition-lean/count-depth
+  decl: TetrominoDeposition.Later.countDependence
+  kind: theorem
+  summary: 'After m launches at uniform sites on a ring: a tail bound and an exponential moment for the length D
+    of the longest chain of launches that the height at a site depends on. The height from a flat start is at most
+    4D.'
+  file: TetrominoDeposition/Later/CountDepth/Proof.lean
+  status: internal
+- id: tetromino-deposition-lean/insertion-size
+  decl: TetrominoDeposition.Later.insertionSize
+  kind: theorem
+  summary: One extra launch at a given site changes the heights by at most 4 min(L, 1 + log 6 + 24em/L) on average.
+  file: TetrominoDeposition/Later/Insertion/Proof.lean
+  status: internal
+- id: tetromino-deposition-lean/width-limit
+  decl: TetrominoDeposition.FiniteRing.widthLimit
+  kind: theorem
+  summary: Flat start, any jar, a fixed time t. As L → ∞ through odd ring sizes, the squared width converges in
+    L¹ to the variance of the height on the line at time t. This holds for Poisson clocks and for a fixed number
+    of launches j with j/L → t.
+  file: TetrominoDeposition/FiniteRing/WidthLimit/Closure.lean
+  status: reusable

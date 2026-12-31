@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TetrominoDepositionAudit.TetrominoDeposition.Endgame.lineOrder",
+    "TetrominoDepositionAudit.TetrominoDeposition.Ring.rcPowers",
+    "TetrominoDepositionAudit.TetrominoDeposition.Goe.flatLaw",
+    "TetrominoDepositionAudit.TetrominoDeposition.Goe.flatLawAndVariance",
+    "TetrominoDepositionAudit.TetrominoDeposition.Mix.mixOrder",
+    "TetrominoDepositionAudit.TetrominoDeposition.Later.Crossover.exitUp",
+    "TetrominoDepositionAudit.TetrominoDeposition.Mix.noSpatialLimit",
+    "TetrominoDepositionAudit.TetrominoDeposition.Mix.singleVariance",
+    "TetrominoDepositionAudit.TetrominoDeposition.Cell.fixedComparison",
+    "TetrominoDepositionAudit.TetrominoDeposition.Mix.powerVelocity",
+    "TetrominoDepositionAudit.TetrominoDeposition.Ring.ringVariance",
+    "TetrominoDepositionAudit.TetrominoDeposition.Later.Basic.ringIndependence",
+    "TetrominoDepositionAudit.TetrominoDeposition.FiniteRing.anchorWidth",
+    "TetrominoDepositionAudit.TetrominoDeposition.FiniteRing.rateClassification",
+    "TetrominoDepositionAudit.TetrominoDeposition.FiniteRing.widthLimit",
+    "TetrominoDepositionAudit.TetrominoDeposition.LineVariance.heightVarianceOnLine",
+    "TetrominoDepositionAudit.TetrominoDeposition.Ring.ringSign",
+    "TetrominoDepositionAudit.TetrominoDeposition.TwoPieces.shOrder",
+    "TetrominoDepositionAudit.TetrominoDeposition.Mix.powerUpperAll",
+    "TetrominoDepositionAudit.TetrominoDeposition.Mix.uniformLower",
+    "TetrominoDepositionAudit.TetrominoDeposition.FixedLine.fixedGain",
+    "TetrominoDepositionAudit.TetrominoDeposition.FixedLine.positionPower",
+    "TetrominoDepositionAudit.TetrominoDeposition.Cell.fixedSpace",
+    "TetrominoDepositionAudit.TetrominoDeposition.Cell.fixedScale",
+    "TetrominoDepositionAudit.TetrominoDeposition.Ring.rcScales"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "Please cite the book and this repository, with the version you used."
+title: "tetromino-deposition-lean: Lean proofs for Tetromino deposition, height fluctuations and KPZ scaling"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Le
+    affiliation: "Auburn University"
+    orcid: "https://orcid.org/0000-0001-8010-136X"
+license: Apache-2.0
+repository-code: "https://github.com/chenle02/tetromino-deposition-lean"
+version: 1.0.0
+abstract: >-
+  Lean 4 proofs of the main results of the book Tetromino deposition, height
+  fluctuations and KPZ scaling. The book and its source are in the repository
+  https://github.com/chenle02/tetromino-deposition.
+
+  Unit cells fall on the columns of a surface that starts flat. Each site of the integer
+  line has an independent Poisson clock of rate one, and each time the clock rings one
+  cell falls there. With probability α the cell sticks as soon as its side touches a
+  higher neighbouring column. Otherwise it lands on top of its own column. At α = 0 the
+  columns are independent. At α = 1 this is nearest-neighbour ballistic deposition.
+
+  The variance of the height at one column at time t lies between constant multiples of
+  t(1+αt)^(-1/3), with the same constants for all t ≥ 0 and all 0 ≤ α ≤ 1. So it has
+  order t while αt is bounded, and order α^(-1/3) t^(2/3) once αt is large.
+
+  For each fixed α > 0 the variance divided by t^(2/3) has a positive limit. The height,
+  centred and divided by t^(1/3), converges in law to a positive multiple of the GOE
+  Tracy–Widom variable.
+
+  On a ring of L columns there is a second time scale. For fixed α > 0 and large L, the
+  variance has order t^(2/3) from a time that depends on α up to L^(3/2), and order t/√L
+  after that. The expected squared width then stays of order L.
+
+  A tetromino consists of four unit cells connected by shared edges. A supported piece
+  comes to rest when the floor or a cell below holds it. An edge-first piece also comes
+  to rest when its side touches a neighbouring cell. For the supported square alone, and
+  for the upright bar of four cells alone with edge-first contact, the variance on the
+  line has order t^(2/3) for large t. For every mixture of tetrominoes and single cells
+  on the line, the variance has an upper bound of order t and a lower bound of order √t
+  up to logarithms. The constant in the lower bound depends on the mixture.
+
+  The case α = 1 is also treated in the works that the README credits. Language models
+  wrote the code under the author's direction, and Lean's kernel checked the proofs.
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalization
+  - ballistic deposition
+  - KPZ universality
+  - last-passage percolation
+preferred-citation:
+  type: book
+  title: "Tetromino deposition, height fluctuations and KPZ scaling"
+  authors:
+    - family-names: Chen
+      given-names: Le
+      affiliation: "Auburn University"
+  year: 2026
+  url: "https://github.com/chenle02/tetromino-deposition"

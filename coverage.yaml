@@ -1,0 +1,214 @@
+schema: coverage/1
+package: tetromino-deposition-lean
+manuscript:
+  title: Tetromino deposition, height fluctuations and KPZ scaling
+  version: unposted
+summary: All 25 numbered theorems, corollaries and propositions of Chapter 1 are proved from the definition of the
+  model, with no hypothesis beyond their statements.
+rows:
+- paper:
+    number: Theorem 1.1
+    title: The variance at a fixed fraction
+    label: T:tt-order
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/tt-order
+  inputs: []
+- paper:
+    number: Theorem 1.2
+    title: Crossover at order $L^{3/2}$
+    label: T:rc-powers
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/rc-powers
+  inputs: []
+- paper:
+    number: Theorem 1.3
+    title: Flat height
+    label: T:goe-flat
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/goe-flat
+  inputs: []
+- paper:
+    number: Corollary 1.4
+    title: Variance at a fixed positive fraction
+    label: C:goe-variance
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/goe-variance
+  inputs: []
+- paper:
+    number: Theorem 1.5
+    title: Uniform order
+    label: T:mix-order
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/mix-order
+  inputs: []
+- paper:
+    number: Theorem 1.6
+    title: The first small exit is upward
+    label: T:exit-up
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/exit-up
+  inputs: []
+- paper:
+    number: Theorem 1.7
+    title: Independent limits and a spatial obstruction
+    label: T:no-spatial-limit
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/no-spatial-limit
+  inputs: []
+- paper:
+    number: Theorem 1.8
+    title: Two bounds for all fractions
+    label: T:single-variance
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/single-variance
+  inputs: []
+- paper:
+    number: Theorem 1.9
+    title: The variance and the speed
+    label: T:fixed-comparison
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/fixed-comparison
+  inputs: []
+- paper:
+    number: Theorem 1.10
+    title: An exceptional set of velocities
+    label: T:power-velocity
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/power-velocity
+  inputs: []
+- paper:
+    number: Proposition 1.11
+    title: Variance decomposition
+    label: P:ring-variance
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/ring-variance
+  inputs: []
+- paper:
+    number: Theorem 1.12
+    title: Independence on a ring
+    label: T:independence
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/independence
+  inputs: []
+- paper:
+    number: Theorem 1.13
+    title: Criterion for saturation
+    label: T:width-classification
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/width-classification
+  inputs: []
+- paper:
+    number: Theorem 1.14
+    title: When the variance rate vanishes
+    label: T:rate-classification
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/rate-classification
+  inputs: []
+- paper:
+    number: Theorem 1.15
+    title: The width at bounded time
+    label: T:width-limit
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/width-limit
+  inputs: []
+- paper:
+    number: Theorem 1.16
+    title: Height variance on the line
+    label: T:line-variance
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/line-variance
+  inputs: []
+- paper:
+    number: Theorem 1.18
+    title: The sign of the speed difference
+    label: T:ring-sign
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/ring-sign
+  inputs: []
+- paper:
+    number: Theorem 1.19
+    title: Two four-cell pieces
+    label: T:sh-order
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/sh-order
+  inputs: []
+- paper:
+    number: Theorem 1.20
+    title: A uniform upper bound
+    label: T:power-upper
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/power-upper
+  inputs: []
+- paper:
+    number: Theorem 1.21
+    title: A uniform lower bound
+    label: T:uniform-lower
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/uniform-lower
+  inputs: []
+- paper:
+    number: Theorem 1.22
+    title: A fixed positive sticky fraction
+    label: T:fixed-gain
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/fixed-gain
+  inputs: []
+- paper:
+    number: Theorem 1.23
+    title: A power lower bound
+    label: T:position
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/position
+  inputs: []
+- paper:
+    number: Theorem 1.24
+    title: Spatial moments
+    label: T:fixed-space
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/fixed-space
+  inputs: []
+- paper:
+    number: Theorem 1.25
+    title: The inverse scale
+    label: T:fixed-scale
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/fixed-scale
+  inputs: []
+- paper:
+    number: Theorem 1.26
+    title: Ring estimates in terms of the line scales
+    label: T:rc-scales
+  class: same-assumptions
+  claims:
+  - tetromino-deposition-lean/rc-scales
+  inputs: []
+- paper:
+    number: Chapters 2 to 20
+    title: The other results of the book
+  class: outside
+  note: Five of them, listed with status internal in claims.yaml, were compared with the book and are proved. Many
+    others are proved on the way, but they were not compared with the book one by one.

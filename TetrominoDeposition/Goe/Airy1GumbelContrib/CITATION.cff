@@ -1,0 +1,117 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it by its release version or exact commit, together with the paper."
+title: "airy1-gumbel-lean: Lean companion to Gumbel fluctuations of the maximum of the Airy_1 process"
+type: software
+license: Apache-2.0
+version: "0.11.0"
+doi: "10.5281/zenodo.24398888"
+date-released: "2026-11-30"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24398888"
+    description: "Concept DOI: all versions (resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.24690322"
+    description: "Version DOI: v0.11.0"
+  - type: doi
+    value: "10.5281/zenodo.24684407"
+    description: "Version DOI of the earlier release v0.10.1"
+  - type: doi
+    value: "10.5281/zenodo.24507461"
+    description: "Version DOI of the earlier release v0.10.0"
+  - type: doi
+    value: "10.5281/zenodo.24488645"
+    description: "Version DOI of the earlier release v0.9.0"
+  - type: doi
+    value: "10.5281/zenodo.24466896"
+    description: "Version DOI of the earlier release v0.8.0"
+  - type: doi
+    value: "10.5281/zenodo.24442505"
+    description: "Version DOI of the earlier release v0.7.0"
+  - type: doi
+    value: "10.5281/zenodo.24428431"
+    description: "Version DOI of the earlier release v0.6.0"
+  - type: doi
+    value: "10.5281/zenodo.24421088"
+    description: "Version DOI of the earlier release v0.5.0"
+  - type: doi
+    value: "10.5281/zenodo.24410662"
+    description: "Version DOI of the earlier release v0.4.0"
+  - type: doi
+    value: "10.5281/zenodo.24408134"
+    description: "Version DOI of the earlier release v0.3.1"
+  - type: doi
+    value: "10.5281/zenodo.24405700"
+    description: "Version DOI of the earlier release v0.3.0"
+  - type: doi
+    value: "10.5281/zenodo.24403196"
+    description: "Version DOI of the earlier release v0.2.0"
+  - type: doi
+    value: "10.5281/zenodo.24398889"
+    description: "Version DOI of the earlier release v0.1.0"
+repository-code: "https://github.com/chenle02/airy1-gumbel-lean"
+authors:
+  - family-names: "Chen"
+    given-names: "Le"
+    orcid: "https://orcid.org/0000-0001-8010-136X"
+    affiliation: "Auburn University"
+abstract: >-
+  Lean 4 proof that the maximum over [0, T] of a constructed Airy_1 process,
+  centred and scaled as in the paper, converges to the Gumbel law as T tends
+  to infinity, assuming three named inputs: the finite-dimensional Airy_1
+  laws, a cubic GOE left-tail bound, and cubic strong mixing. The mesoscopic
+  step uses a two-time Fredholm determinant bound instead of the paper's
+  association and covariance argument. The two-term tail expansion over a
+  fixed interval (Proposition 1.2) is proved for the constructed process for
+  every positive length under the first two inputs. The two-interval
+  determinant formula (Lemma 3.1, in the trace-class form of Remark 3.2) is
+  proved for every equal positive length under the same two inputs. The
+  block modulus estimate (Lemma 4.1) is proved under the same two inputs and
+  a fourth named input, the transferred local oscillation bound (4.2) on
+  windows inside [0, infinity), which is assumed, not proved; the main
+  theorem does not use it. The threshold-sensitive Newman bound (Lemma 4.2)
+  is proved under the first two inputs and the association of the Airy_1
+  process (ProcessAssociated, Pu 2025), which is assumed, not proved; the
+  main theorem does not use it either. The mesoscopic sum (Proposition 4.3)
+  is proved under the first two inputs and three named inputs, each assumed,
+  not proved: the bound (4.2), the association of the Airy_1 process, and
+  the covariance asymptotic of the Airy_1 process (CubicCovarianceDecay,
+  Basu-Busani-Ferrari 2023); the main theorem uses none of them. Remark 5.3
+  (the Gumbel limit along integer lengths from the Ferrari-Liu persistence
+  estimates) is proved under the first two inputs and a new named input,
+  the finite-length persistence expansion of Ferrari-Liu 2024
+  (FerrariLiuPersistence), which is assumed, not proved, and used only
+  there. The first input is proved under the second (not unconditionally),
+  through flat discrete TASEP and its scaling limit, so the main theorem
+  also holds under the second and third inputs alone. Since v0.10.0 the
+  first two inputs are theorems: the cubic GOE left tail is proved with no
+  hypothesis (by Hermite localization of the GOE kernel operator), and with
+  it the first input, so the main theorem also holds under cubic strong
+  mixing only. The comparator checks that one-input form, the two proved
+  inputs, the two-input form, the proof of the first input from the second
+  and the original statements, which are unchanged and still take the
+  first two inputs as hypotheses; no input is added. This checks the paper's main theorem along that route and the listed component
+  results; it does not certify the whole manuscript.
+keywords:
+  - Lean 4
+  - Airy process
+  - KPZ universality
+  - extreme value theory
+  - Gumbel distribution
+  - Fredholm determinant
+  - formal verification
+references:
+  - type: article
+    title: "Gumbel Fluctuations of the Maximum of the Airy_1 Process"
+    identifiers:
+      - type: other
+        value: "arXiv:2611.23658"
+        description: "arXiv preprint"
+    url: "https://arxiv.org/abs/2611.23658"
+    authors:
+      - family-names: "Chen"
+        given-names: "Le"
+        orcid: "https://orcid.org/0000-0001-8010-136X"
+        affiliation: "Auburn University"
+      - family-names: "Pu"
+        given-names: "Fei"
