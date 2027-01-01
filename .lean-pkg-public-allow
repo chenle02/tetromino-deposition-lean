@@ -3,3 +3,5 @@ allow: CITATION.cff: ^arXiv:\d{4}\.\d{5}(?:v\d+)?$
 allow: .zenodo.json: ^arXiv:\d{4}\.\d{5}(?:v\d+)?$
 allow: NOTICE.md: ^(?:arXiv:)?\d{4}\.\d{5}(?:v\d+)?$
 allow: README.md: ^le\.chen@auburn\.edu$
+allow: DETAILS.md: ^(?:arXiv:)?\d{4}\.\d{5}(?:v\d+)?$
+allow: DETAILS.md: ^le\.chen@auburn\.edu$
