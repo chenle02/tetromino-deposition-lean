@@ -4,7 +4,7 @@ Lean 4 proofs of the main results of the book *Tetromino deposition, height fluc
 
 Version 1.0.0.
 
-The book and its source are in the repository [tetromino-deposition](https://github.com/chenle02/tetromino-deposition).
+The book and its source are in the repository [tetromino-deposition](https://github.com/chenle02/tetromino-deposition). The SHA-256 given for the book in `coverage.yaml` is that of `paper/main.pdf`.
 
 Unit cells fall on the columns of a surface that starts flat. Each site of the integer line has an independent Poisson clock of rate one, and each time the clock rings one cell falls there. With probability α the cell sticks as soon as its side touches a higher neighbouring column. Otherwise it lands on top of its own column. At α = 0 the columns are independent. At α = 1 this is nearest-neighbour ballistic deposition.
 

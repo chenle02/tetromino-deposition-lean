@@ -2,7 +2,11 @@ schema: coverage/1
 package: tetromino-deposition-lean
 manuscript:
   title: Tetromino deposition, height fluctuations and KPZ scaling
-  version: unposted
+  # the pinned file is paper/main.pdf
+  version:
+    repo: https://github.com/chenle02/tetromino-deposition
+    commit: 2606e33f37e6ff99b7cac60854779bac9f4704d8
+    sha256: 99d386354179d05134a2f13f1edb62851ca0069a3f5cff47d9c7721f42907940
 summary: All 25 numbered theorems, corollaries and propositions of Chapter 1 are proved from the definition of the
   model, with no hypothesis beyond their statements.
 rows:
@@ -16,7 +20,7 @@ rows:
   inputs: []
 - paper:
     number: Theorem 1.2
-    title: Family-Vicsek crossover at order $L^{3/2}$
+    title: Family–Vicsek crossover at order $L^{3/2}$
     label: T:rc-powers
   class: same-assumptions
   claims:
