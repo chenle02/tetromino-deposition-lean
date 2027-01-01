@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lean 4 proofs of the main results of the book Tetromino deposition, height fluctuations and KPZ scaling by Le Chen.">
+  <title>Axioms · Tetromino deposition in Lean</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/code.css">
+  <link rel="stylesheet" href="assets/local.css">
+  <link rel="canonical" href="https://chenle02.github.io/tetromino-deposition-lean/axioms.html">
+  <script defer src="assets/code.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><a class="brand" href="./"><span>Tetromino deposition in Lean</span></a></header>
+  <div class="shell">
+    <nav class="side" aria-label="Site"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html" aria-current="page">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav>
+    <details class="side-mobile"><summary>Menu</summary><nav aria-label="Site (compact)"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html" aria-current="page">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav></details>
+    <main id="content">
+<h1>Axioms</h1>
+<p>Every result uses at most the three standard axioms of Lean: <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. The library has no <code>sorry</code>, no axiom of our own and no <code>native_decide</code>. Only the comparator file <code>Challenge.lean</code> contains <code>sorry</code>. Its 25 are intended and stand in place of the proofs, see <code>scripts/comparator/README.md</code>. The file <a href="https://github.com/chenle02/tetromino-deposition-lean/blob/v1.0.0/Audit.lean">Audit.lean</a> makes Lean print the axioms of the 30 results in the tables and of the three further theorems named above.</p>
+<p>The 25 results of Chapter 1 are stated for sample spaces of every size that Lean allows (in every universe).</p>
+    </main>
+  </div>
+  <footer>Version 1.0.0 · Le Chen · <a href="https://github.com/chenle02/tetromino-deposition-lean/blob/v1.0.0/LICENSE">Apache-2.0</a></footer>
+</body>
+</html>

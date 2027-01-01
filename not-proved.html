@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lean 4 proofs of the main results of the book Tetromino deposition, height fluctuations and KPZ scaling by Le Chen.">
+  <title>What is not proved · Tetromino deposition in Lean</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/code.css">
+  <link rel="stylesheet" href="assets/local.css">
+  <link rel="canonical" href="https://chenle02.github.io/tetromino-deposition-lean/not-proved.html">
+  <script defer src="assets/code.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><a class="brand" href="./"><span>Tetromino deposition in Lean</span></a></header>
+  <div class="shell">
+    <nav class="side" aria-label="Site"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html" aria-current="page">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav>
+    <details class="side-mobile"><summary>Menu</summary><nav aria-label="Site (compact)"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html" aria-current="page">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav></details>
+    <main id="content">
+<h1>What is not proved</h1>
+<ul>
+<li>The other results of the book. This repository covers the results in the tables above and what their proofs need. It does not cover the paragraph "Two mixtures" after Theorem 1.19, whose proof is not in the book.</li>
+<li>That the summaries above, or the text of the book, say the same as the Lean statements. Lean checks proofs. Whether a definition describes the right model is a question for a reader. See "How to read a statement".</li>
+<li>Values of constants, except those written in a statement. "Of order t<sup>2/3</sup>" means that constants exist.</li>
+<li>The limit law for tetrominoes or for mixtures, a limit for several sites or times together, and any statement about a rate of convergence. The two GOE results concern one site, a flat start and the single cell with a fixed α &gt; 0.</li>
+<li>The simulations in the book.</li>
+</ul>
+<p>Four propositions of the book are proved there on paper. Their Lean proofs are in progress and are not part of this version. All four concern the single cell with a fixed 0 &lt; α ≤ 1.</p>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Label</th>
+<th>In words</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17.9.1</td>
+<td><code>P:rc-speed-limit</code></td>
+<td>Take the limit in time first. As L → ∞, L times the difference between the ring speed at tilt p/√L and the untilted line speed tends to Λ(p² − D)/2, locally uniformly in p.</td>
+<td>proved on paper; Lean proof in progress</td>
+</tr>
+<tr>
+<td>17.10.1</td>
+<td><code>P:rc-bridge</code></td>
+<td>Remove the tilt p/√L and pin the stationary profile at zero. Let W be its width. As L → ∞ with p bounded, the profile divided by √L converges in law to a Brownian bridge of variance rate D, and W²/L converges in law with all fixed positive moments.</td>
+<td>proved on paper; Lean proof in progress</td>
+</tr>
+<tr>
+<td>18.26.1</td>
+<td><code>P:goe-small-slopes</code></td>
+<td>The speed on the line has curvature Λ at zero slope. As t and L grow, b(t)³/t tends to Λ/2 and T(L)/L<sup>3/2</sup> tends to 2/Λ.</td>
+<td>proved on paper; Lean proof in progress</td>
+</tr>
+<tr>
+<td>18.27.1</td>
+<td><code>P:goe-profile-law</code></td>
+<td>For any single admissible initial profile and any one dyadic time in (0, 1], each subsequential limit of the rescaled rewards gives the same law of the whole output profile as the reference model.</td>
+<td>proved on paper; Lean proof in progress</td>
+</tr>
+</tbody>
+</table>
+<p>In these rows D and Λ are the constants of 1.3 and 1.4: on the line the variance of the sum of l consecutive stationary slopes grows as Dl, and Λ measures the response to a small tilt. The scale b(t) is that of 1.9. T(L) is the time that a surface of slope 1/√L needs to gain the height √L over a flat one, at their limiting speeds on the line. An initial profile f is admissible if it is continuous with f(x)/x² → 0 as |x| → ∞, or finite on a nonempty finite set of points and −∞ elsewhere.</p>
+    </main>
+  </div>
+  <footer>Version 1.0.0 · Le Chen · <a href="https://github.com/chenle02/tetromino-deposition-lean/blob/v1.0.0/LICENSE">Apache-2.0</a></footer>
+</body>
+</html>

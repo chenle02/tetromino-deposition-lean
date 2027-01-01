@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lean 4 proofs of the main results of the book Tetromino deposition, height fluctuations and KPZ scaling by Le Chen.">
+  <title>Coverage · Tetromino deposition in Lean</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/code.css">
+  <link rel="stylesheet" href="assets/local.css">
+  <link rel="canonical" href="https://chenle02.github.io/tetromino-deposition-lean/coverage.html">
+  <script defer src="assets/code.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><a class="brand" href="./"><span>Tetromino deposition in Lean</span></a></header>
+  <div class="shell">
+    <nav class="side" aria-label="Site"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html" aria-current="page">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav>
+    <details class="side-mobile"><summary>Menu</summary><nav aria-label="Site (compact)"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html" aria-current="page">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav></details>
+    <main id="content">
+<h1 id="coverage">Coverage</h1>
+<p>Manuscript: <em>Tetromino deposition, height fluctuations and KPZ scaling</em>, <a href="https://github.com/chenle02/tetromino-deposition/tree/2606e33f37e6ff99b7cac60854779bac9f4704d8">https://github.com/chenle02/tetromino-deposition at <code>2606e33f37e6</code></a> (file SHA-256 <code>99d386354179d05134a2f13f1edb62851ca0069a3f5cff47d9c7721f42907940</code>).</p>
+<ul>
+<li>Paper results: 26 (25 same assumptions, 0 inputs supplied, 1 outside this formalization).</li>
+<li>lean-pkg's claims ledger: <strong>ready</strong> (<code>sha256:87c3b666c5fbdce2…</code>).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Title</th>
+<th>Correspondence</th>
+<th>Claims</th>
+<th>Lean declarations</th>
+<th>Ledger</th>
+<th>Inputs</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Theorem 1.1</td>
+<td>The variance at a fixed fraction</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/tt-order</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Endgame/LineOrderClosure.lean"><code>TetrominoDeposition.Endgame.lineOrder</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.2</td>
+<td>Family–Vicsek crossover at order L<sup>3/2</sup></td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/rc-powers</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Ring/RcPowersClosure.lean"><code>TetrominoDeposition.Ring.rcPowers</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.3</td>
+<td>Flat height</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/goe-flat</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Goe/UniverseClosure.lean"><code>TetrominoDeposition.Goe.flatLaw</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Corollary 1.4</td>
+<td>Variance at a fixed positive fraction</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/goe-variance</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Goe/UniverseClosure.lean"><code>TetrominoDeposition.Goe.flatLawAndVariance</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.5</td>
+<td>Uniform order</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/mix-order</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Mix/MixOrder.lean"><code>TetrominoDeposition.Mix.mixOrder</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.6</td>
+<td>The first small exit is upward</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/exit-up</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Later/ExitUp/Closure.lean"><code>TetrominoDeposition.Later.Crossover.exitUp</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.7</td>
+<td>Independent limits and a spatial obstruction</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/no-spatial-limit</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Mix/NoSpatialLimitProof.lean"><code>TetrominoDeposition.Mix.noSpatialLimit</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.8</td>
+<td>Two bounds for all fractions</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/single-variance</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Mix/SingleVarianceProof.lean"><code>TetrominoDeposition.Mix.singleVariance</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.9</td>
+<td>The variance and the speed</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/fixed-comparison</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Cell/FixedComparison/Closure.lean"><code>TetrominoDeposition.Cell.fixedComparison</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.10</td>
+<td>An exceptional set of velocities</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/power-velocity</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Mix/PowerVelocityProof.lean"><code>TetrominoDeposition.Mix.powerVelocity</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Proposition 1.11</td>
+<td>Variance decomposition</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/ring-variance</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Ring/VarianceProof.lean"><code>TetrominoDeposition.Ring.ringVariance</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.12</td>
+<td>Independence on a ring</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/independence</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Later/Basic/RingIndependence.lean"><code>TetrominoDeposition.Later.Basic.ringIndependence</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.13</td>
+<td>Criterion for saturation</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/width-classification</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/FiniteRing/AnchorWidthClosure.lean"><code>TetrominoDeposition.FiniteRing.anchorWidth</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.14</td>
+<td>When the variance rate vanishes</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/rate-classification</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/FiniteRing/RateClassificationClosure.lean"><code>TetrominoDeposition.FiniteRing.rateClassification</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.15</td>
+<td>The width at bounded time</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/width-limit</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/FiniteRing/WidthLimit/Closure.lean"><code>TetrominoDeposition.FiniteRing.widthLimit</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.16</td>
+<td>Height variance on the line</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/line-variance</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/LineVariance/Closure.lean"><code>TetrominoDeposition.LineVariance.heightVarianceOnLine</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.18</td>
+<td>The sign of the speed difference</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/ring-sign</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Ring/Sign/Closure.lean"><code>TetrominoDeposition.Ring.ringSign</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.19</td>
+<td>Two four-cell pieces</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/sh-order</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/TwoPieces/ShOrder.lean"><code>TetrominoDeposition.TwoPieces.shOrder</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.20</td>
+<td>A uniform upper bound</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/power-upper</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Mix/PowerUpperProof.lean"><code>TetrominoDeposition.Mix.powerUpperAll</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.21</td>
+<td>A uniform lower bound</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/uniform-lower</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Mix/UniformLower/Closure.lean"><code>TetrominoDeposition.Mix.uniformLower</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.22</td>
+<td>A fixed positive sticky fraction</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/fixed-gain</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/FixedLine/FixedGain.lean"><code>TetrominoDeposition.FixedLine.fixedGain</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.23</td>
+<td>A power lower bound</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/position</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/FixedLine/Position.lean"><code>TetrominoDeposition.FixedLine.positionPower</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.24</td>
+<td>Spatial moments</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/fixed-space</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Cell/FixedSpaceClosure.lean"><code>TetrominoDeposition.Cell.fixedSpace</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.25</td>
+<td>The inverse scale</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/fixed-scale</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Cell/FixedScale/Closure.lean"><code>TetrominoDeposition.Cell.fixedScale</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Theorem 1.26</td>
+<td>Ring estimates in terms of the line scales</td>
+<td>Same assumptions</td>
+<td><code>tetromino-deposition-lean/rc-scales</code></td>
+<td><a href="https://github.com/chenle02/tetromino-deposition-lean/blob/fca71db47bc2831186f4d647433292526400623b/TetrominoDeposition/Ring/RcScalesAll.lean"><code>TetrominoDeposition.Ring.rcScales</code></a></td>
+<td>verified</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Chapters 2 to 20</td>
+<td>The other results of the book</td>
+<td>Outside this formalization</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>Five of them, listed with status internal in claims.yaml, were compared with the book and are proved. Many others are proved on the way, but they were not compared with the book one by one.</td>
+</tr>
+</tbody>
+</table>
+<p>One line per paper result of <code>coverage.yaml</code>. <em>Ledger</em>: the status <code>lean-pkg claims ledger</code> gives each claim, in the order of the claims; only <em>verified</em> means the recorded receipts close the claim.</p>
+    </main>
+  </div>
+  <footer>Version 1.0.0 · Le Chen · <a href="https://github.com/chenle02/tetromino-deposition-lean/blob/v1.0.0/LICENSE">Apache-2.0</a></footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lean 4 proofs of the main results of the book Tetromino deposition, height fluctuations and KPZ scaling by Le Chen.">
+  <title>Tetromino deposition in Lean</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/code.css">
+  <link rel="stylesheet" href="assets/local.css">
+  <link rel="canonical" href="https://chenle02.github.io/tetromino-deposition-lean/">
+  <script defer src="assets/code.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><a class="brand" href="./"><span>Tetromino deposition in Lean</span></a></header>
+  <div class="shell">
+    <nav class="side" aria-label="Site"><p class="group">Results</p>
+<ul>
+<li><a href="index.html" aria-current="page">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav>
+    <details class="side-mobile"><summary>Menu</summary><nav aria-label="Site (compact)"><p class="group">Results</p>
+<ul>
+<li><a href="index.html" aria-current="page">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav></details>
+    <main id="content">
+<h1>Tetromino deposition in Lean</h1>
+<p>Lean 4 proofs of the main results of the book <em>Tetromino deposition, height fluctuations and KPZ scaling</em> by Le Chen.</p>
+<p>Version 1.0.0.</p>
+<p>The book and its source are in the repository <a href="https://github.com/chenle02/tetromino-deposition">tetromino-deposition</a>. The SHA-256 given for the book in <code>coverage.yaml</code> is that of <code>paper/main.pdf</code>.</p>
+<p>Unit cells fall on the columns of a surface that starts flat. Each site of the integer line has an independent Poisson clock of rate one, and each time the clock rings one cell falls there. With probability α the cell sticks as soon as its side touches a higher neighbouring column. Otherwise it lands on top of its own column. At α = 0 the columns are independent. At α = 1 this is nearest-neighbour ballistic deposition.</p>
+<p>The variance of the height at one column at time t lies between constant multiples of t(1+αt)<sup>-1/3</sup>, with the same constants for all t ≥ 0 and all 0 ≤ α ≤ 1. So it has order t while αt is bounded, and order α<sup>-1/3</sup> t<sup>2/3</sup> once αt is large.</p>
+<p>For each fixed α &gt; 0 the variance divided by t<sup>2/3</sup> has a positive limit. The height, centred and divided by t<sup>1/3</sup>, converges in law to a positive multiple of the GOE Tracy–Widom variable.</p>
+<p>On a ring of L columns there is a second time scale. For fixed α &gt; 0 and large L, the variance has order t<sup>2/3</sup> from a time that depends on α up to L<sup>3/2</sup>, and order t/√L after that. The expected squared width then stays of order L.</p>
+<p>A tetromino consists of four unit cells connected by shared edges. A supported piece comes to rest when the floor or a cell below holds it. An edge-first piece also comes to rest when its side touches a neighbouring cell. For the supported square alone, and for the upright bar of four cells alone with edge-first contact, the variance on the line has order t<sup>2/3</sup> for large t. For every mixture of tetrominoes and single cells on the line, the variance has an upper bound of order t and a lower bound of order √t up to logarithms. The constant in the lower bound depends on the mixture.</p>
+<p>The case α = 1 is also treated in the works credited <a href="credits.html">here</a>.</p>
+<p>Lean has checked these statements from the definition of the model, with no unproved hypothesis. In the book and in the code a cell that sticks has contact E, for edge, and any other cell has contact S, for support.</p>
+<p>Questions, corrections and missed references are welcome. For anything about the mathematics or the book, please use the <a href="https://github.com/chenle02/tetromino-deposition/issues">issue page of the book's repository</a>. For the Lean code, please use the <a href="https://github.com/chenle02/tetromino-deposition-lean/issues">issue page of this repository</a>. You can also write to Le Chen at <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#108;&#101;&#46;&#99;&#104;&#101;&#110;&#64;&#97;&#117;&#98;&#117;&#114;&#110;&#46;&#101;&#100;&#117;">&#108;&#101;&#46;&#99;&#104;&#101;&#110;&#64;&#97;&#117;&#98;&#117;&#114;&#110;&#46;&#101;&#100;&#117;</a>. There is a Zulip channel for discussion of the book. Write to the same address for an invitation.</p>
+<p class="actions"><a class="button" href="proved.html">What is proved</a> <a class="button secondary" href="not-proved.html">What is not proved</a> <a class="button secondary" href="build.html">How to build and check</a></p>
+    </main>
+  </div>
+  <footer>Version 1.0.0 · Le Chen · <a href="https://github.com/chenle02/tetromino-deposition-lean/blob/v1.0.0/LICENSE">Apache-2.0</a></footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lean 4 proofs of the main results of the book Tetromino deposition, height fluctuations and KPZ scaling by Le Chen.">
+  <title>How to read a statement · Tetromino deposition in Lean</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/code.css">
+  <link rel="stylesheet" href="assets/local.css">
+  <link rel="canonical" href="https://chenle02.github.io/tetromino-deposition-lean/read.html">
+  <script defer src="assets/code.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><a class="brand" href="./"><span>Tetromino deposition in Lean</span></a></header>
+  <div class="shell">
+    <nav class="side" aria-label="Site"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html" aria-current="page">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav>
+    <details class="side-mobile"><summary>Menu</summary><nav aria-label="Site (compact)"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html" aria-current="page">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav></details>
+    <main id="content">
+<h1>How to read a statement</h1>
+<p>Begin with <a href="https://github.com/chenle02/tetromino-deposition-lean/blob/v1.0.0/TetrominoDeposition/Statement.lean">Statement.lean</a>. It is short and defines the model with single cells without using any other file of the project: the clocks, the marks, what an arrival does to the heights, and the statement <code>SingleVariance</code> of <code>T:single-variance</code>. Its proof is <code>Mix.singleVariance</code>. The general model with all pieces is in <a href="https://github.com/chenle02/tetromino-deposition-lean/blob/v1.0.0/TetrominoDeposition/Graphical/Target.lean">Graphical/Target.lean</a>.</p>
+<p>A file whose name ends in <code>Target</code> contains definitions and a statement, a <code>def … : Prop</code>. The words "statement only" in it mean that the proof is in another file. The theorem named in the table has that proposition as its type. Many files prove an implication: a "hypothesis" or a "remaining input" there is a proposition that another file proves. The theorems in the tables have no such hypothesis, and <code>Audit.lean</code> shows what they rest on.</p>
+<table>
+<thead>
+<tr>
+<th>Folder</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Graphical</code>, <code>Landing</code></td>
+<td>the model, how a piece lands, the construction from clocks</td>
+</tr>
+<tr>
+<td><code>Cell</code></td>
+<td>the single cell: passage times, speeds, estimates at a fixed α</td>
+</tr>
+<tr>
+<td><code>Ages</code>, <code>Speed</code>, <code>Mix</code></td>
+<td>estimates uniform in α, the Brownian limit at α = 0</td>
+</tr>
+<tr>
+<td><code>Shells</code>, <code>Exchange</code>, <code>Gaussian</code>, <code>Endgame</code></td>
+<td>the t<sup>2/3</sup> order on the line</td>
+</tr>
+<tr>
+<td><code>Ring</code>, <code>FiniteRing</code></td>
+<td>the results on rings. The columns "interact" when some piece in the jar has width at least two or sticks</td>
+</tr>
+<tr>
+<td><code>LineVariance</code>, <code>EveryJar</code></td>
+<td>arbitrary mixtures of pieces on the line</td>
+</tr>
+<tr>
+<td><code>Goe</code></td>
+<td>the GOE law</td>
+</tr>
+<tr>
+<td><code>Sh</code>, <code>Bar</code>, <code>TwoPieces</code></td>
+<td>the supported square and the upright bar</td>
+</tr>
+<tr>
+<td><code>Later</code></td>
+<td>results of later chapters and the first exit</td>
+</tr>
+<tr>
+<td><code>FixedLine</code>, <code>Ordered</code>, <code>CountingPath</code></td>
+<td>steps at a fixed α, ordered paths, a first estimate for one site</td>
+</tr>
+</tbody>
+</table>
+<p>Comments give the chapter of the book and the label of a lemma. In the files on Chapter 20, codes such as <code>I13</code>, <code>J3</code> or <code>III.2</code> name parts of the proofs in the book, and a letter after them (<code>I13e</code>) is ours. Other short codes, such as <code>SQ1 Q4</code>, <code>X10</code>, "unit 7", "row 4", "plan (c)" or "milestone 4", number the steps of our work and carry no further meaning. In the folders <code>Cell/Edge</code> and <code>Mix/Edge</code> the header of each file gives its number in the order of the argument, for example "module 10".</p>
+    </main>
+  </div>
+  <footer>Version 1.0.0 · Le Chen · <a href="https://github.com/chenle02/tetromino-deposition-lean/blob/v1.0.0/LICENSE">Apache-2.0</a></footer>
+</body>
+</html>

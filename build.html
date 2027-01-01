@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lean 4 proofs of the main results of the book Tetromino deposition, height fluctuations and KPZ scaling by Le Chen.">
+  <title>How to build and check · Tetromino deposition in Lean</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/code.css">
+  <link rel="stylesheet" href="assets/local.css">
+  <link rel="canonical" href="https://chenle02.github.io/tetromino-deposition-lean/build.html">
+  <script defer src="assets/code.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><a class="brand" href="./"><span>Tetromino deposition in Lean</span></a></header>
+  <div class="shell">
+    <nav class="side" aria-label="Site"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html" aria-current="page">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav>
+    <details class="side-mobile"><summary>Menu</summary><nav aria-label="Site (compact)"><p class="group">Results</p>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="proved.html">What is proved</a></li>
+<li><a href="not-proved.html">What is not proved</a></li>
+<li><a href="read.html">How to read a statement</a></li>
+</ul>
+<p class="group">Checks</p>
+<ul>
+<li><a href="axioms.html">Axioms</a></li>
+<li><a href="build.html" aria-current="page">How to build and check</a></li>
+<li><a href="coverage.html">Coverage</a></li>
+</ul>
+<p class="group">Sources</p>
+<ul>
+<li><a href="credits.html">Credits</a></li>
+<li><a href="cite.html">Citing, licence, errors</a></li>
+</ul>
+<p class="group">Links</p>
+<ul><li><a href="https://github.com/chenle02/tetromino-deposition">The book</a></li><li><a href="https://github.com/chenle02/tetromino-deposition-lean">Lean repository</a></li></ul></nav></details>
+    <main id="content">
+<h1>How to build and check</h1>
+<p>You need <code>git</code>, <code>curl</code> and <a href="https://github.com/leanprover/elan">elan</a>, the version manager of Lean. On Linux and macOS this command installs elan. Its page has the command for Windows.</p>
+<pre><code class="language-bash">curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
+</code></pre>
+<p>The installer asks one question; press Enter to accept the default. Then run <code>source $HOME/.elan/env</code>, or log out and in again. <code>elan --version</code> must print a version. elan reads the file <code>lean-toolchain</code> and installs Lean 4.37.1 by itself.</p>
+<p>On a laptop with an Intel i5-1335U processor and 3 Lean threads, <code>lake build</code> took 1 hour 45 minutes and at most 6.3 GB of memory. The folder of the repository then takes about 33 GB if its full path has 38 characters. Every ten further characters add about 1.5 GB, because lake writes full paths into its files. Lean and the download cache take another 4.1 GB in your home folder. Allow 45 GB of free disk space, and more if the path is longer than 90 characters. The time and the memory come from a single run. The figures in this section were measured on the version just before the last proofs were added, so yours may differ a little.</p>
+<pre><code class="language-bash">git clone https://github.com/chenle02/tetromino-deposition-lean
+cd tetromino-deposition-lean
+lake exe cache get        # installs Lean, downloads Mathlib already compiled
+lake build                # checks all proofs
+lake env lean Audit.lean  # prints the axioms of the results
+</code></pre>
+<p>If you have an archive instead of a clone, unpack it, go into its folder and begin with <code>lake exe cache get</code>.</p>
+<p><code>lake exe cache get</code> also compiles a small tool of its own. On the same laptop it took a little over 2 minutes and at most 6.7 GB of memory; the time depends on your connection. A first run reports <code>Decompressed 9211 file(s)</code> near its end.</p>
+<p><code>lake build</code> must end with <code>Build completed successfully</code>. The total in its counter grows while it runs and ends at about 29,000. The build prints more than 1,800 warnings of several kinds. Most are about unused code, and some are about deprecated names. They are harmless, and none of them is about <code>sorry</code>. The last command must print 33 reports like <code>'TetrominoDeposition.Endgame.lineOrder' depends on axioms: [propext, Classical.choice, Quot.sound]</code>. No report may name any other axiom.</p>
+<p>If memory is short, let Lean use fewer threads: <code>LEAN_NUM_THREADS=3 lake build</code>. If the build is stopped, the same command continues where it ended. The counter then starts at a lower number and old warnings appear again, but finished files are not compiled a second time.</p>
+<p>If the last line is not <code>Build completed successfully</code>, the build has not finished. A build that fails lists the files that failed and ends with <code>error: build failed</code>. The message <code>Lean exited with code 137</code> means that Lean was killed, usually because the memory ran out: use fewer threads. A full disk gives different messages, for example <code>no space left on device</code>, so look at the free space too. Then run the same command again. If an error stays, please report its lines on the <a href="https://github.com/chenle02/tetromino-deposition-lean/issues">issue page of this repository</a>.</p>
+<p>To check a single result, run <code>lake exe cache get</code> first and then build its file. This also builds every file that the result needs. For example</p>
+<pre><code class="language-bash">lake build TetrominoDeposition.Mix.SingleVarianceProof
+</code></pre>
+<p>On the same laptop this build alone took a little over 28 minutes and at most 4.9 GB of memory, and the folder then took about 16 GB. It also ends with <code>Build completed successfully</code>.</p>
+<p>You can also run the kernel again over a file that is already built. This command prints nothing when it succeeds:</p>
+<pre><code class="language-bash">lake env leanchecker TetrominoDeposition.Goe.UniverseClosure
+</code></pre>
+<p>The script <code>verify.sh</code> is the full check that lean-pkg runs. It deletes <code>.lake/build</code> and starts from an empty build. You do not need it if the three <code>lake</code> commands of the block above that begins with <code>git clone</code> succeeded.</p>
+    </main>
+  </div>
+  <footer>Version 1.0.0 · Le Chen · <a href="https://github.com/chenle02/tetromino-deposition-lean/blob/v1.0.0/LICENSE">Apache-2.0</a></footer>
+</body>
+</html>
