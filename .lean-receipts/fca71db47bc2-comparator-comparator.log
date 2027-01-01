@@ -35,7 +35,7 @@ warning: Challenge.lean:102:8: declaration uses `sorry`
 Build completed successfully (6770 jobs).
 Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, TetrominoDepositionAudit.TetrominoDeposition.Endgame.lineOrder, TetrominoDepositionAudit.TetrominoDeposition.Ring.rcPowers, TetrominoDepositionAudit.TetrominoDeposition.Goe.flatLaw, TetrominoDepositionAudit.TetrominoDeposition.Goe.flatLawAndVariance, TetrominoDepositionAudit.TetrominoDeposition.Mix.mixOrder, TetrominoDepositionAudit.TetrominoDeposition.Later.Crossover.exitUp, TetrominoDepositionAudit.TetrominoDeposition.Mix.noSpatialLimit, TetrominoDepositionAudit.TetrominoDeposition.Mix.singleVariance, TetrominoDepositionAudit.TetrominoDeposition.Cell.fixedComparison, TetrominoDepositionAudit.TetrominoDeposition.Mix.powerVelocity, TetrominoDepositionAudit.TetrominoDeposition.Ring.ringVariance, TetrominoDepositionAudit.TetrominoDeposition.Later.Basic.ringIndependence, TetrominoDepositionAudit.TetrominoDeposition.FiniteRing.anchorWidth, TetrominoDepositionAudit.TetrominoDeposition.FiniteRing.rateClassification, TetrominoDepositionAudit.TetrominoDeposition.FiniteRing.widthLimit, TetrominoDepositionAudit.TetrominoDeposition.LineVariance.heightVarianceOnLine, TetrominoDepositionAudit.TetrominoDeposition.Ring.ringSign, TetrominoDepositionAudit.TetrominoDeposition.TwoPieces.shOrder, TetrominoDepositionAudit.TetrominoDeposition.Mix.powerUpperAll, TetrominoDepositionAudit.TetrominoDeposition.Mix.uniformLower, TetrominoDepositionAudit.TetrominoDeposition.FixedLine.fixedGain, TetrominoDepositionAudit.TetrominoDeposition.FixedLine.positionPower, TetrominoDepositionAudit.TetrominoDeposition.Cell.fixedSpace, TetrominoDepositionAudit.TetrominoDeposition.Cell.fixedScale, TetrominoDepositionAudit.TetrominoDeposition.Ring.rcScales, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
 Building Solution
-⚠ [10492/10644] Replayed TetrominoDeposition.Speed.CostMean
+⚠ [10602/11002] Replayed TetrominoDeposition.Speed.CostMean
 warning: TetrominoDeposition/Speed/CostMean.lean:38:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Speed.incr_law`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -54,7 +54,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsProbabilityMeasure ρ] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [10496/10644] Replayed TetrominoDeposition.Speed.EvolvedStationary
+⚠ [10606/11002] Replayed TetrominoDeposition.Speed.EvolvedStationary
 warning: TetrominoDeposition/Speed/EvolvedStationary.lean:42:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Speed.shifted_law`:
   [IsProbabilityMeasure ρ]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -79,7 +79,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _z
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [10498/10644] Replayed TetrominoDeposition.Speed.FlowContraction
+⚠ [10608/11002] Replayed TetrominoDeposition.Speed.FlowContraction
 warning: TetrominoDeposition/Speed/FlowContraction.lean:60:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Speed.ofReal_bondBound`:
   [MeasurableSpace Ω]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -92,7 +92,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsProbabilityMeasure ρ] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [10504/10644] Replayed TetrominoDeposition.Speed.GradientContraction
+⚠ [10616/11002] Replayed TetrominoDeposition.Speed.GradientContraction
 warning: TetrominoDeposition/Speed/GradientContraction.lean:153:2: Try this: 
   haveI̵
 
@@ -101,12 +101,12 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10638/11120] Replayed TetrominoDeposition.Speed.GainRate
+⚠ [10626/11002] Replayed TetrominoDeposition.Speed.GainRate
 warning: TetrominoDeposition/Speed/GainRate.lean:54:33: `if_false` has been deprecated: Use `ite_false` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
-⚠ [10642/11120] Replayed TetrominoDeposition.Speed.GradientMoment
+⚠ [10640/11002] Replayed TetrominoDeposition.Speed.GradientMoment
 warning: TetrominoDeposition/Speed/GradientMoment.lean:52:28: This simp argument is unused:
   id
 
@@ -120,7 +120,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _r
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [10658/11120] Replayed TetrominoDeposition.Speed.MeanErgodicL1
+⚠ [10658/11002] Replayed TetrominoDeposition.Speed.MeanErgodicL1
 warning: TetrominoDeposition/Speed/MeanErgodicL1.lean:41:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Speed.integral_comp_iterate`:
   [IsProbabilityMeasure μ]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -139,14 +139,14 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsProbabilityMeasure μ] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [10660/11120] Replayed TetrominoDeposition.Speed.MeanErgodicInvariant
+⚠ [10660/11002] Replayed TetrominoDeposition.Speed.MeanErgodicInvariant
 warning: TetrominoDeposition/Speed/MeanErgodicInvariant.lean:21:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Speed.integral_le_three`:
   [IsProbabilityMeasure μ]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsProbabilityMeasure μ] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [10662/11120] Replayed TetrominoDeposition.Speed.AverageMeasurable
+⚠ [10662/11002] Replayed TetrominoDeposition.Speed.AverageMeasurable
 warning: TetrominoDeposition/Speed/AverageMeasurable.lean:100:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
@@ -163,7 +163,7 @@ warning: TetrominoDeposition/Speed/AverageMeasurable.lean:101:42: `if_neg` has b
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-⚠ [10666/11120] Replayed TetrominoDeposition.Speed.AveragedLaw
+⚠ [10666/11002] Replayed TetrominoDeposition.Speed.AveragedLaw
 warning: TetrominoDeposition/Speed/AveragedLaw.lean:28:2: Try this: 
   haveI̵
 
@@ -196,7 +196,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10670/11120] Replayed TetrominoDeposition.Speed.AveragedTight
+⚠ [10670/11002] Replayed TetrominoDeposition.Speed.AveragedTight
 warning: TetrominoDeposition/Speed/AveragedTight.lean:105:2: Try this: 
   haveI̵
 
@@ -205,7 +205,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10692/11120] Replayed TetrominoDeposition.Speed.SlopeLimitExists
+⚠ [10692/11002] Replayed TetrominoDeposition.Speed.SlopeLimitExists
 warning: TetrominoDeposition/Speed/SlopeLimitExists.lean:58:2: Try this: 
   haveI̵
 
@@ -214,7 +214,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10700/11120] Replayed TetrominoDeposition.Speed.SlopeTest
+⚠ [10700/11002] Replayed TetrominoDeposition.Speed.SlopeTest
 warning: TetrominoDeposition/Speed/SlopeTest.lean:52:2: Try this: 
   haveI̵
 
@@ -231,7 +231,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10702/11120] Replayed TetrominoDeposition.Speed.FirstMoment
+⚠ [10702/11002] Replayed TetrominoDeposition.Speed.FirstMoment
 warning: TetrominoDeposition/Speed/FirstMoment.lean:48:2: Try this: 
   haveI̵
 
@@ -248,7 +248,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10704/11120] Replayed TetrominoDeposition.Speed.CylinderLaw
+⚠ [10704/11002] Replayed TetrominoDeposition.Speed.CylinderLaw
 warning: TetrominoDeposition/Speed/CylinderLaw.lean:29:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
@@ -269,7 +269,7 @@ warning: TetrominoDeposition/Speed/CylinderLaw.lean:44:20: `if_pos` has been dep
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-⚠ [10706/11120] Replayed TetrominoDeposition.Speed.ShiftLaw
+⚠ [10706/11002] Replayed TetrominoDeposition.Speed.ShiftLaw
 warning: TetrominoDeposition/Speed/ShiftLaw.lean:47:20: Variable name `j` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -284,7 +284,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10708/11120] Replayed TetrominoDeposition.Speed.SpatialAverage
+⚠ [10708/11002] Replayed TetrominoDeposition.Speed.SpatialAverage
 warning: TetrominoDeposition/Speed/SpatialAverage.lean:102:2: Try this: 
   haveI̵
 
@@ -300,14 +300,14 @@ Hint: Omit it from the simp argument list.
   [apply] simp only [repin, shift]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [10710/11120] Replayed TetrominoDeposition.Speed.RandomMeanBound
+⚠ [10710/11002] Replayed TetrominoDeposition.Speed.RandomMeanBound
 warning: TetrominoDeposition/Speed/RandomMeanBound.lean:71:64: Variable name `hc` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hc
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [10712/11120] Replayed TetrominoDeposition.Speed.RandomMean
+⚠ [10712/11002] Replayed TetrominoDeposition.Speed.RandomMean
 warning: TetrominoDeposition/Speed/RandomMean.lean:67:2: Try this: 
   haveI̵
 
@@ -316,7 +316,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10714/11120] Replayed TetrominoDeposition.Speed.RandomMeanTwoSided
+⚠ [10714/11002] Replayed TetrominoDeposition.Speed.RandomMeanTwoSided
 warning: TetrominoDeposition/Speed/RandomMeanTwoSided.lean:92:2: Try this: 
   haveI̵
 
@@ -325,7 +325,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10718/11120] Replayed TetrominoDeposition.Speed.IndepIndex
+⚠ [10718/11002] Replayed TetrominoDeposition.Speed.IndepIndex
 warning: TetrominoDeposition/Speed/IndepIndex.lean:22:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Speed.indicator_sum`:
   [MeasurableSpace α]
   [MeasurableSpace β]
@@ -339,7 +339,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [SFinite ν] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [10722/11120] Replayed TetrominoDeposition.Speed.SlopeUniform
+⚠ [10722/11002] Replayed TetrominoDeposition.Speed.SlopeUniform
 warning: TetrominoDeposition/Speed/SlopeUniform.lean:64:2: Try this: 
   haveI̵
 
@@ -364,7 +364,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10724/11120] Replayed TetrominoDeposition.Speed.RestartLaw
+⚠ [10724/11002] Replayed TetrominoDeposition.Speed.RestartLaw
 warning: TetrominoDeposition/Speed/RestartLaw.lean:78:2: Try this: 
   haveI̵
 
@@ -381,7 +381,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10728/11120] Replayed TetrominoDeposition.Speed.DynamicsLaw
+⚠ [10728/11002] Replayed TetrominoDeposition.Speed.DynamicsLaw
 warning: TetrominoDeposition/Speed/DynamicsLaw.lean:96:2: Try this: 
   haveI̵
 
@@ -422,7 +422,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10730/11120] Replayed TetrominoDeposition.Speed.GainIntegrable
+⚠ [10730/11002] Replayed TetrominoDeposition.Speed.GainIntegrable
 warning: TetrominoDeposition/Speed/GainIntegrable.lean:52:2: Try this: 
   haveI̵
 
@@ -454,7 +454,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10732/11120] Replayed TetrominoDeposition.Speed.GainAdditive
+⚠ [10732/11002] Replayed TetrominoDeposition.Speed.GainAdditive
 warning: TetrominoDeposition/Speed/GainAdditive.lean:58:2: Try this: 
   haveI̵
 
@@ -463,7 +463,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10734/11120] Replayed TetrominoDeposition.Speed.ShortWindow
+⚠ [10734/11002] Replayed TetrominoDeposition.Speed.ShortWindow
 warning: TetrominoDeposition/Speed/ShortWindow.lean:45:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
@@ -482,7 +482,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hg
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [10736/11120] Replayed TetrominoDeposition.Speed.ShortSplit
+⚠ [10736/11002] Replayed TetrominoDeposition.Speed.ShortSplit
 warning: TetrominoDeposition/Speed/ShortSplit.lean:25:2: Try this: 
   haveI̵
 
@@ -525,7 +525,7 @@ warning: TetrominoDeposition/Speed/ShortSplit.lean:131:40: `if_neg` has been dep
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-⚠ [10738/11120] Replayed TetrominoDeposition.Speed.ShortError
+⚠ [10738/11002] Replayed TetrominoDeposition.Speed.ShortError
 warning: TetrominoDeposition/Speed/ShortError.lean:43:2: Try this: 
   haveI̵
 
@@ -550,7 +550,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10740/11120] Replayed TetrominoDeposition.Speed.ShortLimit
+⚠ [10740/11002] Replayed TetrominoDeposition.Speed.ShortLimit
 warning: TetrominoDeposition/Speed/ShortLimit.lean:31:2: Try this: 
   haveI̵
 
@@ -567,7 +567,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [10748/11120] Replayed TetrominoDeposition.Speed.SlopeLsc
+⚠ [10748/11002] Replayed TetrominoDeposition.Speed.SlopeLsc
 warning: TetrominoDeposition/Speed/SlopeLsc.lean:35:2: Try this: 
   haveI̵
 
@@ -583,7 +583,7 @@ Hint: Omit it from the simp argument list.
   [apply] simp only [grad, repin, shift]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [10762/11120] Replayed TetrominoDeposition.Speed.InvarianceAssembly
+⚠ [10762/11002] Replayed TetrominoDeposition.Speed.InvarianceAssembly
 warning: TetrominoDeposition/Speed/InvarianceAssembly.lean:33:2: Try this: 
   haveI̵
 
@@ -635,14 +635,14 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _ν
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [10982/11120] Replayed TetrominoDeposition.Speed.StrictFromRays
+⚠ [10974/11002] Replayed TetrominoDeposition.Speed.StrictFromRays
 warning: TetrominoDeposition/Speed/StrictFromRays.lean:45:60: Variable name `ha` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _ha
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [11134/11635] Replayed TetrominoDeposition.Speed.LevelAssociation
+⚠ [11134/11490] Replayed TetrominoDeposition.Speed.LevelAssociation
 warning: TetrominoDeposition/Speed/LevelAssociation.lean:42:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
 
 Hint: Replace the deprecated name:
@@ -671,12 +671,12 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hA
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [11138/11635] Replayed TetrominoDeposition.Speed.AssociationEvents
+⚠ [11138/11490] Replayed TetrominoDeposition.Speed.AssociationEvents
 warning: TetrominoDeposition/Speed/AssociationEvents.lean:46:13: `Set.preimage_setOf_eq` has been deprecated: Use `Set.preimage_ofPred_eq` instead
 
 Hint: Replace the deprecated name:
   p̵r̵e̵i̵m̵a̵g̵e̵_̵s̵e̵t̵O̵f̵_̵e̵q̵p̲r̲e̲i̲m̲a̲g̲e̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
-⚠ [12232/12640] Replayed TetrominoDeposition.Cell.FixedTestsMean
+⚠ [12232/12458] Replayed TetrominoDeposition.Cell.FixedTestsMean
 warning: TetrominoDeposition/Cell/FixedTestsMean.lean:26:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Cell.FixedTests.l2_eq`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -710,14 +710,14 @@ warning: TetrominoDeposition/Cell/FixedTestsMean.lean:143:26: `Set.mem_setOf_eq`
 
 Hint: Replace the deprecated name:
   m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
-⚠ [12282/12640] Replayed TetrominoDeposition.Cell.FixedTestsSpatial
+⚠ [12282/12458] Replayed TetrominoDeposition.Cell.FixedTestsSpatial
 warning: TetrominoDeposition/Cell/FixedTestsSpatial.lean:39:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Cell.FixedTests.aem_sup'`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [12284/12640] Replayed TetrominoDeposition.Cell.FixedTestsFirstClosure
+⚠ [12284/12458] Replayed TetrominoDeposition.Cell.FixedTestsFirstClosure
 warning: TetrominoDeposition/Cell/FixedTestsFirstClosure.lean:97:15: This simp argument is unused:
   hvt
 
@@ -725,7 +725,7 @@ Hint: Omit it from the simp argument list.
   [apply] simp only
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [12726/13088] Replayed TetrominoDeposition.Gaussian.FlatMixed.Moments
+⚠ [12726/12932] Replayed TetrominoDeposition.Gaussian.FlatMixed.Moments
 warning: TetrominoDeposition/Gaussian/FlatMixed/Moments.lean:88:19: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
@@ -735,7 +735,7 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: TetrominoDeposition/Gaussian/FlatMixed/Moments.lean:88:19: Unused tactic linter: `ring` is never executed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [12758/13088] Replayed TetrominoDeposition.Gaussian.ProfileInputClosure
+⚠ [12758/12932] Replayed TetrominoDeposition.Gaussian.ProfileInputClosure
 warning: TetrominoDeposition/Gaussian/ProfileInputClosure.lean:41:4: Try this: 
   haveI̵
 
@@ -744,37 +744,37 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [13132/13518] Replayed TetrominoDeposition.Endgame.SampleSupplyClosure
+⚠ [13132/13424] Replayed TetrominoDeposition.Endgame.SampleSupplyClosure
 warning: TetrominoDeposition/Endgame/SampleSupplyClosure.lean:34:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Endgame.Triple.Samples.first_meas`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [13204/13518] Replayed TetrominoDeposition.Endgame.ComparedSupplyClosure
+⚠ [13204/13424] Replayed TetrominoDeposition.Endgame.ComparedSupplyClosure
 warning: TetrominoDeposition/Endgame/ComparedSupplyClosure.lean:25:2: Try this: intro α hα v B hv hB hT g hg Ω _ P _ N M hM σ _ hσ d ν _ hd hw D w d₀ ε e hε h0 hw₀ he hc r X X'
 
 Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
-⚠ [13216/13518] Replayed TetrominoDeposition.Endgame.SeparatedSupplyClosure
+⚠ [13216/13424] Replayed TetrominoDeposition.Endgame.SeparatedSupplyClosure
 warning: TetrominoDeposition/Endgame/SeparatedSupplyClosure.lean:40:2: Try this: intro α hα v B hv hB hT g hg Ω _ P _ N M hM d ν _ hw D S F κ
 
 Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
-⚠ [13226/13518] Replayed TetrominoDeposition.Endgame.RestrictedSupplyClosure
+⚠ [13226/13424] Replayed TetrominoDeposition.Endgame.RestrictedSupplyClosure
 warning: TetrominoDeposition/Endgame/RestrictedSupplyClosure.lean:25:2: Try this: intro α hα v B hv hB hT g hg Ω _ P _ N M hM d ν _ hw D S F K ε hε r U V
 
 Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
-⚠ [13290/13518] Replayed TetrominoDeposition.Cell.SlabRise
+⚠ [13290/13424] Replayed TetrominoDeposition.Cell.SlabRise
 warning: TetrominoDeposition/Cell/SlabRise.lean:88:36: Variable name `has` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _has
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [13350/13518] Replayed TetrominoDeposition.Cell.SlabFresh
+⚠ [13350/13424] Replayed TetrominoDeposition.Cell.SlabFresh
 warning: TetrominoDeposition/Cell/SlabFresh.lean:83:6: Unused tactic linter: `change ENNReal.ofReal r ≤ g (clocksOf N B ω)` does not change the goal.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [13406/13518] Replayed TetrominoDeposition.Cell.SlabLists
+⚠ [13394/13424] Replayed TetrominoDeposition.Cell.SlabLists
 warning: TetrominoDeposition/Cell/SlabLists.lean:73:43: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
 
 Hint: Replace the deprecated name:
@@ -785,23 +785,14 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hM
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [13410/13518] Replayed TetrominoDeposition.Cell.SlabLevels
+⚠ [13410/13914] Replayed TetrominoDeposition.Cell.SlabLevels
 warning: TetrominoDeposition/Cell/SlabLevels.lean:38:59: Variable name `hh` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hh
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-ℹ [13484/13518] Replayed TetrominoDeposition.Cell.PowerRateLimit
-info: TetrominoDeposition/Cell/PowerRateLimit.lean:197:4: Try this:
-  [apply] rwa [e]
-
-Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
-info: TetrominoDeposition/Cell/PowerRateLimit.lean:197:4: Try this:
-  [apply] rwa [e]
-
-Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
-⚠ [13506/13882] Replayed TetrominoDeposition.Cell.PowerRateStray
+⚠ [13498/13914] Replayed TetrominoDeposition.Cell.PowerRateStray
 warning: TetrominoDeposition/Cell/PowerRateStray.lean:84:42: Variable name `hD₂` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -814,25 +805,34 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hα
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [13908/14280] Replayed TetrominoDeposition.Exchange.PriceTable.InsertModels
+ℹ [13504/13914] Replayed TetrominoDeposition.Cell.PowerRateLimit
+info: TetrominoDeposition/Cell/PowerRateLimit.lean:197:4: Try this:
+  [apply] rwa [e]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+info: TetrominoDeposition/Cell/PowerRateLimit.lean:197:4: Try this:
+  [apply] rwa [e]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+⚠ [13908/14380] Replayed TetrominoDeposition.Exchange.PriceTable.InsertModels
 warning: TetrominoDeposition/Exchange/PriceTable/InsertModels.lean:55:4: Try this: intro u T hT
 
 Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
-⚠ [13926/14280] Replayed TetrominoDeposition.Exchange.PriceTable.MeetingReg
+⚠ [13926/14380] Replayed TetrominoDeposition.Exchange.PriceTable.MeetingReg
 warning: TetrominoDeposition/Exchange/PriceTable/MeetingReg.lean:159:53: Variable name `good` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _good
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [13978/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.PosCutConst
+⚠ [13978/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.PosCutConst
 warning: TetrominoDeposition/Exchange/PriceIdentity/PosCutConst.lean:56:5: Variable name `hsh` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hsh
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [13980/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.RelRWbMeas
+⚠ [13980/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.RelRWbMeas
 warning: TetrominoDeposition/Exchange/PriceIdentity/RelRWbMeas.lean:59:28: Variable name `x` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -851,14 +851,14 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [MeasurableSpace X] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [13990/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.PosBasicFacts
+⚠ [13990/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.PosBasicFacts
 warning: TetrominoDeposition/Exchange/PriceIdentity/PosBasicFacts.lean:44:5: Variable name `he` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _he
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [14028/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.ShiftMaxAlg
+⚠ [14028/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.ShiftMaxAlg
 warning: TetrominoDeposition/Exchange/PriceIdentity/ShiftMaxAlg.lean:31:35: This simp argument is unused:
   h2
 
@@ -879,7 +879,7 @@ Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus fa
 warning: TetrominoDeposition/Exchange/PriceIdentity/ShiftMaxAlg.lean:103:46: Unused tactic linter: `<;>` can be replaced with `;`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [14030/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.KBot
+⚠ [14030/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.KBot
 warning: TetrominoDeposition/Exchange/PriceIdentity/KBot.lean:29:2: Try this: intro y hy hbot
 
 Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
@@ -890,7 +890,7 @@ Hint: Omit it from the simp argument list.
   [apply] simp [Set.mem_insert_iff, h1]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [14038/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.PriceDCT
+⚠ [14038/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.PriceDCT
 warning: TetrominoDeposition/Exchange/PriceIdentity/PriceDCT.lean:55:66: This simp argument is unused:
   Set.indicator_apply
 
@@ -898,7 +898,7 @@ Hint: Omit it from the simp argument list.
   [apply] simp [A, hb]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [14060/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.LabelTie
+⚠ [14060/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.LabelTie
 warning: TetrominoDeposition/Exchange/PriceIdentity/LabelTie.lean:167:47: This simp argument is unused:
   wb_max_add
 
@@ -12433,7 +12433,7 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: TetrominoDeposition/Exchange/PriceIdentity/LabelTie.lean:438:151: Unused tactic linter: `try` can be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [14064/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.PassBefore
+⚠ [14064/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.PassBefore
 warning: TetrominoDeposition/Exchange/PriceIdentity/PassBefore.lean:96:36: This simp argument is unused:
   h
 
@@ -12475,7 +12475,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hn
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [14078/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.ArrPair
+⚠ [14078/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.ArrPair
 warning: TetrominoDeposition/Exchange/PriceIdentity/ArrPair.lean:393:16: This simp argument is unused:
   hf
 
@@ -12565,28 +12565,28 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hFfin
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [14082/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.GBotMeas
+⚠ [14082/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.GBotMeas
 warning: TetrominoDeposition/Exchange/PriceIdentity/GBotMeas.lean:133:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Exchange.PriceIdentity.BelowMeas.fArr_support_on`:
   [MeasurableSpace Ω]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [MeasurableSpace Ω] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [14130/14280] Replayed TetrominoDeposition.Exchange.PriceIdentity.PricesReduce
+⚠ [14130/14380] Replayed TetrominoDeposition.Exchange.PriceIdentity.PricesReduce
 warning: TetrominoDeposition/Exchange/PriceIdentity/PricesReduce.lean:29:34: Variable name `hGood` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hGood
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [14350/15996] Replayed TetrominoDeposition.Mix.Reward
+⚠ [14350/14380] Replayed TetrominoDeposition.Mix.Reward
 warning: TetrominoDeposition/Mix/Reward.lean:179:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Mix.Reward.split`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [14360/15996] Replayed TetrominoDeposition.Mix.CellSum
+⚠ [14360/14380] Replayed TetrominoDeposition.Mix.CellSum
 warning: TetrominoDeposition/Mix/CellSum.lean:208:34: `ENNReal.le_tsum` has been deprecated: Use `le_tsum` instead
 
 Note: The updated constant has a different type:
@@ -12597,7 +12597,7 @@ instead of
   ∀ {α : Type u_1} {f : α → ℝ≥0∞} (a : α), f a ≤ ∑' (a : α), f a
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_tsum` to `le_tsum x`).
-⚠ [14362/15996] Replayed TetrominoDeposition.Mix.CellFactor
+⚠ [14362/14380] Replayed TetrominoDeposition.Mix.CellFactor
 warning: TetrominoDeposition/Mix/CellFactor.lean:138:12: `ENNReal.tsum_le_tsum` has been deprecated: Use `tsum_le_tsum` instead
 
 Note: The updated constant has a different type:
@@ -12608,14 +12608,14 @@ instead of
   ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, (∀ (a : α), f a ≤ g a) → ∑' (a : α), f a ≤ ∑' (a : α), g a
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_le_tsum` to `tsum_le_tsum x`).
-⚠ [14364/15996] Replayed TetrominoDeposition.Mix.CellMean
+⚠ [14364/14380] Replayed TetrominoDeposition.Mix.CellMean
 warning: TetrominoDeposition/Mix/CellMean.lean:72:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Mix.rise_both`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [15138/15996] Replayed TetrominoDeposition.Cell.ReadBack
+⚠ [15138/15998] Replayed TetrominoDeposition.Cell.ReadBack
 warning: TetrominoDeposition/Cell/ReadBack.lean:46:22: `Set.setOf_exists` has been deprecated: Use `Set.ofPred_exists` instead
 
 Hint: Replace the deprecated name:
@@ -12624,14 +12624,14 @@ warning: TetrominoDeposition/Cell/ReadBack.lean:107:46: `if_pos` has been deprec
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-⚠ [15336/15996] Replayed TetrominoDeposition.Mix.RedrawMax
+⚠ [15336/15998] Replayed TetrominoDeposition.Mix.RedrawMax
 warning: TetrominoDeposition/Mix/RedrawMax.lean:204:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Mix.cells_indep`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [15846/15996] Replayed TetrominoDeposition.Exchange.WinnersMeet
+⚠ [15846/15998] Replayed TetrominoDeposition.Exchange.WinnersMeet
 info: TetrominoDeposition/Exchange/WinnersMeet.lean:96:6: Try this:
   [apply] ring_nf
   
@@ -12642,7 +12642,7 @@ warning: TetrominoDeposition/Exchange/WinnersMeet.lean:136:16: `if_true` has bee
 
 Hint: Replace the deprecated name:
   i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
-⚠ [16452/16496] Replayed TetrominoDeposition.Exchange.TimesCuts
+⚠ [16452/16852] Replayed TetrominoDeposition.Exchange.TimesCuts
 warning: TetrominoDeposition/Exchange/TimesCuts.lean:18:2: Try this: 
   haveI̵
 
@@ -12651,26 +12651,26 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [16456/16496] Replayed TetrominoDeposition.Exchange.TimesCrude
+⚠ [16456/16852] Replayed TetrominoDeposition.Exchange.TimesCrude
 warning: TetrominoDeposition/Exchange/TimesCrude.lean:81:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Exchange.Family.horizon_ge`:
   [MeasurableSpace Ω]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [MeasurableSpace Ω] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [16458/16496] Replayed TetrominoDeposition.Exchange.TimesRare
+⚠ [16458/16852] Replayed TetrominoDeposition.Exchange.TimesRare
 warning: TetrominoDeposition/Exchange/TimesRare.lean:71:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Exchange.Family.horizon_power`:
   [MeasurableSpace Ω]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [MeasurableSpace Ω] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [16460/16496] Replayed TetrominoDeposition.Exchange.CommonTransfer
+⚠ [16460/16852] Replayed TetrominoDeposition.Exchange.CommonTransfer
 warning: TetrominoDeposition/Exchange/CommonTransfer.lean:52:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-⚠ [16510/17021] Replayed TetrominoDeposition.Mix.Many.Early
+⚠ [16510/16852] Replayed TetrominoDeposition.Mix.Many.Early
 warning: TetrominoDeposition/Mix/Many/Early.lean:58:80: Variable name `h0` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -12683,7 +12683,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hN
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [16716/17021] Replayed TetrominoDeposition.Exchange.TimesTotal
+⚠ [16716/16852] Replayed TetrominoDeposition.Exchange.TimesTotal
 warning: TetrominoDeposition/Exchange/TimesTotal.lean:31:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Exchange.Sample.mass_mono`:
   [MeasurableSpace Ω]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -12696,7 +12696,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [MeasurableSpace Ω] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [16718/17021] Replayed TetrominoDeposition.Exchange.TimesBulk
+⚠ [16718/16852] Replayed TetrominoDeposition.Exchange.TimesBulk
 warning: TetrominoDeposition/Exchange/TimesBulk.lean:31:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Exchange.Family.bulk_upper`:
   [MeasurableSpace Ω]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -12709,7 +12709,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [MeasurableSpace Ω] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [16720/17021] Replayed TetrominoDeposition.Exchange.TimesIntegral
+⚠ [16720/16852] Replayed TetrominoDeposition.Exchange.TimesIntegral
 warning: TetrominoDeposition/Exchange/TimesIntegral.lean:22:5: Variable name `hA` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -12742,14 +12742,14 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _ht
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [16722/17021] Replayed TetrominoDeposition.Exchange.TimesLoss
+⚠ [16722/16852] Replayed TetrominoDeposition.Exchange.TimesLoss
 warning: TetrominoDeposition/Exchange/TimesLoss.lean:38:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Exchange.Family.cap_ae`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [16724/17021] Replayed TetrominoDeposition.Exchange.TimesOne
+⚠ [16724/16852] Replayed TetrominoDeposition.Exchange.TimesOne
 warning: TetrominoDeposition/Exchange/TimesOne.lean:96:2: Try this: 
   haveI̵
 
@@ -12766,7 +12766,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [16854/17021] Replayed TetrominoDeposition.Mix.Respond.Fixed
+⚠ [16854/17578] Replayed TetrominoDeposition.Mix.Respond.Fixed
 warning: TetrominoDeposition/Mix/Respond/Fixed.lean:66:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Mix.Respond.height_agree`:
   [MeasurableSpace Ω]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -12779,7 +12779,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [16856/17021] Replayed TetrominoDeposition.Mix.Respond.Ramp
+⚠ [16856/17578] Replayed TetrominoDeposition.Mix.Respond.Ramp
 warning: TetrominoDeposition/Mix/Respond/Ramp.lean:74:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Mix.Respond.ramp_double`:
   [MeasurableSpace Ω]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -12804,21 +12804,21 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [16860/17021] Replayed TetrominoDeposition.Mix.Respond.Clip
+⚠ [16860/17578] Replayed TetrominoDeposition.Mix.Respond.Clip
 warning: TetrominoDeposition/Mix/Respond/Clip.lean:127:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Mix.Respond.shifted_clip_int`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [17326/17572] Replayed TetrominoDeposition.Shells.Intervals.Descent
+⚠ [17326/17578] Replayed TetrominoDeposition.Shells.Intervals.Descent
 warning: TetrominoDeposition/Shells/Intervals/Descent.lean:226:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
 warning: TetrominoDeposition/Shells/Intervals/Descent.lean:226:25: Unused tactic linter: `<;>` can be replaced with `;`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [17330/17572] Replayed TetrominoDeposition.Shells.Intervals.Confine
+⚠ [17330/17578] Replayed TetrominoDeposition.Shells.Intervals.Confine
 warning: TetrominoDeposition/Shells/Intervals/Confine.lean:53:59: Variable name `hε` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -12831,35 +12831,35 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hε
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [17834/18014] Replayed TetrominoDeposition.Mix.Interior.Shape
+⚠ [17834/18260] Replayed TetrominoDeposition.Mix.Interior.Shape
 warning: TetrominoDeposition/Mix/Interior/Shape.lean:82:21: Variable name `hl` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hl
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [17922/18014] Replayed TetrominoDeposition.Mix.Interior.Bands
+⚠ [17922/18260] Replayed TetrominoDeposition.Mix.Interior.Bands
 warning: TetrominoDeposition/Mix/Interior/Bands.lean:74:63: Variable name `hK` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hK
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [17924/18014] Replayed TetrominoDeposition.Mix.Interior.Pairs
+⚠ [17924/18260] Replayed TetrominoDeposition.Mix.Interior.Pairs
 warning: TetrominoDeposition/Mix/Interior/Pairs.lean:68:65: Variable name `ht` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _ht
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [17930/18014] Replayed TetrominoDeposition.Mix.Interior.Close
+⚠ [17930/18260] Replayed TetrominoDeposition.Mix.Interior.Close
 warning: TetrominoDeposition/Mix/Interior/Close.lean:109:46: Variable name `hG` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hG
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [18156/18396] Replayed TetrominoDeposition.Mix.ZeroShift
+⚠ [18156/18260] Replayed TetrominoDeposition.Mix.ZeroShift
 warning: TetrominoDeposition/Mix/ZeroShift.lean:196:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Mix.ZeroRays.windowAt_mean`:
   [IsProbabilityMeasure ρ]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -12872,21 +12872,21 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsProbabilityMeasure ρ] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [18164/18396] Replayed TetrominoDeposition.Mix.ZeroGain
+⚠ [18164/18260] Replayed TetrominoDeposition.Mix.ZeroGain
 warning: TetrominoDeposition/Mix/ZeroGain.lean:240:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Mix.ZeroRays.excess_tendsto`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsProbabilityMeasure P] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-ℹ [18488/18812] Replayed TetrominoDeposition.Mix.Shell.Charges
+ℹ [18488/18920] Replayed TetrominoDeposition.Mix.Shell.Charges
 info: TetrominoDeposition/Mix/Shell/Charges.lean:283:39: Try this:
   [apply] ring_nf
   
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
     
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
-⚠ [21572/21620] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.FlatTasep
+⚠ [21572/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.FlatTasep
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/FddMeasure/FlatTasep.lean:213:21: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
@@ -12938,7 +12938,7 @@ Hint: Omit it from the simp argument list.
   [apply] simp [hd]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [21574/21620] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepTransition
+⚠ [21574/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepTransition
 info: TetrominoDeposition/Goe/Airy1GumbelContrib/FddMeasure/TasepTransition.lean:155:4: Try this:
   [apply] ring_nf
   
@@ -13011,7 +13011,7 @@ Hint: Omit it from the simp argument list.
   [apply] simp [runSeqTasep, eq_comm]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-⚠ [21578/21620] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepSignedArray
+⚠ [21578/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepSignedArray
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/FddMeasure/TasepSignedArray.lean:245:20: `Matrix.toSquareBlockProp` has been deprecated: Use `Matrix.toBlock` instead
 
 Note: The updated constant has a different type:
@@ -13313,7 +13313,7 @@ Note: The updated constant has a different type:
       {α : Type u_11} → Matrix m n α → (p : m → Prop) → (q : n → Prop) → Matrix { a // p a } { a // q a } α
 instead of
   {m : Type u_2} → {α : Type u_11} → Matrix m m α → (p : m → Prop) → Matrix { a // p a } { a // p a } α
-⚠ [21580/21620] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FredholmDet.Hadamard
+⚠ [21580/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FredholmDet.Hadamard
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/FredholmDet/Hadamard.lean:181:10: `Polynomial.ext` has been deprecated: Use `AddMonoidAlgebra.ext` instead
 
 Note: The updated constant has a different type:
@@ -13322,7 +13322,7 @@ instead of
   ∀ {R : Type u} [inst : Semiring R] {p q : Polynomial R}, (∀ (n : ℕ), p.coeff n = q.coeff n) → p = q
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.ext` to `AddMonoidAlgebra.ext x`).
-⚠ [21584/21620] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.FredholmSeries
+⚠ [21584/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.FredholmSeries
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/FddMeasure/FredholmSeries.lean:79:18: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
 
 Hint: Replace the deprecated name:
@@ -13337,7 +13337,7 @@ Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus fa
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/FddMeasure/FredholmSeries.lean:93:31: Unused tactic linter: `<;>` can be replaced with `;`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [21618/22060] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepKernel
+⚠ [21618/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepKernel
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/FddMeasure/TasepKernel.lean:85:65: This simp argument is unused:
   hz
 
@@ -13389,7 +13389,7 @@ Hint: Use `simp` instead of `simpa`:
   [apply] simp only [dite_eq_right h] at hp
 
 Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
-⚠ [21638/22060] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.Airy.AiryContour
+⚠ [21638/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.Airy.AiryContour
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/Airy/AiryContour.lean:584:11: `Complex.exp_nat_mul` has been deprecated: Use `Complex.exp_natCast_mul` instead
 
 Hint: Replace the deprecated name:
@@ -13398,7 +13398,7 @@ warning: TetrominoDeposition/Goe/Airy1GumbelContrib/Airy/AiryContour.lean:611:42
 
 Hint: Replace the deprecated name:
   C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
-⚠ [21644/22060] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepSaddle
+⚠ [21644/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepSaddle
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/FddMeasure/TasepSaddle.lean:227:6: `simp` already closes the goal
 
 Hint: Use `simp` instead of `simpa`:
@@ -13552,7 +13552,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hL
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [21650/22060] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepBinomial
+⚠ [21650/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepBinomial
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/FddMeasure/TasepBinomial.lean:77:8: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
 
 Hint: Replace the deprecated name:
@@ -13673,7 +13673,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hL
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [21654/22060] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepScaling
+⚠ [21654/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.FddMeasure.TasepScaling
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/FddMeasure/TasepScaling.lean:115:47: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
@@ -13745,7 +13745,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [21660/22060] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.Airy.AiryBesselExtra
+⚠ [21660/22182] Replayed TetrominoDeposition.Goe.Airy1GumbelContrib.Airy.AiryBesselExtra
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/Airy/AiryBesselExtra.lean:783:4: Unused tactic linter: there are no goals left for `try ring`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
@@ -13755,7 +13755,7 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: TetrominoDeposition/Goe/Airy1GumbelContrib/Airy/AiryBesselExtra.lean:816:10: Unused tactic linter: there are no goals left for `try ring`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [21860/22060] Replayed TetrominoDeposition.Goe.Jump.Total
+⚠ [21860/22182] Replayed TetrominoDeposition.Goe.Jump.Total
 warning: TetrominoDeposition/Goe/Jump/Total.lean:112:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
@@ -13772,14 +13772,14 @@ warning: TetrominoDeposition/Goe/Jump/Total.lean:133:24: `if_neg` has been depre
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-⚠ [21870/22060] Replayed TetrominoDeposition.Goe.Jump.Pairs
+⚠ [21870/22182] Replayed TetrominoDeposition.Goe.Jump.Pairs
 warning: TetrominoDeposition/Goe/Jump/Pairs.lean:46:46: Variable name `w0` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _w0
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [21874/22060] Replayed TetrominoDeposition.Goe.Jump.Supply
+⚠ [21874/22182] Replayed TetrominoDeposition.Goe.Jump.Supply
 warning: TetrominoDeposition/Goe/Jump/Supply.lean:37:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Goe.Jump.point_law`:
   [IsProbabilityMeasure P]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
@@ -13793,7 +13793,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsProbabilityMeasure P] [IsProbabilityMeasure Q] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [21878/22060] Replayed TetrominoDeposition.Goe.Jump.Level
+⚠ [21878/22182] Replayed TetrominoDeposition.Goe.Jump.Level
 warning: TetrominoDeposition/Goe/Jump/Level.lean:22:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Goe.Jump.separated_meas`:
   [IsProbabilityMeasure P]
   [IsProbabilityMeasure Q]
@@ -13801,7 +13801,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsProbabilityMeasure P] [IsProbabilityMeasure Q] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [21882/22060] Replayed TetrominoDeposition.Goe.Jump.Quiet
+⚠ [21882/22182] Replayed TetrominoDeposition.Goe.Jump.Quiet
 warning: TetrominoDeposition/Goe/Jump/Quiet.lean:82:5: Variable name `hb` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -13814,7 +13814,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [IsProbabilityMeasure Q] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [21886/22060] Replayed TetrominoDeposition.Goe.Jump.Short
+⚠ [21886/22182] Replayed TetrominoDeposition.Goe.Jump.Short
 warning: TetrominoDeposition/Goe/Jump/Short.lean:73:32: Variable name `hn0` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -13833,7 +13833,7 @@ Note: The updated constant is in a different namespace. Dot notation may need to
 
 Hint: Replace the deprecated name:
   M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
-⚠ [21890/22060] Replayed TetrominoDeposition.Goe.Jump.Turn
+⚠ [21890/22182] Replayed TetrominoDeposition.Goe.Jump.Turn
 warning: TetrominoDeposition/Goe/Jump/Turn.lean:120:0: automatically included section variable(s) unused in theorem `TetrominoDeposition.Goe.Jump.reverse_turn`:
   [IsProbabilityMeasure P₁]
   [IsProbabilityMeasure P]

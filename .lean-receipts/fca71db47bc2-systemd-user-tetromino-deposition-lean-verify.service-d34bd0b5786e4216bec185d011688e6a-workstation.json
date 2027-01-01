@@ -1,0 +1,38 @@
+{
+  "schema": "lower-receipt/1",
+  "commit": "fca71db47bc2831186f4d647433292526400623b",
+  "lean_toolchain": "leanprover/lean4:v4.37.1",
+  "mathlib_rev": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "sorry_count": 0,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "report_sha256": "8f8c50750261f2a685d85238cfa6ed122e3298df5cb069d28855c8b1ef2f4f78",
+  "job_id": "systemd-user:tetromino-deposition-lean-verify.service:d34bd0b5786e4216bec185d011688e6a@workstation",
+  "checker": "verify.sh (lake build TetrominoDeposition; #print axioms in Audit.lean; CheckFidelity.lean)",
+  "generated_at": "2027-01-01T00:57:04Z",
+  "job_stdout_sha256": "a24e08879633c562b7bf849603e07998a8c7dd7b3b03c52276258f0126f92d77",
+  "manifest_sha256": "3879edee43da12170761adee58e873a090e64a1b95dd562ff15505e35c34027d",
+  "log_commit_bound": true,
+  "claim_axioms": {
+    "checked": 30,
+    "nonstandard": [],
+    "missing": []
+  },
+  "producer": {
+    "lean_pkg": "0.34.0",
+    "install": "installed",
+    "commit": null,
+    "dirty": null,
+    "sources_sha256": "e1df70cfff826cbf1caeac8899390eadb93e02e59d02cc1e1414b4c31f4b37a3",
+    "source_files": 103,
+    "python": "3.12.3",
+    "bytecode_tag": "cpython-312",
+    "bytecode_files": 87,
+    "bytecode_sha256": "f02ed1ab348565fe6bd8500bc4ba4a71e8851614af1bd037c3ba63f1ed21967a",
+    "other_bytecode_files": 0
+  },
+  "unit_properties_sha256": "9e6bfc2f8346cf9f5349460597afd6ee4e4604548d744e8a666fba0336d9b1d4"
+}
